@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFile, mkdtemp, mkdir, writeFile, rm, access } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { ECOSYSTEM_CONFIG, collectEcosystemNews, ecosystemArticleLinks, parseEcosystemArticle, parseEcosystemRelease, validateEcosystemReport, canonicalEventURL, ecosystemEventKey, ecosystemPublicationDay } from './lib/ltc-ecosystem-news.mjs';
 import { SOURCES } from './collect-ltc-builder-news.mjs';
 import { COMMUNITY_SOURCES } from './lib/ltc-community.mjs';
@@ -165,7 +166,7 @@ test('treasury checklist makes zero requests or evidence claims and reaches exis
 test('actual November 12 archive remains valid and immutable, while next-day reports add manual checklist gaps',async()=>{
  const file=new URL('../content/ltc-ecosystem/2026-11-12.json',import.meta.url),original=await readFile(file,'utf8'),prior=JSON.parse(original);
  validateEcosystemReport(prior,{now:prior.checkedAt});assert.ok(!Object.hasOwn(prior,'editorialReferences'));
- const nextTime='2026-11-13T12:00:00.000Z',history=await readEcosystemHistory({reportDirectory:new URL('../content/ltc-ecosystem/',import.meta.url).pathname,editionIndex:new URL('../content/ltc/index.json',import.meta.url).pathname,now:nextTime});
+ const nextTime='2026-11-13T12:00:00.000Z',history=await readEcosystemHistory({reportDirectory:fileURLToPath(new URL('../content/ltc-ecosystem/',import.meta.url)),editionIndex:fileURLToPath(new URL('../content/ltc/index.json',import.meta.url)),now:nextTime});
  assert.deepEqual(history.previousReports.find(r=>r.date==='2026-11-12'),prior);
  const next=await collect({...inputs(nextTime),...history});assert.equal(next.editorialReferences.length,2);assert.ok(next.gaps.some(g=>g.includes('Bitbo')));
  const directory=await mkdtemp(path.join(tmpdir(),'editorial-checklist-'));try{
