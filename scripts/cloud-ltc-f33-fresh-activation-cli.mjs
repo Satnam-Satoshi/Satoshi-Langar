@@ -37,7 +37,7 @@ export async function runFreshActivation({env=process.env,root=process.cwd()}={}
  };
  const verifyPublicBaseline=async(expected)=>{
   await verifyPublicPointers(expected);
-  const manifest=await loadPreviousReleaseManifest({state:{inspect:async()=>(await provider.readState()).value},evidenceConfig:input.evidenceConfig,env});
+  const manifest=configuration.manualBaseline?.manifest ?? await loadPreviousReleaseManifest({state:{inspect:async()=>(await provider.readState()).value},evidenceConfig:input.evidenceConfig,env});
   await verifyPublicDomains(manifest);
  };
  const saveResult=async result=>writeFile(path.join(env.RUNNER_TEMP,'ltc-f33-fresh-activation-result.json'),JSON.stringify({...result,configuration})+'\n',{mode:0o600,flag:'wx'});

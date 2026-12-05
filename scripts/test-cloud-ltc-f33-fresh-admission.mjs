@@ -62,3 +62,18 @@ test('shared Docs boundary rejects legacy direct CAS before provider write',asyn
 });
 
 test('reject malformed date and zero owner run',()=>{const {snapshot,configuration}=pair();for(const change of [{publicationDate:'2026-99-99'},{ownerRunId:'0'}])assert.throws(()=>proposeF33FreshAdmission(snapshot,{...configuration,...change}),/review_required/);});
+
+test('protected manual handover preserves retired state and rejects changed baseline binding',()=>{
+  const {snapshot,configuration}=pair();
+  const manifest=[{file:'conversations/editions/2026-12-05-r1/index.html',sha256:'a'.repeat(64)}];
+  configuration.manualBaseline={schemaVersion:1,kind:'verified-manual-website-release',project:'prj_CtNT3hIs3Fn7QIoPWSHtASoBahrx',team:'team_yc5ZBvCbWT2M7iGyj3vQDOzk',source:'b'.repeat(40),deployment:'dpl_current',editionId:'2026-12-05-r1',verifiedAt:'2026-12-05T17:53:25Z',previousCloudReleaseSha256:hash(snapshot.latestRelease),receiptSha256:'c'.repeat(64),manifestSha256:hash(manifest),manifest};
+  configuration.previousDeployment='dpl_current';configuration.publicationDate='2026-12-05';
+  const next=proposeF33FreshAdmission(snapshot,configuration);
+  assert.deepEqual(next.latestRelease,snapshot.latestRelease);
+  assert.deepEqual(next.f33Retirement,snapshot.f33Retirement);
+  assertF33Transition(snapshot,next,configuration);
+  const broken=structuredClone(configuration);broken.manualBaseline.previousCloudReleaseSha256='0'.repeat(64);
+  assert.throws(()=>proposeF33FreshAdmission(snapshot,broken),/snapshot_changed/);
+  const changed=structuredClone(next);changed.f33FreshAdmission.configuration.manualBaseline.deployment='dpl_changed';
+  assert.throws(()=>assertF33Transition(next,changed,configuration),/admission_changed/);
+});
