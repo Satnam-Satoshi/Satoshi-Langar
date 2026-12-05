@@ -1,14 +1,8 @@
 import s from './MoonEvidenceDashboard.module.css';
 
-const holdings = [
-  { name: 'Exchanges', value: 10869946 },
-  { name: 'Investment products', value: 2471045 },
-  { name: 'Ecosystem protocols', value: 1420122 },
-  { name: 'Company treasuries', value: 800680 },
-  { name: 'Miners', value: 336170 },
-  { name: 'Governments', value: 10765 },
-];
-const reportedTotal = 15908728;
+import distribution from '../../content/research/litecoin-distribution-latest.json';
+const holdings = distribution.sectors.map(x => ({name:x.name,value:x.current})).sort((a,b)=>b.value-a.value);
+const reportedTotal = distribution.total;
 const subtotal = holdings.reduce((total, category) => total + category.value, 0);
 const number = (value: number) => value.toLocaleString('en-US');
 const rails = [
@@ -21,15 +15,15 @@ const rails = [
 export default function MoonEvidenceDashboard() {
   return <section className={s.dashboard} aria-labelledby="moon-evidence-title">
     <header className={s.header}>
-      <p className={s.eyebrow}>THE EVIDENCE PANEL / NOVEMBER 16, 2026</p>
+      <p className={s.eyebrow}>THE EVIDENCE PANEL / DECEMBER 5, 2026</p>
       <h2 id="moon-evidence-title">Big numbers.<br/><em>Precise boundaries.</em></h2>
       <p className={s.dek}>An inventory is not a flow. An address is not a person. A roadmap is not a launch.</p>
-      <span className={s.edition}>04 / RESEARCH REVISION</span>
+      <span className={s.edition}>05 / RESEARCH REVISION</span>
     </header>
 
     <section className={s.inventory} aria-labelledby="moon-inventory-title">
-      <div className={s.sectionHead}><div><p className={s.eyebrow}>01 / THE HOLDINGS INVENTORY</p><h3 id="moon-inventory-title">Where the Register<br/>places the estimates.</h3></div><p className={s.sourceDate}>Homepage retrieved<br/><time dateTime="2026-11-16">November 16, 2026</time></p></div>
-      <div className={s.totals}><div><span>Reported estimated inventory</span><strong>{number(reportedTotal)} <small>LTC</small></strong></div><div><span>Reported holder entries</span><strong>100</strong></div></div>
+      <div className={s.sectionHead}><div><p className={s.eyebrow}>01 / THE HOLDINGS INVENTORY</p><h3 id="moon-inventory-title">Where the Register<br/>places the estimates.</h3></div><p className={s.sourceDate}>Dataset collected<br/><time dateTime={distribution.asOf}>{distribution.asOf}</time></p></div>
+      <div className={s.totals}><div><span>Reported estimated inventory</span><strong>{number(reportedTotal)} <small>LTC</small></strong></div><div><span>Source records (including unknowns)</span><strong>{distribution.sourceRecordCount}</strong></div></div>
       <p className={s.warning}>Mixed-date records with possible custody overlap. Not a reconciled count of unique coins, unique beneficial owners, purchases or fund flows.</p>
       <div className={s.tableWrap}>
         <table className={s.chart}>
@@ -39,17 +33,17 @@ export default function MoonEvidenceDashboard() {
           <tfoot><tr><th scope="row" colSpan={2}>Category subtotal</th><td className={s.value}>{number(subtotal)}</td></tr></tfoot>
         </table>
       </div>
-      <p className={s.note}>The six categories sum to {number(subtotal)} LTC, matching the displayed total. Matching arithmetic does not remove overlap or reconcile underlying source dates, which span November 2013 to November 2026.</p>
+      <p className={s.note}>The six categories sum to {number(subtotal)} LTC, matching the displayed total. Matching arithmetic does not remove overlap or reconcile underlying source dates, which retain their individual dates; missing numerical records remain unknown.</p>
       <a className={s.sourceLink} href="https://litecoinregister.com/">Inspect the Litecoin Register inventory ↗</a>
     </section>
 
     <section className={s.testnet} aria-labelledby="moon-testnet-title">
       <div className={s.sectionHead}><div><p className={s.eyebrow}>02 / EXPLORER COUNTERS</p><h3 id="moon-testnet-title">A testnet can count.<br/>We still ask what counts.</h3></div><span className={s.testnetTag}>LITEFORGE TESTNET</span></div>
       <div className={s.counterGrid}>
-        <article className={s.counter}><span className={s.counterIndex}>A / TRANSACTIONS</span><strong>532,276,000</strong><p>Total transactions returned by the explorer.</p></article>
-        <article className={s.counter}><span className={s.counterIndex}>B / ADDRESSES</span><strong>15,394,431</strong><p>Addresses returned by the explorer, not distinct people.</p></article>
+        <article className={s.counter}><span className={s.counterIndex}>A / TRANSACTIONS</span><strong>Not refreshed</strong><p>Open the source for its current testnet counter.</p></article>
+        <article className={s.counter}><span className={s.counterIndex}>B / ADDRESSES</span><strong>Not refreshed</strong><p>Addresses are not distinct people.</p></article>
       </div>
-      <p className={s.counterNote}>Zeeve explorer API retrieved November 16, 2026 at approximately 18:42 UTC. The response supplied no explicit observation timestamp for these counters. This is a dated retrieval, not a live display or an independent replay of chain history.</p>
+      <p className={s.counterNote}>November 16 counters have been retired from this current panel. A fresh, timestamped explorer observation is required before displaying replacement totals.</p>
       <p className={s.counterNote}>These testnet totals do not establish organic demand, economic value, production adoption or comparable counting across the infrastructure migration.</p>
       <a className={s.sourceLink} href="https://explorer.testnet.liteforge.zeeve.net/api/v2/stats">Inspect the explorer statistics endpoint ↗</a>
     </section>
@@ -63,6 +57,6 @@ export default function MoonEvidenceDashboard() {
       </article>)}</div>
       <nav className={s.sources} aria-label="Readiness primary sources"><a href="https://greywick.digital/">Greywick product status ↗</a><a href="https://docs.litvm.com/other-resources/network-status">LitVM network status ↗</a><a href="https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets">Coinbase wrapped-asset guidance ↗</a></nav>
     </section>
-    <footer className={s.footer}><span>KEEP THE AMBITION.</span><strong>Keep the evidence closer.</strong><p>Source checks and observation dates are different clocks. This November 16 panel supplements the preserved, source-dated editorial record.</p></footer>
+    <footer className={s.footer}><span>KEEP THE AMBITION.</span><strong>Keep the evidence closer.</strong><p>Source checks and observation dates are different clocks. This December 5 panel supplements the preserved, source-dated editorial record.</p></footer>
   </section>;
 }

@@ -1,5 +1,5 @@
 import ExploreLitecoinStory from '../../components/ExploreLitecoinStory';
-import moonRevision from '../../../content/specials/litecoin-to-the-moon-r4.json';
+import moonRevision from '../../../content/specials/litecoin-to-the-moon-r5.json';
 import publicationExclusionConfig from '../../../config/ltc-publication-exclusions.json';
 import { sourceDeskReadMore } from '../../../scripts/lib/ltc-source-desk-links.mjs';
 import RegisterCheckpoint from '../../components/RegisterCheckpoint';
