@@ -22,6 +22,19 @@ check('wrong product, duplicate asset, missing header and future dates rejected'
   assert.throws(() => sourceDate('Feb 31, 2026', now));
   assert.throws(() => parseIbit('<html>Access denied</html>', now));
 });
+check('issuer committed BTC cash is excluded without accepting ambiguous holdings', () => {
+  const fixture = 'iShares Bitcoin Trust ETF\nFund Holdings as of,"Dec 03, 2026"\nShares Outstanding,"1,287,600,000.00"\nTicker,Name,Asset Class,Quantity,Market Currency\nBTC,BITCOIN,Alternative,"720,683.53120",BTC\nBTC,BTC - CASH (COMMITTED),Cash,0.01000,BTC\n';
+  const at = '2026-12-05T06:30:00.000Z';
+  assert.equal(parseIbit(fixture, at).observations[0].value, '720683.53120');
+  for (const bad of [
+    fixture.replace('COMMITTED),Cash', 'COMMITTED),Alternative'),
+    fixture.replace('0.01000,BTC', '0.01000,USD'),
+    fixture.replace('0.01000,BTC', '-1,BTC'),
+    fixture + 'BTC,BTC - CASH (COMMITTED),Cash,0.01000,BTC\n',
+    fixture + 'BTC,UNKNOWN,Alternative,1,BTC\n',
+    fixture.replace('BTC,BITCOIN,Alternative,"720,683.53120",BTC\n', ''),
+  ]) assert.throws(() => parseIbit(bad, at));
+});
 check('decimal values reject negative, malformed and non-finite input; keep zero', () => {
   for (const value of ['-1', '1,2', 'NaN', '', '1e99']) assert.throws(() => decimal(value));
   assert.equal(decimal('0.00000'), '0.00000');

@@ -123,7 +123,12 @@ export function parseIbit(text, now) {
   const currencyAt = header.indexOf('Market Currency');
   const nameAt = header.indexOf('Name');
   if (currencyAt < 0 || nameAt < 0) throw new Error('missing_columns');
-  const bitcoins = rows.slice(headerAt + 1).filter(row => row[0] === 'BTC');
+  const btcRows = rows.slice(headerAt + 1).filter(row => row[0] === 'BTC');
+  // The issuer also reports a BTC-denominated committed-cash line. It is not
+  // the BITCOIN holding and must neither be summed into it nor make it vanish.
+  const committed = btcRows.filter(row => row[nameAt] === 'BTC - CASH (COMMITTED)');
+  if (committed.length > 1 || committed.some(row => row[currencyAt] !== 'BTC' || row[header.indexOf('Asset Class')] !== 'Cash' || Number(decimal(row[header.indexOf('Quantity')])) > 21_000_000)) throw new Error('wrong_asset');
+  const bitcoins = btcRows.filter(row => row[nameAt] !== 'BTC - CASH (COMMITTED)');
   if (bitcoins.length !== 1 || bitcoins[0][currencyAt] !== 'BTC' || bitcoins[0][nameAt] !== 'BITCOIN') throw new Error('wrong_asset');
   const quantity = decimal(bitcoins[0][header.indexOf('Quantity')]);
   if (Number(quantity) > 21_000_000) throw new Error('impossible_quantity');
