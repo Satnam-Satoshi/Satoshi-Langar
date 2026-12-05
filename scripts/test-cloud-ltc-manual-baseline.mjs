@@ -1,3 +1,4 @@
+import { gzipSync } from 'node:zlib';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -53,4 +54,13 @@ test('manual published date blocks duplicate edition but permits the next date',
   assert.throws(()=>assertDailyPublicationAvailable(document,'2026-12-04'),/publication_clock_before_checkpoint/);
   delete document.receipts['summary-fixture'];
   assert.throws(()=>assertDailyPublicationAvailable(document,'2026-12-06'),/daily_checkpoint_invalid/);
+});
+
+test('compressed public manifest fits protected settings and decodes identically',async()=>{
+ const document=fixture(), admission=document.f33FreshAdmission, value=admission.configuration.manualBaseline, expected=value.manifest;
+ value.manifestGzipBase64=gzipSync(JSON.stringify(expected)).toString('base64');delete value.manifest;
+ admission.configurationSha256=hash(admission.configuration);
+ assert.deepEqual(await loadPreviousReleaseManifest({state:{inspect:async()=>document}}),expected);
+ value.manifest=[];assert.throws(()=>validateManualBaseline(value),/manifest_encoding/);
+ delete value.manifest;value.manifestGzipBase64='not-gzip';assert.throws(()=>validateManualBaseline(value),/manifest_encoding/);
 });

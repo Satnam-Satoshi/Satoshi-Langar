@@ -1,4 +1,4 @@
-import { activeManualBaseline } from './cloud-ltc-manual-baseline.mjs';
+import { activeManualBaseline, manualBaselineManifest } from './cloud-ltc-manual-baseline.mjs';
 import { assertSoftwareContext, assertSoftwarePublicData, softwareCheckpointFields } from './lib/ltc-software-release.mjs';
 import{completeRoutineRetirementFresh}from'./cloud-ltc-routine-retirement.mjs';
 import{assertNoQuarantinedUploadLineage,captureUploadQuarantineBinding,assertUploadQuarantineBinding}from'./cloud-ltc-upload-quarantine-proof.mjs';
@@ -304,7 +304,7 @@ export async function finishConfirmedStagedRelease({ admission, editionId, relea
 export async function loadPreviousReleaseManifest({ state, evidenceConfig, publicationProvenance, env = process.env, fetchImpl = fetch }) {
   const document = await state.inspect();
   const manual = activeManualBaseline(document);
-  if (manual) return structuredClone(manual.manifest);
+  if (manual) return structuredClone(manualBaselineManifest(manual));
   const previous = document.latestRelease;
   check(previous?.summary && /^[a-f0-9]{64}$/.test(previous.artifactManifestSha256 ?? '') && previous.summary.folderId === evidenceConfig.folderId, 'bootstrap_rollback_manifest_required');
   const authorizeEvidence = createScopedGoogleAuthorization({ env, fetchImpl });
