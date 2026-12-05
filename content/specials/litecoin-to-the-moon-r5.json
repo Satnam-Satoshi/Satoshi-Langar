@@ -11,8 +11,7 @@
   "intro": [
     "December 5 revision: institutional access has widened, Tesseract is preparing its December cohort, and the evidence desk now uses the December 5 distribution record. Earlier announcements retain their dates; a page checked today is not a product launched today.",
     "The next chapter of Litecoin is being proposed in several places at once: institutional settlement, programmable applications, mining and public education. This issue connects those developments without collapsing their different stages.",
-    "\u201cTo the moon\u201d is our editorial theme for building useful things. It is not a price forecast. Read the route map, check the sources and bring a constructive question to the people doing the work.",
-    "Updated November 16: revision 4 refreshes the dated Litecoin Register snapshot, checks LiteForge explorer counters and project readiness, and adds Litview open-source research tooling and Canton institutional developments. Earlier revisions remain historical records. Source-specific observation dates are preserved; this is not a claim that every project is live or every figure is current."
+    "\u201cTo the moon\u201d is our editorial theme for building useful things. It is not a price forecast. Read the route map, check the sources and bring a constructive question to the people doing the work."
   ],
   "sections": [
     {
@@ -121,9 +120,9 @@
       "kicker": "Ecosystem inventory",
       "paragraphs": [
         "December 5: Tesseract\u2019s official page describes five projects entering its first December track, with applications closed and review underway. Its support spans advisory, marketing, business development and community. Roc Zacharias and Aztec Amaya are listed among the advisors.",
-        "The official LiteForge directory bundle reviewed for this package contains 97 entries. Ninety-six are not marked comingSoon, but that count includes an explorer and infrastructure tools; one entry is a More Apps placeholder. We therefore do not call it 96 live or audited dApps.",
         "The companion inventory preserves project names, categories, destinations and published status flags. It is a discovery list for readers and a research queue for the newsroom. A directory listing does not establish audited contracts, available liquidity, active users, revenue or production readiness.",
-        "Useful follow-up reporting should classify a project by what is actually available: concept, testnet interface, documented contract, source repository, verified production release or measured usage. Every numerical claim should carry a source and date. Readers should also distinguish the project\u2019s own description from something the newsroom has tested."
+        "Useful follow-up reporting should classify a project by what is actually available: concept, testnet interface, documented contract, source repository, verified production release or measured usage. Every numerical claim should carry a source and date. Readers should also distinguish the project\u2019s own description from something the newsroom has tested.",
+        "The official directory captured December 5 contains 91 entries. These are project and infrastructure listings, not 91 audited or live mainnet applications. The refreshed community guide preserves the directory descriptions and status flags."
       ],
       "takeaway": "Explore the directory by category, then verify each project independently.",
       "sourceIds": [
@@ -225,7 +224,7 @@
       "title": "A community grows through useful, independent research",
       "kicker": "Participation / Conditional opportunity",
       "paragraphs": [
-        "Canton Foundation\u2019s November research initiative invites original educational work and constructive criticism. Its November 4 announcement says qualifying November publications shared by December 4 may be reviewed. Funding is discretionary and subject to eligibility, verification, terms and a grant agreement; sharing a link does not create an entitlement.",
+        "Historical opportunity: the November 4 Canton research initiative described a December 4 sharing deadline. That date has now passed. This article does not represent the programme as currently open or establish any funding entitlement.",
         "Our editorial goal remains an informed Litecoin family: report what is deployed, identify what is experimental, credit sources and make room for corrections. Neither a potential grant nor a network\u2019s institutional participants establish sponsorship or endorsement of this publication."
       ],
       "takeaway": "Build trust with evidence and disclosed interests, not guaranteed outcomes.",
@@ -459,8 +458,8 @@
       "publisher": "LitVM",
       "url": "https://testnet.litvm.com/",
       "publishedAt": null,
-      "checkedAt": "2026-11-12",
-      "note": "Primary-source record researched November 12. Publication date is separate from retrieval. Dynamic claims require release-time checks."
+      "checkedAt": "2026-12-05",
+      "note": "Official directory bundle collected December 5: 91 entries, including infrastructure. Listings are not an audit or mainnet adoption count."
     },
     {
       "id": "foundation-projects",
@@ -511,10 +510,10 @@
       "id": "register",
       "title": "Litecoin Register dated holdings inventory",
       "publisher": "Litecoin Register",
-      "url": "https://litecoinregister.com/",
+      "url": "https://litecoinregister.com/ltc_data.json",
       "publishedAt": null,
-      "checkedAt": "2026-11-16",
-      "note": "November 16 homepage snapshot:100 holders,15,908,728 LTC. Mixed historic observations and custody overlap; not unique ownership or fund flows."
+      "checkedAt": "2026-12-05",
+      "note": "December 5 dated derivative: 91 source records, two without numerical balances. Last observations carried forward; custody overlap remains."
     },
     {
       "id": "greywick-status",
