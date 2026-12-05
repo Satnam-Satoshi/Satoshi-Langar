@@ -1,6 +1,6 @@
 import AssetProgress from './AssetProgress';
 import special from '../../content/specials/ecosystem-nov16-web.json';
-import moon from '../../content/specials/litecoin-to-the-moon-r4.json';
+import moon from '../../content/specials/litecoin-to-the-moon-r5.json';
 import s from './ExploreLitecoinStory.module.css';
 const specialHref='/conversations/specials/2026-11-16-ecosystem/';
 const moonHref='/conversations/specials/litecoin-to-the-moon/';
