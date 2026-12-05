@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "source-desk-2026-12-05-r1",
+  "checkedAt": "2026-12-05T06:34:46.688Z",
+  "byline": "AI Satoshi Ma \u00b7 Automated source desk",
+  "scope": "Selected primary websites and official X announcements reviewed December 5, New York time. This is a bounded scan, not exhaustive social coverage.",
+  "generatedFrom": {
+    "id": "newsroom-20261205T063241Z",
+    "sha256": "eb6416aceedcab7827d2a3a4fce2ea1ece45958a57fb38d1d9b7da3e10898a81"
+  },
+  "stories": [
+    {
+      "id": "hashdex-ltc",
+      "desk": "Wall Street",
+      "title": "Litecoin enters NCIQ\u2019s expanded basket",
+      "publishedAt": "2026-12-03",
+      "dateKind": "published",
+      "classification": "Source-reviewed editorial",
+      "summary": "Hashdex announced that NCIQ added Litecoin, BNB, Sui, Avalanche and Hedera effective December 1. The multi-asset spot ETF expanded from nine holdings to fourteen. Its December 1 prospectus supplement separately records the index reconstitution.",
+      "whyItMatters": "Separate product inclusion from measured inflows.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415176/0/en/hashdex-announces-five-new-crypto-additions-to-nciq-multi-asset-spot-etf.html",
+      "sourceName": "Hashdex",
+      "readMore": "https://www.globenewswire.com/news-release/2026/12/03/3415176/0/en/hashdex-announces-five-new-crypto-additions-to-nciq-multi-asset-spot-etf.html",
+      "checkedAt": "2026-12-05T06:34:46.688Z"
+    },
+    {
+      "id": "tesseract-lithium",
+      "desk": "Litecoin builders",
+      "title": "Tesseract names Lithium Lend",
+      "publishedAt": "2026-12-03",
+      "dateKind": "published",
+      "classification": "Source-reviewed editorial",
+      "summary": "Lunar Digital Assets announced Lithium Lend as an accepted Tesseract project. The announcement describes a LitVM lending market for supplying USDC and borrowing against zkLTC, plus transferable vault shares.",
+      "whyItMatters": "Cohort acceptance is a milestone; it is not a security certification.",
+      "url": "https://x.com/LunarAssets/status/2128550125001974128",
+      "sourceName": "Lunar Digital Assets",
+      "readMore": "https://x.com/LunarAssets/status/2128550125001974128",
+      "checkedAt": "2026-12-05T06:34:46.688Z"
+    },
+    {
+      "id": "bitcoin-maintenance",
+      "desk": "Bitcoin / security",
+      "title": "Bitcoin security: maintain the supported branches",
+      "publishedAt": "2026-11-20",
+      "dateKind": "published",
+      "classification": "Source-reviewed editorial",
+      "summary": "Bitcoin Core\u2019s November 20 disclosure explains a temporary node stall caused by repeated orphan-transaction announcements. It identifies fixes in 30.5, 31.3 and 32.1. The 29.x series is end of life and does not receive this fix.",
+      "whyItMatters": "Track security disclosures as well as the latest release endpoint.",
+      "url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/",
+      "sourceName": "Bitcoin Core",
+      "readMore": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/",
+      "checkedAt": "2026-12-05T06:34:46.688Z"
+    }
+  ],
+  "gaps": [
+    "iShares Bitcoin Trust ETF \u00b7 holdings: unavailable during this collection (HTTP 200). No claim or metric is supplied from this source.",
+    "Strategy \u00b7 mNAV definitions: unavailable during this collection (HTTP 403). No claim or metric is supplied from this source.",
+    "CoinShares \u00b7 Bitcoin ETP: reference page retrieved only; no headline, holding, flow or valuation metric was parsed or verified.",
+    "SEC \u00b7 official announcements: unavailable during this collection (HTTP 403). No claim or metric is supplied from this source.",
+    "Litecoin Register \u00b7 community research: reference page retrieved only; no headline, holding, flow or valuation metric was parsed or verified.",
+    "No independently measured network telemetry, ETF/ETP flow series, company mNAV, Litecoin treasury total, consolidated live price, 24-hour return, new political headline or community event report is produced by this bounded edition.",
+    "Some configured Morpho fields are unavailable or stale.",
+    "This is a bounded primary-source watch, not complete access to every project or X timeline.",
+    "Official X posts require separate verified reads. Search snippets, reposts and directory listings are discovery evidence, not proof that a product is live.",
+    "ETF product pages are change watches only. Holdings, flows, NAV and prices remain with the existing verified financial-data collectors.",
+    "A reference-page hash change is an observation for editorial review, not a dated announcement or verified launch.",
+    "Cross-publisher reposts without the same canonical event URL require editorial deduplication before publication.",
+    "Litecoin Foundation: upstream_source_unavailable.",
+    "Litecoin Foundation news: invalid_feed_identity.",
+    "Litecoin Foundation: source_http_403.",
+    "Grayscale: source_http_429.",
+    "LitVM: A linked publisher article was unavailable or did not match the accepted dated format.",
+    "Litecoin Foundation: Publisher index unavailable or changed; no alternate source or access bypass used.",
+    "F2Pool: No supported article links found.",
+    "Lite Strategy: Article withheld: source_http_403.",
+    "mNAV: manual review required (https://www.mnav.com/). Bitcoin treasury discovery; verify material changes against dated issuer disclosures. No automated retrieval or numeric feed: API and embedding entitlement has not been verified. No access date or current holdings are claimed.",
+    "Bitbo: manual review required (https://bitbo.io/treasuries/latest-changes/). Bitcoin treasury discovery; distinguish date added, purchase date and holdings, and verify against issuer disclosures. Holdings changes are not fund flows. No automated retrieval or numeric feed: website terms restrict scraping and licensed API access has not been established. No access date or current holdings are claimed.",
+    "This is a bounded source selection, not complete reporting or a full social feed."
+  ]
+}

@@ -1,3 +1,4 @@
+import AssetProgress from './AssetProgress';
 import special from '../../content/specials/ecosystem-nov16-web.json';
 import moon from '../../content/specials/litecoin-to-the-moon-r4.json';
 import s from './ExploreLitecoinStory.module.css';
@@ -9,7 +10,7 @@ const lanes=[
  {number:'02',title:'Testnet builders',asset:'zkLTC',status:'LITEFORGE TESTNET',body:'New infrastructure and lending experiments. Test tokens, source code and a directory are different forms of evidence, not proof of mainnet readiness.',href:moonHref+'#litvm',action:'Inspect the test bench',shape:'testnet'},
  {number:'03',title:'Institutional experiments',asset:'cLTC',status:'GREYWICK: IN BUILD',body:'Different issuers, custody arrangements and settlement systems. A Canton announcement does not establish a native Litecoin integration.',href:moonHref+'#canton',action:'Follow the claim',shape:'institutional'},
 ];
-export default function ExploreLitecoinStory(){return <div className={s.story}>
+export default function ExploreLitecoinStory(){return <div className={s.story}><AssetProgress/>
  <section id="nov16-field-notes" className={s.newEdition} aria-labelledby="explore-fresh-title">
   <div className={s.freshHeading}><p className={s.eyebrow}>THE NEW READING TABLE / NOVEMBER 16, 2026</p><h2 id="explore-fresh-title">The frontier is wider.<br/><em>The evidence stays specific.</em></h2><p>Start with the new reporting. Keep the original dates. Explore the foundations below.</p></div>
   <div className={s.editionGrid}>

@@ -6,7 +6,7 @@ import RegisterCheckpoint from '../../components/RegisterCheckpoint';
 import type { Metadata } from 'next';
 import register from '../../../content/research/litecoin-distribution-latest.json';
 import news from '../../../content/ltc-newsroom-selections/latest.json';
-import directory from '../../../content/research/litvm-ecosystem-20261015.json';
+import directory from '../../../content/research/litvm-ecosystem-20261205.json';
 import { litecoinSources, litecoinStories, litecoinProjects, litecoinSocialChannels } from '../../data/litecoin-editorial';
 import styles from './litecoin.module.css';
 

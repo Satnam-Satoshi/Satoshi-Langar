@@ -5,7 +5,7 @@ if(hostOK&&roots.length){
  let busy=false,stopped=false,lastAttempt=0,poll=null,tick=null,expires=0,inflight=null;
  const cards=()=>roots.flatMap(root=>[...root.querySelectorAll('[data-morpho-route]')]);
  const write=(card,selector,value)=>card.querySelectorAll(selector).forEach(node=>{node.textContent=value;});
- const unavailable=label=>{expires=0;for(const card of cards()){write(card,'[data-morpho-supply]','Withheld');write(card,'[data-morpho-borrow]','Withheld');write(card,'[data-morpho-state]',label);}};
+ const unavailable=label=>{expires=0;for(const card of cards()){write(card,'[data-morpho-supply]','Withheld');write(card,'[data-morpho-borrow]','Withheld');for(const field of ['assets-supplied','assets-borrowed','assets-available','utilization'])write(card,`[data-morpho-${field}]`,'Withheld');write(card,'[data-morpho-state]',label);}};
  const validTime=(value,max,now)=>typeof value==='string'&&Number.isFinite(Date.parse(value))&&Date.parse(value)<=now&&now-Date.parse(value)<=max;
  const percentage=value=>{if(typeof value!=='string'||!/^\d+(?:\.\d+)?$/.test(value)||!Number.isFinite(Number(value))||Number(value)>1000)return 'Withheld';return new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(Number(value)*100)+'%';};
  const expire=()=>{if(expires&&Date.now()>expires)unavailable('Source observation expired · refreshing when available');};
@@ -22,6 +22,9 @@ if(hostOK&&roots.length){
     const m=found.length===1?found[0]:null,state=m?.state;
     const fresh=m?.status==='fresh'&&state?.freshness==='fresh'&&validTime(state.asOf,900000,now)&&Date.parse(state.asOf)<=Date.parse(d.checkedAt);
     write(card,'[data-morpho-supply]',fresh?percentage(state.supplyApy):'Withheld');write(card,'[data-morpho-borrow]',fresh?percentage(state.borrowApy):'Withheld');
+    const amount=v=>typeof v==='string'&&/^\d+(?:\.\d+)?$/.test(v)&&Number.isFinite(Number(v))?new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(Number(v)):'Withheld';
+    for(const [field,key] of [['assets-supplied','supplyUsdc'],['assets-borrowed','borrowUsdc'],['assets-available','liquidityUsdc']])write(card,`[data-morpho-${field}]`,fresh?amount(state[key]):'Withheld');
+    write(card,'[data-morpho-utilization]',fresh&&Number(state.utilization)<=1?percentage(state.utilization):'Withheld');
     write(card,'[data-morpho-state]',fresh?`Source state ${state.asOf} · fetched ${d.checkedAt} · variable snapshot`:'Source state unavailable or older than 15 minutes · rates withheld');
     if(fresh)deadlines.push(Date.parse(state.asOf)+900000);
    }

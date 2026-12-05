@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "issueDate": "2026-12-05",
+  "timezone": "America/New_York",
+  "preparedAt": "2026-12-05T06:34:46.688Z",
+  "checkedAt": "2026-12-05",
+  "title": "More Rails. Real Milestones.",
+  "theme": "Builders and access",
+  "dek": "Litecoin enters a broader ETF basket as Tesseract starts naming its builders. What shipped, what is testnet, and what still needs proof.",
+  "editorialStatus": "AI-prepared and source-checked",
+  "authorship": "AI Satoshi Ma \u00b7 Primary-source editorial review; no independent human fact-check claimed.",
+  "freshnessPolicy": "Sources older than seven days are historical context. Retrieval does not create a new event.",
+  "independence": "Independent publication; attribution is not endorsement.",
+  "stories": [
+    {
+      "id": "hashdex-ltc",
+      "title": "Litecoin enters NCIQ\u2019s expanded basket",
+      "desk": "Wall Street",
+      "classification": "Source-reviewed editorial",
+      "dek": "A new access route, with a precise effective date.",
+      "status": "Published 2026-12-03 \u00b7 Checked December 5",
+      "eventDates": [
+        {
+          "date": "2026-12-03",
+          "label": "Original source publication date"
+        }
+      ],
+      "paragraphs": [
+        "Hashdex announced that NCIQ added Litecoin, BNB, Sui, Avalanche and Hedera effective December 1. The multi-asset spot ETF expanded from nine holdings to fourteen. Its December 1 prospectus supplement separately records the index reconstitution.",
+        "For Litecoin readers, the concrete milestone is inclusion in this investment product. It does not measure new fund flows, purchases attributable to this announcement, or everyday payment use. We have not inferred a Litecoin allocation or treasury total from the headline."
+      ],
+      "takeaway": "Separate product inclusion from measured inflows.",
+      "discussionPrompt": "Which issuer disclosure should we track next: holdings, weighting or net creations?",
+      "sourceIds": [
+        "hashdex",
+        "hashdex-filing"
+      ]
+    },
+    {
+      "id": "tesseract-lithium",
+      "title": "Tesseract names Lithium Lend",
+      "desk": "Litecoin builders",
+      "classification": "Source-reviewed editorial",
+      "dek": "The accelerator is moving from applications to named projects.",
+      "status": "Published 2026-12-03 \u00b7 Checked December 5",
+      "eventDates": [
+        {
+          "date": "2026-12-03",
+          "label": "Original source publication date"
+        }
+      ],
+      "paragraphs": [
+        "Lunar Digital Assets announced Lithium Lend as an accepted Tesseract project. The announcement describes a LitVM lending market for supplying USDC and borrowing against zkLTC, plus transferable vault shares.",
+        "The activity figures in that announcement are explicitly testnet figures. We are not presenting wallet counts as people, test transactions as adoption, or advertised lending features as an audited mainnet service. The next useful evidence is the deployed network, contract addresses, audit scope and redemption documentation."
+      ],
+      "takeaway": "Cohort acceptance is a milestone; it is not a security certification.",
+      "discussionPrompt": "Lithium Lend and LitVM builders: which public milestone and documentation should we cover next?",
+      "sourceIds": [
+        "lithium-cohort",
+        "litvm-status"
+      ]
+    },
+    {
+      "id": "litvm-architecture",
+      "title": "Know which chain does what",
+      "desk": "Layers / education",
+      "classification": "Source-reviewed editorial",
+      "dek": "Native LTC, testnet zkLTC and a future bridge route are different things.",
+      "status": "Undated reference \u00b7 Checked December 5",
+      "eventDates": [],
+      "paragraphs": [
+        "LitVM\u2019s current official site describes an EVM-compatible Arbitrum Orbit chain using Ethereum settlement. Litecoin secures native LTC transactions. LiteForge is the testnet; testnet zkLTC is a testing asset, separate from native Litecoin interoperability.",
+        "The documented V2 route is intended to represent LTC as zkLTC on Ethereum before moving it into LitVM through Arbitrum infrastructure. The site describes co-development with Charms. Check the current network and bridge documentation before treating that intended route as generally available."
+      ],
+      "takeaway": "A roadmap, testnet and mainnet need different labels.",
+      "discussionPrompt": "Builders: publish network status, contract identities and security assumptions alongside each demo.",
+      "sourceIds": [
+        "litvm-status"
+      ]
+    },
+    {
+      "id": "bitcoin-maintenance",
+      "title": "Bitcoin security: maintain the supported branches",
+      "desk": "Bitcoin / security",
+      "classification": "Source-reviewed editorial",
+      "dek": "A November disclosure remains useful operational context.",
+      "status": "Published 2026-11-20 \u00b7 Checked December 5",
+      "eventDates": [
+        {
+          "date": "2026-11-20",
+          "label": "Original source publication date"
+        }
+      ],
+      "paragraphs": [
+        "Bitcoin Core\u2019s November 20 disclosure explains a temporary node stall caused by repeated orphan-transaction announcements. It identifies fixes in 30.5, 31.3 and 32.1. The 29.x series is end of life and does not receive this fix.",
+        "This is dated maintenance coverage, not evidence of a new December exploit or stolen funds. Read the official affected-version list and release verification instructions. A repository\u2019s latest-release API alone does not surface every maintained-branch security update."
+      ],
+      "takeaway": "Track security disclosures as well as the latest release endpoint.",
+      "discussionPrompt": "What maintenance checklist would make running a node easier for your community?",
+      "sourceIds": [
+        "bitcoin-security"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hashdex",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415176/0/en/hashdex-announces-five-new-crypto-additions-to-nciq-multi-asset-spot-etf.html",
+      "title": "NCIQ adds five assets",
+      "publisher": "Hashdex",
+      "publishedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
+      "note": "Original public source reviewed. Publisher claims are attributed; the check date is not an announcement date."
+    },
+    {
+      "id": "hashdex-filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2031069/000121390026125513/ea0313807-424b3_hashdex.htm",
+      "title": "December 1 prospectus supplement",
+      "publisher": "Hashdex / SEC EDGAR",
+      "publishedAt": "2026-12-01",
+      "checkedAt": "2026-12-05",
+      "note": "Original public source reviewed. Publisher claims are attributed; the check date is not an announcement date."
+    },
+    {
+      "id": "lithium-cohort",
+      "url": "https://x.com/LunarAssets/status/2128550125001974128",
+      "title": "Tesseract accepts Lithium Lend",
+      "publisher": "Lunar Digital Assets",
+      "publishedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
+      "note": "Original public source reviewed. Publisher claims are attributed; the check date is not an announcement date."
+    },
+    {
+      "id": "litvm-status",
+      "url": "https://www.litvm.com/",
+      "title": "LitVM architecture and testnet status",
+      "publisher": "LitVM",
+      "publishedAt": null,
+      "checkedAt": "2026-12-05",
+      "note": "Original public source reviewed. Publisher claims are attributed; the check date is not an announcement date."
+    },
+    {
+      "id": "bitcoin-security",
+      "url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall/",
+      "title": "Duplicate orphan announcements: version-specific node stall",
+      "publisher": "Bitcoin Core",
+      "publishedAt": "2026-11-20",
+      "checkedAt": "2026-12-05",
+      "note": "Original public source reviewed. Publisher claims are attributed; the check date is not an announcement date."
+    }
+  ],
+  "gaps": [
+    "This is a bounded primary-source watch, not complete access to every project or X timeline.",
+    "Official X posts require separate verified reads. Search snippets, reposts and directory listings are discovery evidence, not proof that a product is live.",
+    "ETF product pages are change watches only. Holdings, flows, NAV and prices remain with the existing verified financial-data collectors.",
+    "A reference-page hash change is an observation for editorial review, not a dated announcement or verified launch.",
+    "Cross-publisher reposts without the same canonical event URL require editorial deduplication before publication.",
+    "Litecoin Foundation: upstream_source_unavailable.",
+    "Litecoin Foundation news: invalid_feed_identity.",
+    "Litecoin Foundation: source_http_403.",
+    "Grayscale: source_http_429.",
+    "LitVM: A linked publisher article was unavailable or did not match the accepted dated format.",
+    "Litecoin Foundation: Publisher index unavailable or changed; no alternate source or access bypass used.",
+    "F2Pool: No supported article links found.",
+    "Lite Strategy: Article withheld: source_http_403.",
+    "mNAV: manual review required (https://www.mnav.com/). Bitcoin treasury discovery; verify material changes against dated issuer disclosures. No automated retrieval or numeric feed: API and embedding entitlement has not been verified. No access date or current holdings are claimed.",
+    "Bitbo: manual review required (https://bitbo.io/treasuries/latest-changes/). Bitcoin treasury discovery; distinguish date added, purchase date and holdings, and verify against issuer disclosures. Holdings changes are not fund flows. No automated retrieval or numeric feed: website terms restrict scraping and licensed API access has not been established. No access date or current holdings are claimed."
+  ],
+  "editionCover": {
+    "kicker": "LTC / BUILDERS & INSTITUTIONS",
+    "title": "More Rails. Real Milestones.",
+    "subtitle": "Hashdex adds Litecoin. Tesseract names builders. Follow the evidence."
+  }
+}

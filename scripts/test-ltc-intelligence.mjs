@@ -1,6 +1,7 @@
 import test from 'node:test';
+import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
-import { aggregateBlocks, BLOCK_SOURCES, collectIntelligence, compareTransactions, decimal, divideDecimal, intelligenceRequests, MARKET_ROUTES, normalizeMorpho, normalizeMorphoMarket, readBoundedResponse, refreshIntelligenceForPublication, validateIntelligence } from './lib/ltc-intelligence.mjs';
+import { aggregateBlocks, BLOCK_SOURCES, collectIntelligence, compareTransactions, decimal, divideDecimal, intelligenceRequests, MORPHO_QUERY, MARKET_ROUTES, normalizeMorpho, normalizeMorphoMarket, readBoundedResponse, refreshIntelligenceForPublication, validateIntelligence } from './lib/ltc-intelligence.mjs';
 const NOW='2026-10-05T12:00:00.000Z';
 const SECONDS=Date.parse(NOW)/1000;
 const WINDOW={start:'2026-10-04T00:00:00.000Z',end:'2026-10-05T00:00:00.000Z',timezone:'UTC',frequency:'1d'};
@@ -124,4 +125,22 @@ test('malformed first block page and a changed anchor stop a chain without publi
 
 test('invalid UTF-8 cannot acquire a misleading decoded-body hash',async()=>{
   await assert.rejects(readBoundedResponse(new Response(new Uint8Array([255]))));
+});
+
+test('current API query omits unsupported price timestamps while dated market state remains usable',()=>{
+ assert.ok(!MORPHO_QUERY.includes('price { usd timestamp }'));
+ const raw=rawMarket(MARKET_ROUTES[3]);delete raw.loanAsset.price.timestamp;delete raw.collateralAsset.price.timestamp;
+ const result=normalizeMorphoMarket(raw,MARKET_ROUTES[3],{now:NOW});
+ assert.equal(result.status,'fresh');assert.equal(result.state.borrowApy,'0.053');
+ assert.equal(result.prices.usdcUsd.value,null);assert.equal(result.prices.collateralUsd.value,null);
+});
+
+
+test('historical request digest compatibility is exact and rejects arbitrary drift',async()=>{
+ const {snapshot}=await collect();
+ const source=snapshot.sources.find(s=>s.id==='morpho-verified-markets');
+ source.requestSha256=createHash('sha256').update(JSON.stringify({query:MORPHO_QUERY.replaceAll('price { usd }','price { usd timestamp }')})).digest('hex');
+ assert.deepEqual(validateIntelligence(snapshot,{now:NOW}),snapshot);
+ source.requestSha256='a'.repeat(64);
+ assert.throws(()=>validateIntelligence(snapshot,{now:NOW}),/Wrong source request digest/);
 });

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "width": 1200,
+  "height": 630,
+  "editionId": "2026-12-05-r1",
+  "date": "2026-12-05",
+  "featureDate": "2026-12-05",
+  "headline": "More Rails. Real Milestones.",
+  "stories": [
+    {
+      "id": "hashdex-ltc",
+      "title": "Litecoin enters NCIQ’s expanded basket",
+      "desk": "Wall Street",
+      "classification": "Source-reviewed editorial",
+      "sourceDates": [
+        "2026-12-03",
+        "2026-12-01"
+      ],
+      "sourceURLs": [
+        "https://www.globenewswire.com/news-release/2026/12/03/3415176/0/en/hashdex-announces-five-new-crypto-additions-to-nciq-multi-asset-spot-etf.html",
+        "https://www.sec.gov/Archives/edgar/data/2031069/000121390026125513/ea0313807-424b3_hashdex.htm"
+      ]
+    },
+    {
+      "id": "tesseract-lithium",
+      "title": "Tesseract names Lithium Lend",
+      "desk": "Litecoin builders",
+      "classification": "Source-reviewed editorial",
+      "sourceDates": [
+        "2026-12-03",
+        "Publication date not supplied"
+      ],
+      "sourceURLs": [
+        "https://x.com/LunarAssets/status/2128550125001974128",
+        "https://www.litvm.com/"
+      ]
+    },
+    {
+      "id": "litvm-architecture",
+      "title": "Know which chain does what",
+      "desk": "Layers / education",
+      "classification": "Source-reviewed editorial",
+      "sourceDates": [
+        "Publication date not supplied"
+      ],
+      "sourceURLs": [
+        "https://www.litvm.com/"
+      ]
+    }
+  ],
+  "sourceDates": [
+    "2026-12-03",
+    "2026-12-01",
+    "Publication date not supplied"
+  ],
+  "publishedAt": "2026-12-05T06:35:25.488Z",
+  "attribution": "AI-prepared · LTC Media · Read the dated sourcebook",
+  "readURL": "https://ltcmagazine.org/conversations/editions/2026-12-05-r1/",
+  "design": "content-led-news-map-v1",
+  "pngSha256": "b647709161fa99e4d95cdcf9f7377a4d8d4e25793cea0f49001909b46d31ec4c",
+  "svgSha256": "015d0dc4487d37ff92fc8fc3ef0b64c3684be6004e2358216efacca45633f5c5",
+  "pngBytes": 85318,
+  "renderer": "Next ImageResponse · original SVG · explicit Liberation Sans glyphs"
+}

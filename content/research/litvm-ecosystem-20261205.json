@@ -1,0 +1,553 @@
+{
+  "checkedAt": "2026-12-05",
+  "source": "https://testnet.litvm.com/",
+  "scope": "91 entries in the official testnet directory checked December 5. A listing is not a security audit, proof of active users or mainnet availability. Coming-soon labels are publisher supplied. Lester Labs has no destination URL in this directory snapshot; its entry links to the directory.",
+  "projects": [
+    {
+      "category": "INFRASTRUCTURE",
+      "name": "LiteForge Explorer",
+      "url": "https://explorer.testnet.liteforge.zeeve.net/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "INFRASTRUCTURE",
+      "name": "Lester Labs",
+      "url": "https://testnet.litvm.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PREDICTION MARKET",
+      "name": "MidasPredict",
+      "url": "https://midashand.xyz",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "CODING PLATFORM",
+      "name": "Dappit",
+      "url": "https://dappit.io/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "OnmiFun",
+      "url": "https://app.onmi.fun/?chain=LITVM",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "AI",
+      "name": "AutoIncentive",
+      "url": "https://autoincentive.online/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "LiteSwap",
+      "url": "https://liteswap.app/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "ZNS Connect",
+      "url": "https://zns.bio/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PREDICTION MARKET",
+      "name": "Penny4Thots",
+      "url": "https://penny4thots.my/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "WolfDex",
+      "url": "https://wolfdex.lovable.app/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "LitVMSwap",
+      "url": "https://www.litvmswap.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "INFRASTRUCTURE",
+      "name": "Lit Clinic",
+      "url": "https://www.litclinic.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "AI",
+      "name": "AI Deathmatch",
+      "url": "https://www.aideathmatch.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "AUDIT",
+      "name": "LitAudit",
+      "url": "https://litaudit.online/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "SOCIAL",
+      "name": "OnChainGM",
+      "url": "https://onchaingm.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DOMAINS",
+      "name": "InfinityName",
+      "url": "https://infinityname.com/litvm",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "SOCIAL",
+      "name": "Arkada",
+      "url": "https://app.arkada.gg/en/wallet?utm_source=twitter&utm_medium=social&utm_campaign=verification_litvm",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "Addax",
+      "url": "https://www.addax.finance/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "OmniHub",
+      "url": "https://omnihub.xyz/testnet",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "Sweep",
+      "url": "https://sweep.haus/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "LitBillionaire",
+      "url": "https://litlottery.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI",
+      "name": "Drunken Cats",
+      "url": "https://drunkencats.xyz/swap/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI",
+      "name": "LitDeX",
+      "url": "https://litdex.test-hub.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI",
+      "name": "Fenus",
+      "url": "https://www.fenus.xyz",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "Mintbrush",
+      "url": "https://www.usemintbrush.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "StampVM",
+      "url": "https://www.stampvm.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "SOCIAL",
+      "name": "LitNames",
+      "url": "https://www.litnames.space/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "LitiumDEX",
+      "url": "https://litiumdex.org/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PREDICTION MARKET",
+      "name": "Olympus",
+      "url": "https://olympus.omeganetwork.co/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "AI",
+      "name": "LitScore",
+      "url": "https://litscore.site/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI",
+      "name": "Multyra",
+      "url": "https://www.multyra.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI",
+      "name": "WheelX",
+      "url": "https://wheelx.fi/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "LitGames",
+      "url": "https://litgames.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI",
+      "name": "LitStake",
+      "url": "https://www.litstake.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "STABLECOIN",
+      "name": "Forged",
+      "url": "https://forgedusd.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "LitPump",
+      "url": "https://litpump.fun/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "Magentar Finance",
+      "url": "https://www.magnetarfi.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "RPC",
+      "name": "RPC LitVM",
+      "url": "https://rpc-litvm.pro/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "AI",
+      "name": "LitMart",
+      "url": "https://litmart.space/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "Forge Anvil",
+      "url": "https://anvil.forgedusd.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "RWA",
+      "name": "TCG Oracle",
+      "url": "https://the-undesirables.com/litvm",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "FUNDRAISING",
+      "name": "LitGive",
+      "url": "https://www.litgive.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "NFTs2Me",
+      "url": "https://nfts2me.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "SOCIAL",
+      "name": "Paddyzone",
+      "url": "https://litvm.paddyzone.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "Dark Claw",
+      "url": "https://darkclaw-litvm.pages.dev/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "TriviaFi",
+      "url": "https://triviafi.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "Bucky Rewards",
+      "url": "https://buckyr.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "SOCIAL",
+      "name": "Hey",
+      "url": "https://hey.xyz",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "0xPixel",
+      "url": "https://0xnothing.xyz/0xpixel",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "UTILITY",
+      "name": "The Silver Void",
+      "url": "https://www.thesilvervoid.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "INFRASTRUCTURE",
+      "name": "LitAgent",
+      "url": "https://www.litagent.online/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PREDICTION MARKET",
+      "name": "Novyn",
+      "url": "https://novyn.space/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "SOCIAL",
+      "name": "OpenGate",
+      "url": "https://www.opengate.bond/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "ANALYTICS",
+      "name": "LitVM Analytics",
+      "url": "https://litvm-pulse.pro/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "FUNDRAISING",
+      "name": "Aura",
+      "url": "https://beta.auralaunch.org/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "Quiz on LitVM",
+      "url": "https://quizonchain.app/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PERPETUALS",
+      "name": "TachyonFi",
+      "url": "https://tachyonfi.xyz",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PAYMENTS",
+      "name": "LitZap",
+      "url": "https://litzap.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI SUITE",
+      "name": "Athes",
+      "url": "https://www.athes.org/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "LitTown",
+      "url": "https://playlittown.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "YIELD",
+      "name": "MLT Farm",
+      "url": "https://mltfarm.xyz/app",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PAYMENTS",
+      "name": "LitVMPay",
+      "url": "https://app.litvmpay.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "ANALYTICS",
+      "name": "Vein",
+      "url": "https://usevein.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "Nexus Arena",
+      "url": "https://nexusarena.pro/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "LTC Lottery NFT",
+      "url": "https://www.ltclotterynft.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PAYMENTS",
+      "name": "Lunaria",
+      "url": "https://lunariaprotocol.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "0xPump",
+      "url": "https://0xnothing.xyz/0xPump",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "Grassland Forest",
+      "url": "https://grasslandforest.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "QUEST PLATFORM",
+      "name": "Superboard",
+      "url": "https://www.superboard.xyz/campaigns/exploring-liteforge",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "Vibeswap",
+      "url": "https://vibeswap.net/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "NFT",
+      "name": "SilverPaws",
+      "url": "https://silverpaws.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEFI",
+      "name": "0xFi",
+      "url": "https://0xnothing.xyz/0xFi",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "ORVEX",
+      "url": "https://www.orvexdex.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "LitVMSwap Launch",
+      "url": "https://litvmswap.com/launch",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX AGGREGATOR",
+      "name": "LitRoute",
+      "url": "https://litroute.xyz",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "Bulion",
+      "url": "https://app.bulion.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "Flipit",
+      "url": "https://flipit.lol/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LP BONDS",
+      "name": "GonnaMakeIt",
+      "url": "https://www.gonnamakeit.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "LitShares",
+      "url": "https://litshares.pro/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "LitVM Games",
+      "url": "https://www.litvm.games/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LENDING",
+      "name": "Lithium",
+      "url": "https://www.lithiumlend.com/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "Notus",
+      "url": "https://notus-pad.fun/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "VEYRA",
+      "url": "https://www.veyrawld.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "PAYMENTS",
+      "name": "LitStreams",
+      "url": "https://litstreams.site/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "AI",
+      "name": "Primer",
+      "url": "https://www.primer.systems/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "VERIFICATION",
+      "name": "PLEMY Protocol",
+      "url": "https://plemyprotocol.xyz/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "DEX",
+      "name": "Balary",
+      "url": "https://www.balary.lol/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "GAMING",
+      "name": "Lester's Arcade",
+      "url": "https://lestersarcade.io/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "LAUNCHPAD",
+      "name": "Megalith",
+      "url": "https://www.megalith.money/",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "ANALYTICS",
+      "name": "Litehouse Bot",
+      "url": "https://t.me/litehousebot",
+      "stage": "Listed in testnet directory; deployment not independently verified"
+    },
+    {
+      "category": "Coming Soon",
+      "name": "More Apps",
+      "url": "#",
+      "stage": "Coming soon in directory"
+    }
+  ]
+}

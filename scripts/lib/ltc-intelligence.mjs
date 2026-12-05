@@ -27,8 +27,11 @@ export const MARKET_ROUTES = Object.freeze([
   route('base-cbbtc', '0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836', 8453, 'Base', 'cbBTC', '0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf', '0.86', '0x663BECd10daE6C4A3Dcd89F1d76c1174199639B9', '0x46415998764C29aB2a25CbeA6254146D50D22687'),
   route('base-cbltc', '0x9125d0fa03c3137166df68bcc72283477830de2a4a5536512374c573ad4583c3', 8453, 'Base', 'cbLTC', '0xcb17C9Db87B595717C857a08468793f5bAb6445F', '0.625', '0x47f961E6653423A77b1EF8Fb680eE53bf7d8a00d', '0x46415998764C29aB2a25CbeA6254146D50D22687'),
 ]);
-export const MORPHO_QUERY = `{ markets(first: 4, where: {chainId_in: [5042,8453], uniqueKey_in: ${JSON.stringify(MARKET_ROUTES.map(r => r.marketId))}}) { items { marketId lltv oracle { address } irmAddress chain { id } loanAsset { address symbol decimals chain { id } price { usd timestamp } } collateralAsset { address symbol decimals chain { id } price { usd timestamp } } state { timestamp supplyApy borrowApy liquidityAssets supplyAssets borrowAssets utilization } } } }`;
+// AssetPrice has no source timestamp in the current public schema. Query its
+// value without inventing an as-of time; normalizePrice withholds undated prices.
+export const MORPHO_QUERY = `{ markets(first: 4, where: {chainId_in: [5042,8453], uniqueKey_in: ${JSON.stringify(MARKET_ROUTES.map(r => r.marketId))}}) { items { marketId lltv oracle { address } irmAddress chain { id } loanAsset { address symbol decimals chain { id } price { usd } } collateralAsset { address symbol decimals chain { id } price { usd } } state { timestamp supplyApy borrowApy liquidityAssets supplyAssets borrowAssets utilization } } } }`;
 const MORPHO_BODY = JSON.stringify({ query: MORPHO_QUERY });
+const LEGACY_MORPHO_BODY = JSON.stringify({ query: MORPHO_QUERY.replaceAll('price { usd }', 'price { usd timestamp }') });
 const UNITS = Object.freeze({ transactions: 'transactions', blocks: 'blocks', activeAddresses: 'addresses', feesNative: 'native coin', meanFeeNative: 'native coin per transaction' });
 const NOTES = Object.freeze([
   'LTC Media sums explorer-reported base-chain transaction counts, including coinbase transactions, for blocks whose median time falls inside the completed UTC day. Transactions are not payments or unique people.',
@@ -264,7 +267,8 @@ function allowedKeys(object, keys) { check(object && typeof object === 'object' 
 function validateSource(source,request,collectedMs) {
   allowedKeys(source,['id','url','method','parserVersion','retrievedAt','sha256','requestSha256','httpStatus','status','requestedWindow','error','pages']);
   check(source.id===request.id && source.url===request.url && source.method===request.method && source.parserVersion===INTELLIGENCE_VERSION,'Wrong intelligence source registry');
-  check(source.requestSha256===(request.body?sha256(request.body):null),'Wrong source request digest');
+  const historicalRequest = source.id===MORPHO_ID && collectedMs<Date.parse('2026-12-05T00:00:00Z') && source.requestSha256===sha256(LEGACY_MORPHO_BODY);
+  check(historicalRequest || source.requestSha256===(request.body?sha256(request.body):null),'Wrong source request digest');
   if(request.requestedWindow) equal(source.requestedWindow,request.requestedWindow,'Wrong source window');
   if(source.status==='deferred'){check(BLOCK_SOURCES.some(s=>s.id===source.id)&&source.retrievedAt===null&&source.sha256===null&&source.httpStatus===null&&source.pages?.length===0&&source.error==='Public block API rate limited earlier this run; no retry.','Invalid deferred source');return;}
   const fetched=stamp(source.retrievedAt);check(fetched<=collectedMs && collectedMs-fetched<=3_600_000,'Invalid intelligence retrieval timestamp');
