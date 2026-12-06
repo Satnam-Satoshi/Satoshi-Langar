@@ -1,3 +1,4 @@
+import { validateManualBaseline } from './cloud-ltc-manual-baseline.mjs';
 import { validPublicationDate, publicationDate } from './cloud-ltc-daily-admission.mjs';
 import { createHash } from 'node:crypto';
 
@@ -37,6 +38,7 @@ export function assertF33ArchivedLineage(document) {
 }
 
 function configCheck(c) {
+  if (c?.manualBaseline) { validateManualBaseline(c.manualBaseline); check(c.previousDeployment === c.manualBaseline.deployment, 'manual_baseline_binding'); }
   check(c?.schemaVersion === 1 && c.kind === 'f33-fresh-website-admission' &&
     ['snapshotSha256', 'retirementSha256', 'implementationSha256', 'writerExclusionSha256', 'completionReceiptSha256'].every(k => sha(c[k])) &&
     /^[a-f0-9]{40}$/.test(c.sourceCommit ?? '') && /^dpl_[A-Za-z0-9_]+$/.test(c.previousDeployment ?? '') &&
@@ -53,7 +55,7 @@ export function proposeF33FreshAdmission(snapshot, configuration) {
   check(snapshot?.f33Retirement && f33Digest(snapshot) === c.snapshotSha256 &&
     f33Digest(snapshot.f33Retirement) === c.retirementSha256 && snapshot.paused === true &&
     snapshot.restoreHold === false && snapshot.fence === 34 && snapshot.lease === null &&
-    !snapshot.f33FreshAdmission && snapshot.latestRelease?.deployment === c.previousDeployment &&
+    !snapshot.f33FreshAdmission && (c.manualBaseline ? f33Digest(snapshot.latestRelease) === c.manualBaseline.previousCloudReleaseSha256 : snapshot.latestRelease?.deployment === c.previousDeployment) &&
     Object.values(snapshot.intents).every(row => ['confirmed', 'not-applied'].includes(row.status)), 'snapshot_changed');
   const original = structuredClone(snapshot), r = original.f33Retirement;
   delete original.f33Retirement; Object.assign(original, r.originalFields);

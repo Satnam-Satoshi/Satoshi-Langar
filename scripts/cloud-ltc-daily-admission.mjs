@@ -1,3 +1,4 @@
+import { activeManualBaseline } from './cloud-ltc-manual-baseline.mjs';
 import { createHash } from 'node:crypto';
 
 const check = (value, code) => { if (!value) throw new Error(code); };
@@ -41,4 +42,10 @@ export function assertDailyPublicationAvailable(document, date) {
   const verifiedDate = publicationDate(verifiedAt);
   check(editionDate <= date && verifiedDate <= date, 'publication_clock_before_checkpoint');
   if (editionDate === date || verifiedDate === date) throw new DailyPublicationComplete(release);
+  const manual = activeManualBaseline(document);
+  if (manual) {
+    const manualDate = manual.editionId.slice(0, 10), checkedDate = publicationDate(Date.parse(manual.verifiedAt));
+    check(manualDate <= date && checkedDate <= date, 'publication_clock_before_checkpoint');
+    if (manualDate === date || checkedDate === date) throw new DailyPublicationComplete(manual);
+  }
 }
