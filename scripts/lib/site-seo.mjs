@@ -4,6 +4,17 @@ export const SEO_SITES = Object.freeze({
   community: Object.freeze({ origin: 'https://satnamsatoshi.com', name: 'Satnam Satoshi', fallbackImage: '/brand/satnam-launch-share.png', about: '/about/' }),
   magazine: Object.freeze({ origin: 'https://ltcmagazine.org', name: 'LTC Magazine', fallbackImage: '/brand/ltc-launch-share.png', about: '/conversations/about/' }),
 });
+// Keep these evergreen images scoped to the two share entry points. Edition
+// pages, including future issues, continue to use their own story artwork.
+const HOME_SHARE_CARDS = Object.freeze({
+  '/': { path: '/brand/satnam-satoshi-open-table-share-v1.jpg', alt: 'Satnam Satoshi: Open money. Open minds. An open table. Illustrated community table.' },
+  '/conversations/': { path: '/brand/ltc-magazine-newsroom-share-v1.jpg', alt: 'LTC Magazine: Litecoin, Bitcoin and the people building what comes next. Follow the work. Read the evidence. Illustrated newspaper and network.' },
+});
+const HOME_IMAGE_PROPERTIES = Object.freeze({
+  'og:image:type': 'image/jpeg',
+  'og:image:width': '1200',
+  'og:image:height': '630',
+});
 const XML_HEAD = '<?xml version="1.0" encoding="UTF-8"?>';
 const SITE_SCHEMA = 'http://www.sitemaps.org/schemas/sitemap/0.9';
 const assert = (condition, message) => { if (!condition) throw new Error(message); };
@@ -68,11 +79,12 @@ export function seoModel(html, file, { editions = [] } = {}) {
   assert(description.length <= 2000, `Excessive description: ${file}`);
   const candidate = imageCandidate(metaValue(head, 'og:image'), policy.site) ??
     [...mainHtml(html).matchAll(/<img\b[^>]*>/gi)].map(([tag]) => imageCandidate(attrsOf(tag).src, policy.site)).find(Boolean);
-  const image = candidate ?? `${policy.site.origin}${policy.site.fallbackImage}`;
+  const shareCard = HOME_SHARE_CARDS[policy.route];
+  const image = (shareCard && `${policy.site.origin}${shareCard.path}`) ?? candidate ?? `${policy.site.origin}${policy.site.fallbackImage}`;
   const existingRobots = metaValue(head, 'robots') ?? '';
   const noindex = policy.excluded || /(?:^|[,\s])noindex(?:$|[,\s])/i.test(existingRobots);
   const robots = noindex ? `noindex, ${policy.privateEntry || /nofollow/i.test(existingRobots) ? 'nofollow' : 'follow'}` : 'index, follow, max-image-preview:large';
-  const model = { ...policy, title, description, image, noindex, robots };
+  const model = { ...policy, title, description, image, shareCard, noindex, robots };
   return model;
 }
 
@@ -102,8 +114,8 @@ export function applySiteSeo(html, file, options = {}) {
   const model = seoModel(html, file, options);
   const tag = (name, content, property = false) => `<meta ${property ? 'property' : 'name'}="${name}" content="${escapeSeoText(content)}"/>`;
   const metadata = `<link rel="canonical" href="${model.canonical}"/>` + tag('robots', model.robots) +
-    tag('og:type', model.edition ? 'article' : 'website', true) + tag('og:site_name', model.site.name, true) + tag('og:title', model.title, true) + tag('og:description', model.description, true) + tag('og:url', model.canonical, true) + tag('og:image', model.image, true) + tag('og:image:alt', model.title, true) +
-    tag('twitter:card', 'summary_large_image') + tag('twitter:title', model.title) + tag('twitter:description', model.description) + tag('twitter:image', model.image) + tag('twitter:image:alt', model.title) +
+    tag('og:type', model.edition ? 'article' : 'website', true) + tag('og:site_name', model.site.name, true) + tag('og:title', model.title, true) + tag('og:description', model.description, true) + tag('og:url', model.canonical, true) + tag('og:image', model.image, true) + (model.shareCard ? Object.entries(HOME_IMAGE_PROPERTIES).map(([name, value]) => tag(name, value, true)).join('') : '') + tag('og:image:alt', model.shareCard?.alt ?? model.title, true) +
+    tag('twitter:card', 'summary_large_image') + tag('twitter:title', model.title) + tag('twitter:description', model.description) + tag('twitter:image', model.image) + tag('twitter:image:alt', model.shareCard?.alt ?? model.title) +
     (model.noindex ? '' : `<script type="application/ld+json" data-site-seo="v1">${safeSeoJson(structuredSeo(model))}</script>`);
   const output = html.replace(/<head\b[^>]*>([\s\S]*?)<\/head>/i, (whole, head) => {
     const cleaned = head.replace(/<link\b[^>]*>/gi, tag => attrsOf(tag).rel?.toLowerCase() === 'canonical' ? '' : tag)
@@ -143,6 +155,7 @@ export function validatePageSeo(html, file, { editions = [], assetPaths } = {}) 
   if (links.length !== 1 || links[0].href !== model.canonical) failures.push('canonical differs from route/domain policy');
   const tags = metaTags(head);
   const expected = { robots: model.robots, 'og:type': model.edition ? 'article' : 'website', 'og:site_name': model.site.name, 'og:title': model.title, 'og:description': model.description, 'og:url': model.canonical, 'og:image': model.image, 'twitter:card': 'summary_large_image', 'twitter:title': model.title, 'twitter:description': model.description, 'twitter:image': model.image };
+  if (model.shareCard) Object.assign(expected, HOME_IMAGE_PROPERTIES, { 'og:image:alt': model.shareCard.alt, 'twitter:image:alt': model.shareCard.alt });
   for (const [name, value] of Object.entries(expected)) {
     const matches = tags.filter(attrs => (attrs.name ?? attrs.property)?.toLowerCase() === name);
     if (matches.length !== 1 || matches[0].content !== value) failures.push(`invalid or duplicate ${name}`);

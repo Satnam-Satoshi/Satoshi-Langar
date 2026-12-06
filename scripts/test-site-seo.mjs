@@ -8,7 +8,7 @@ const editions = [
   { id: '2026-10-04-r1', date: '2026-10-04', revision: 1, status: 'published', title: 'The earlier day', dek: 'A different day.', publishedAt: '2026-10-04T14:00:00.000Z' },
 ];
 const doc = ({ title = 'A real page title', description = 'A real page description.', head = '', main = '' } = {}) => `<!doctype html><html lang="en"><head><meta charset="utf-8"/><title>${title}</title><meta name="description" content="${description}"/>${head}</head><body><main><h1>Visible heading</h1><a href="../../join/index.html#start">Join</a>${main}</main></body></html>`;
-const assets = new Set(['brand/satnam-launch-share.png', 'brand/ltc-launch-share.png', 'magazine/daily/cover.jpg', 'magazine/proof-of-birthday/front.jpg', 'home/community.jpg']);
+const assets = new Set(['brand/satnam-satoshi-open-table-share-v1.jpg', 'brand/ltc-magazine-newsroom-share-v1.jpg', 'brand/satnam-launch-share.png', 'brand/ltc-launch-share.png', 'magazine/daily/cover.jpg', 'magazine/proof-of-birthday/front.jpg', 'home/community.jpg']);
 const render = (file, input = doc()) => applySiteSeo(input, file, { editions });
 const validate = (html, file, assetPaths = assets) => validatePageSeo(html, file, { editions, assetPaths }).failures;
 const structured = html => JSON.parse(html.match(/<script type="application\/ld\+json" data-site-seo="v1">([\s\S]*?)<\/script>/)[1]);
@@ -58,13 +58,13 @@ test('actual title/description become unique branded large share metadata, repla
 });
 
 test('uses a valid existing cover, then a real content image, then the appropriate local fallback', () => {
-  const og = render('conversations/index.html', doc({ head: '<meta property="og:image" content="https://satnamsatoshi.com/magazine/daily/cover.jpg"/>', main: '<img src="/magazine/proof-of-birthday/front.jpg"/>' }));
+  const og = render('conversations/archive/index.html', doc({ head: '<meta property="og:image" content="https://satnamsatoshi.com/magazine/daily/cover.jpg"/>', main: '<img src="/magazine/proof-of-birthday/front.jpg"/>' }));
   assert.equal(og.model.image, 'https://ltcmagazine.org/magazine/daily/cover.jpg');
   const body = render('conversations/specials/proof-of-birthday/index.html', doc({ head: '<meta property="og:image" content="https://evil.example/tracker.jpg"/>', main: '<img src="/brand/ltc-media-logo.svg"/><img src="/magazine/proof-of-birthday/front.jpg"/>' }));
   assert.equal(body.model.image, 'https://ltcmagazine.org/magazine/proof-of-birthday/front.jpg');
   assert.equal(render('langar/index.html').model.image, `${SEO_SITES.community.origin}${SEO_SITES.community.fallbackImage}`);
   assert.equal(render('conversations/archive/index.html').model.image, `${SEO_SITES.magazine.origin}${SEO_SITES.magazine.fallbackImage}`);
-  assert.match(validate(og.html, 'conversations/index.html', new Set()).join(' '), /share image is absent/);
+  assert.match(validate(og.html, 'conversations/archive/index.html', new Set()).join(' '), /share image is absent/);
 });
 
 test('auth/private entry, error, print and retired routes are explicitly noindex and excluded from discovery', () => {
@@ -174,4 +174,26 @@ test('export validator rejects wrong canonical, duplicated share tags, unsafe JS
     html.replace('"headline":"A corrected record"', '"headline":"Invented headline"'),
   ];
   for (const altered of cases) assert.ok(validate(altered, file).length > 0);
+});
+
+test('both homepages use distinct fixed-size mission cards instead of inherited or dated covers', () => {
+  const input = doc({ head: '<meta property="og:image" content="/magazine/daily/cover.jpg"/><meta property="og:image:width" content="1086"/>' });
+  for (const [file, image] of [
+    ['index.html', 'https://satnamsatoshi.com/brand/satnam-satoshi-open-table-share-v1.jpg'],
+    ['conversations/index.html', 'https://ltcmagazine.org/brand/ltc-magazine-newsroom-share-v1.jpg'],
+  ]) {
+    const { html, model } = render(file, input);
+    assert.equal(model.image, image);
+    assert.ok(html.includes('property="og:image:width" content="1200"'));
+    assert.ok(html.includes('property="og:image:height" content="630"'));
+    assert.ok(html.includes('property="og:image:type" content="image/jpeg"'));
+    assert.ok(html.includes(`name="twitter:image" content="${image}"`));
+    assert.equal(html.split('</head>')[1], input.split('</head>')[1]);
+    assert.deepEqual(validate(html, file), []);
+    assert.match(validate(html.replace('content="1200"', 'content="1086"'), file).join(' '), /invalid or duplicate og:image:width/);
+    assert.match(validate(html, file, new Set()).join(' '), /share image is absent/);
+  }
+  const { html, model } = render('conversations/editions/2026-10-05/index.html', input);
+  assert.equal(model.image, 'https://ltcmagazine.org/magazine/daily/cover.jpg');
+  assert.doesNotMatch(html, /og:image:width/);
 });
