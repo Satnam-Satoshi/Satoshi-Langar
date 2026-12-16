@@ -25,7 +25,7 @@ export default function HomeFront() {
   const issueHref = issue ? editionDateHref(issue.date) : '/conversations/archive/';
 
   return <div className={styles.front}>
-    <QuantumFollowupFeature/><MoonHomeFeature primaryHeading/><LunarHomeFeature/>
+    <QuantumFollowupFeature/><MoonHomeFeature/><LunarHomeFeature/>
     <LitecoinEventsFeature/>
     <div className={styles.lead}>
       <section className={styles.community} aria-labelledby="home-title">

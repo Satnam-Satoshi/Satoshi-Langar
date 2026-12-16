@@ -1,3 +1,4 @@
+import EditorialFront from '../components/EditorialFront';
 import CantonBreakingFeature from '../components/CantonBreakingFeature';
 import QuantumFollowupFeature from '../components/QuantumFollowupFeature';
 import LunarHomeFeature from '../components/LunarHomeFeature';
@@ -53,13 +54,7 @@ export default function ConversationsPage(){
  const layout=issue?.presentation?.artDirection?.layout??(['folio','atlas','dispatch'] as const)[Number(issue?.date.slice(-2)??0)%3];
  return <main className={styles.front} data-site="magazine" data-palette={palette} data-layout={layout} data-newsroom-date={issue?.date}>
  {issue?.date === '2026-11-09' && <p><a href="/magazine/daily/2026-11-09/full-reader.html">Read the complete November 9 editorial: all desks, tables and sources →</a></p>}
- <header className={styles.magazineMasthead}>
-   <div>
-     <p className={styles.eyebrow}>Lunch Time Conversations</p>
-     <h1><span>LTC</span> Magazine</h1>
-   </div>
-   <p>Independent reporting on Bitcoin, Litecoin and the people building with them.</p>
- </header>
+ <EditorialFront/>
  <nav className={styles.departments} aria-label="Magazine departments">
    <a href="#featured-moon">Featured: Moon ↓</a><a href="#daily">Daily issue ↓</a><a href="https://litecoinregister.com/">Litecoin Register ↗</a><a href="https://www.mnav.com/">mNAV ↗</a><a href="https://bitbo.io/treasuries/latest-changes/">Bitbo · Latest changes ↗</a>
    <a href="#source-desk">Source desk</a>

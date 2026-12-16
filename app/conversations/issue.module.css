@@ -219,3 +219,10 @@
 .readerBrand{font-family:var(--font-sans);font-weight:900}.readerBar{border-top:4px solid #f7931a;background:#fffaf1}.sectionNumber{font-family:var(--font-sans);font-weight:900}.recordCard{border-top:4px solid #f7931a}.recordCard strong{font-family:var(--font-sans);font-weight:900;font-variant-numeric:tabular-nums}
 @media(max-width:700px){.editionDesk{grid-template-columns:1fr;gap:22px;padding:25px 20px}.editionDesk h2{font-size:36px}.editionDesk nav{gap:5px 14px}}
 @media print{.editionDesk{color:#171b1f;background:white;border-color:#171b1f}.editionDesk h2 span,.editionDesk>div:first-child>p{color:#171b1f}.editionDesk nav{display:none}}
+
+/* Sunday Review reading surface. Preserve each edition's original jacket and figures. */
+.issue[data-reader-layout]{--paper:#faf6ec;--ink:#122340;--orange:#ae400c;--line:#c9c4b7;background:var(--paper);color:var(--ink)}
+.issue .stories .spreadHeader h2{font:normal clamp(34px,4vw,58px)/1.05 Georgia,serif;letter-spacing:-.044em;text-wrap:balance}
+.issue .stories .spreadBody>p:not(.evidenceLinks){font:normal clamp(18px,1.5vw,21px)/1.64 Georgia,serif;max-width:63ch;text-wrap:pretty}
+.issue .spreadHeader .sectionNumber{font-family:Georgia,serif;font-style:italic;color:var(--orange)}
+.issue .stories .spreadBody p.leadParagraph::first-letter{color:var(--orange);font-size:1.45em;line-height:1}
