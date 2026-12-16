@@ -94,3 +94,12 @@ await mkdir(path.join(target,'data/ltc-extras'),{recursive:true});
 await copyFile('content/ltc-extras/2026-10-06-delorean-r1.json',path.join(target,'data/ltc-extras/2026-10-06-delorean-r1.json'));
 
 await copyFile('content/ltc-extras/2026-10-06-delorean-r2.json',path.join(target,'data/ltc-extras/2026-10-06-delorean-r2.json'));
+
+// Add a reading path around standalone issues while preserving original anchors.
+for (const slug of ['litecoin-on-canton','litecoin-quantum','one-output-not-an-upgrade','privacy-is-a-choice','lunar-digital-assets']) {
+ const file = path.join(target,'conversations/specials',slug,'index.html');
+ const html = await readFile(file,'utf8');
+ const nav = '<nav data-sitewide-journey aria-label="More from LTC Magazine" style="background:#101d31;color:#fff;padding:2rem 6%;display:flex;flex-wrap:wrap;gap:1.3rem;position:static"><strong>Beyond this issue</strong>' +
+ [['specials/litecoin-on-canton','Litecoin on Canton'],['specials/2026-11-16-ecosystem','One family, many frontiers'],['specials/litecoin-to-the-moon','Litecoin to the Moon'],['start','Open the learning library'],['archive','Archived editions keep their original dates']].filter(([route])=>route!=='specials/'+slug).map(([route,label])=>'<a style="color:#ffc078" href="../../'+route+'/index.html">'+label+'</a>').join('')+'</nav>';
+ await writeFile(file,html.replace('<main','<div id="main-content"><main').replace('</main>','</main></div>').replace('</body>',nav+'</body>'));
+}

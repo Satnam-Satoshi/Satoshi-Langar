@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "newsroom-20261205T064223Z",
-  "date": "2026-12-05",
-  "preparedAt": "2026-12-05T06:42:23.947Z",
+  "id": "newsroom-20261216T024716Z",
+  "date": "2026-12-15",
+  "preparedAt": "2026-12-16T02:47:16.011Z",
   "classification": "Dated newsroom update",
   "byline": "AI Satoshi Ma · Automated source desk",
   "sources": [
@@ -12,28 +12,28 @@
       "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
       "kind": "primary",
       "parserVersion": "ibit-csv-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "collected",
       "httpStatus": 200,
-      "sourceAsOf": "2026-12-03",
-      "sourceSha256": "ecb75a0cf1874a322eeb2f0af1129e0f339e70886a7b463dd53c5fe2c19c03cf",
+      "sourceAsOf": "2026-12-14",
+      "sourceSha256": "0b3b384407310434830ffa3b781806757ec8dd0d59091a67597f017c46ac63fd",
       "freshness": "dated-observation",
       "observations": [
         {
           "metric": "fund_btc_quantity",
           "label": "IBIT reported BTC holdings",
-          "value": "720683.53120",
+          "value": "706991.98050",
           "unit": "BTC",
-          "effectiveAt": "2026-12-03",
+          "effectiveAt": "2026-12-14",
           "timePrecision": "date",
           "classification": "issuer-reported"
         },
         {
           "metric": "fund_shares_outstanding",
           "label": "IBIT shares outstanding",
-          "value": "1287600000.00",
+          "value": "1255400000.00",
           "unit": "shares",
-          "effectiveAt": "2026-12-03",
+          "effectiveAt": "2026-12-14",
           "timePrecision": "date",
           "classification": "issuer-reported"
         }
@@ -46,11 +46,11 @@
       "url": "https://api.github.com/repos/bitcoin/bitcoin/releases/latest",
       "kind": "primary",
       "parserVersion": "github-release-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "collected",
       "httpStatus": 200,
       "sourceAsOf": "2026-10-28T14:23:53Z",
-      "sourceSha256": "e315405bcf332689d6403f4fb2568644ac5cf249490e6def196bb2195d3ce3cb",
+      "sourceSha256": "ef2ceca463f87b56df7dfd5c69d4c0f2deecfa42db1920a7019a26150def1ba7",
       "freshness": "dated-event",
       "observations": [
         {
@@ -71,11 +71,11 @@
       "url": "https://api.github.com/repos/litecoin-project/litecoin/releases/latest",
       "kind": "primary",
       "parserVersion": "github-litecoin-release-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "collected",
       "httpStatus": 200,
       "sourceAsOf": "2026-09-12T12:06:49Z",
-      "sourceSha256": "aa52a3f4343765252b5ddd220c83b920466e1717e19ccc372bdf1c925d9f7823",
+      "sourceSha256": "2889a91ccd2fe0f60fb14ff6fc6a7408477c3fa74d2a5c2066c726811585464f",
       "freshness": "dated-event",
       "observations": [
         {
@@ -96,11 +96,11 @@
       "url": "https://api.github.com/repos/lightningnetwork/lnd/releases/latest",
       "kind": "primary",
       "parserVersion": "github-lnd-release-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "collected",
       "httpStatus": 200,
       "sourceAsOf": "2026-11-11T20:41:18Z",
-      "sourceSha256": "dca63cae917be642685b21e1c71cdc2559b317abb686c912168b400b98a4769e",
+      "sourceSha256": "bcc1203b7f6992f20db374a046d31b50940e09ff5c2b2e0b5ead88af62e685da",
       "freshness": "dated-event",
       "observations": [
         {
@@ -121,7 +121,7 @@
       "url": "https://www.strategy.com/notes",
       "kind": "primary",
       "parserVersion": "source-check-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "unavailable",
       "httpStatus": 403,
       "sourceAsOf": null,
@@ -136,11 +136,11 @@
       "url": "https://coinshares.com/etp/physical-bitcoin/",
       "kind": "primary",
       "parserVersion": "source-check-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "reference-retrieved",
       "httpStatus": 200,
       "sourceAsOf": null,
-      "sourceSha256": "b268e8ea7a2df1255350ebd92ffc0f0d895ff130001b9f5065ee7cd6149ef658",
+      "sourceSha256": "3d3ab8bf89ab689ffaad4af5b24e8cc62b546ff04c436590908e0be40a270f5a",
       "freshness": "unknown",
       "observations": null,
       "errorCode": null
@@ -151,7 +151,7 @@
       "url": "https://www.sec.gov/newsroom/press-releases",
       "kind": "primary",
       "parserVersion": "source-check-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "unavailable",
       "httpStatus": 403,
       "sourceAsOf": null,
@@ -166,11 +166,11 @@
       "url": "https://www.litecoinregister.com/",
       "kind": "secondary",
       "parserVersion": "source-check-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "reference-retrieved",
       "httpStatus": 200,
       "sourceAsOf": null,
-      "sourceSha256": "3bf4d60266d0d2c63015fdb2b07f49744aad8ccce1747865c68d782f1b507758",
+      "sourceSha256": "caa5ded9d65f476ac0fec078fd802c08ef2d871291f9905ad0b2ca84e55c2ee9",
       "freshness": "unknown",
       "observations": null,
       "errorCode": null
@@ -181,19 +181,19 @@
       "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
       "kind": "primary",
       "parserVersion": "coinbase-btc-ticker-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "collected",
       "httpStatus": 200,
-      "sourceAsOf": "2026-12-05T06:35:24.537Z",
-      "sourceSha256": "af79e4070418a29e5200b11100c6069f58550fab4172e130cc7e741fa98e30ce",
+      "sourceAsOf": "2026-12-16T02:44:41.684Z",
+      "sourceSha256": "f86053c4e8f4d61e0d7bb15d09792de01da97df5cb89d513a4d5b79188189a29",
       "freshness": "dated-observation",
       "observations": [
         {
           "metric": "btc_usd_last_trade",
           "label": "BTC/USD last trade · Coinbase Exchange",
-          "value": "44632.58",
+          "value": "44779.78",
           "unit": "USD",
-          "effectiveAt": "2026-12-05T06:35:24.537Z",
+          "effectiveAt": "2026-12-16T02:44:41.684Z",
           "timePrecision": "second",
           "classification": "venue-reported"
         }
@@ -206,19 +206,19 @@
       "url": "https://api.exchange.coinbase.com/products/LTC-USD/ticker",
       "kind": "primary",
       "parserVersion": "coinbase-ltc-ticker-v1",
-      "checkedAt": "2026-12-05T06:35:25.435Z",
+      "checkedAt": "2026-12-16T02:44:44.815Z",
       "status": "collected",
       "httpStatus": 200,
-      "sourceAsOf": "2026-12-05T06:35:24.209Z",
-      "sourceSha256": "c7767e90f06306cfabc7691851e6a10b57ade7bfde94bc894875f2f9941177da",
+      "sourceAsOf": "2026-12-16T02:44:41.528Z",
+      "sourceSha256": "797508011e5d49c1862441d0ffd9d52ddb7f95485baf794872f5e5471912ee2b",
       "freshness": "dated-observation",
       "observations": [
         {
           "metric": "ltc_usd_last_trade",
           "label": "LTC/USD last trade · Coinbase Exchange",
-          "value": "34.023",
+          "value": "42.432",
           "unit": "USD",
-          "effectiveAt": "2026-12-05T06:35:24.209Z",
+          "effectiveAt": "2026-12-16T02:44:41.528Z",
           "timePrecision": "second",
           "classification": "venue-reported"
         }
@@ -230,13 +230,13 @@
     {
       "id": "coinbase-btc-usd",
       "desk": "Market snapshot",
-      "headline": "BTC/USD last trade: $44,632.58",
-      "effectiveAt": "2026-12-05T06:35:24.537Z",
+      "headline": "BTC/USD last trade: $44,779.78",
+      "effectiveAt": "2026-12-16T02:44:41.684Z",
       "sourceIds": [
         "coinbase-btc-usd"
       ],
       "paragraphs": [
-        "Coinbase Exchange returned a BTC/USD last trade of $44,632.58, timestamped 2026-12-05T06:35:24.537Z. This venue-reported trade was retrieved at 2026-12-05T06:35:25.435Z; the two times are recorded separately.",
+        "Coinbase Exchange returned a BTC/USD last trade of $44,779.78, timestamped 2026-12-16T02:44:41.684Z. This venue-reported trade was retrieved at 2026-12-16T02:44:44.815Z; the two times are recorded separately.",
         "This is one exchange’s sampled last trade, not a global reference price, a live quote after publication or a 24-hour closing price. It does not establish a return, market-wide volume or a trend.",
         "For newcomers: a quote belongs to a venue, a trading pair and a moment. For experienced readers: inspect the exact decimal value, source timestamp and parser in the sourcebook before making comparisons."
       ]
@@ -244,13 +244,13 @@
     {
       "id": "coinbase-ltc-usd",
       "desk": "Market snapshot",
-      "headline": "LTC/USD last trade: $34.023",
-      "effectiveAt": "2026-12-05T06:35:24.209Z",
+      "headline": "LTC/USD last trade: $42.432",
+      "effectiveAt": "2026-12-16T02:44:41.528Z",
       "sourceIds": [
         "coinbase-ltc-usd"
       ],
       "paragraphs": [
-        "Coinbase Exchange returned a LTC/USD last trade of $34.023, timestamped 2026-12-05T06:35:24.209Z. This venue-reported trade was retrieved at 2026-12-05T06:35:25.435Z; the two times are recorded separately.",
+        "Coinbase Exchange returned a LTC/USD last trade of $42.432, timestamped 2026-12-16T02:44:41.528Z. This venue-reported trade was retrieved at 2026-12-16T02:44:44.815Z; the two times are recorded separately.",
         "This is one exchange’s sampled last trade, not a global reference price, a live quote after publication or a 24-hour closing price. It does not establish a return, market-wide volume or a trend.",
         "For newcomers: a quote belongs to a venue, a trading pair and a moment. For experienced readers: inspect the exact decimal value, source timestamp and parser in the sourcebook before making comparisons."
       ]
@@ -258,13 +258,13 @@
     {
       "id": "ibit-holdings",
       "desk": "Wall Street & institutions",
-      "headline": "IBIT’s dated holdings record: December 3, 2026",
-      "effectiveAt": "2026-12-03",
+      "headline": "IBIT’s dated holdings record: December 14, 2026",
+      "effectiveAt": "2026-12-14",
       "sourceIds": [
         "ibit-holdings"
       ],
       "paragraphs": [
-        "The iShares Bitcoin Trust ETF holdings file reports 720,683.53120 BTC and 1,287,600,000.00 shares outstanding as of December 3, 2026. The source supplies a date, not an intraday timestamp.",
+        "The iShares Bitcoin Trust ETF holdings file reports 706,991.98050 BTC and 1,255,400,000.00 shares outstanding as of December 14, 2026. The source supplies a date, not an intraday timestamp.",
         "This is an issuer-reported balance at a point in time. It is not a live price, independently audited total or measurement of money entering the fund. Holdings changes alone are not ETF flows.",
         "For newcomers: read the “as of” date before comparing a number. For experienced readers: the source notebook preserves the exact decimal strings, parser version and retrieved-file hash for this observation."
       ]
@@ -313,9 +313,9 @@
   "intelligence": {
     "schemaVersion": 1,
     "parserVersion": "ltc-intelligence-v1",
-    "collectedAt": "2026-12-05T06:40:03.285Z",
-    "evaluatedAt": "2026-12-05T06:42:23.947Z",
-    "asOfDate": "2026-12-05",
+    "collectedAt": "2026-12-16T02:47:04.588Z",
+    "evaluatedAt": "2026-12-16T02:47:16.011Z",
+    "asOfDate": "2026-12-15",
     "timeZone": "America/New_York",
     "network": {
       "status": "fresh",
@@ -325,158 +325,158 @@
         "litecoin-blocks"
       ],
       "window": {
-        "start": "2026-12-04T00:00:00.000Z",
-        "end": "2026-12-05T00:00:00.000Z",
+        "start": "2026-12-15T00:00:00.000Z",
+        "end": "2026-12-16T00:00:00.000Z",
         "timezone": "UTC",
         "frequency": "1d"
       },
       "assets": [
         {
           "asset": "BTC",
-          "transactions": "430627",
-          "blocks": "130",
+          "transactions": "586343",
+          "blocks": "137",
           "feesNative": null,
           "meanFeeNative": null,
           "activeAddresses": null,
           "verification": {
             "method": "median-time-past",
-            "scannedBlocks": 170,
+            "scannedBlocks": 160,
             "tip": {
-              "height": 978842,
-              "hash": "000000000000000000019d53079f47cc5b443b89281bafdaf071f45cfebb3793",
-              "medianTime": "2026-12-05T05:23:12.000Z"
+              "height": 980357,
+              "hash": "00000000000000000000a629c3e58e3063ad48e7c4b5d25e7c01d45500397fae",
+              "medianTime": "2026-12-16T02:02:32.000Z"
             },
             "lowerBoundary": {
-              "height": 978673,
-              "hash": "00000000000000000001c863b81a3b5f4298bfa79ee786a956344abff74aa61c",
-              "medianTime": "2026-12-03T22:07:02.000Z"
+              "height": 980198,
+              "hash": "00000000000000000001fe79a732fa1b9f0a4ba75b7b8f7ffc33fc31b0f17fd6",
+              "medianTime": "2026-12-14T22:09:35.000Z"
             },
             "firstBlock": {
-              "height": 978682,
-              "hash": "000000000000000000015d245e57a8eee2de25bec877074a4de45a8d7febbfdf",
-              "medianTime": "2026-12-04T00:00:44.000Z"
+              "height": 980207,
+              "hash": "00000000000000000000e66d4ad9d082523110969977bfbc21e1e0f2181b90c4",
+              "medianTime": "2026-12-15T00:01:10.000Z"
             },
             "lastBlock": {
-              "height": 978811,
-              "hash": "000000000000000000013336d9de7d1fbcf343597986fb25030bae199ef62565",
-              "medianTime": "2026-12-04T23:53:41.000Z"
+              "height": 980343,
+              "hash": "000000000000000000006e6ae7f51295e40121e9c7cda08429680e39844534de",
+              "medianTime": "2026-12-15T23:55:28.000Z"
             }
           }
         },
         {
           "asset": "LTC",
-          "transactions": "163343",
-          "blocks": "539",
+          "transactions": "150700",
+          "blocks": "557",
           "feesNative": null,
           "meanFeeNative": null,
           "activeAddresses": null,
           "verification": {
             "method": "median-time-past",
-            "scannedBlocks": 690,
+            "scannedBlocks": 620,
             "tip": {
-              "height": 3224626,
-              "hash": "763658bf699d468ab7883b5ea5faebaad09a747a2742b8084abc5f36d123d168",
-              "medianTime": "2026-12-05T06:20:49.000Z"
+              "height": 3230728,
+              "hash": "48c764cb408f621159e86ee4a0af795efba83a2c6160cb9780d6b9ad6e459dc3",
+              "medianTime": "2026-12-16T02:24:51.000Z"
             },
             "lowerBoundary": {
-              "height": 3223937,
-              "hash": "833ec7ecfbffb876040afe8816bab9ba1ab623cb287f0596a9f33fbb07822c99",
-              "medianTime": "2026-12-03T23:52:53.000Z"
+              "height": 3230109,
+              "hash": "a8e5eee85753cf91dc6d3bf11a402eb95bb1e23e0aa8ec4e31e5d77be59bafd5",
+              "medianTime": "2026-12-14T23:42:14.000Z"
             },
             "firstBlock": {
-              "height": 3223938,
-              "hash": "201fbec055073c64405de4188d2b6e659e06b3d57db211a0636633bd15824458",
-              "medianTime": "2026-12-04T00:02:11.000Z"
+              "height": 3230117,
+              "hash": "5783c17654bdafe3d2bd976f261b73b4ad0394ca25f77d5883f061e2900bd48e",
+              "medianTime": "2026-12-15T00:00:14.000Z"
             },
             "lastBlock": {
-              "height": 3224476,
-              "hash": "08df04433607c8b3123452e2570a678a783e19369338c3151c06da111d8461cd",
-              "medianTime": "2026-12-04T23:58:59.000Z"
+              "height": 3230673,
+              "hash": "387a722876026d5ec75e60ea4680fcaf2cf955f5f5b029aa32388530c733c069",
+              "medianTime": "2026-12-15T23:58:37.000Z"
             }
           }
         }
       ],
       "comparison": {
-        "transactionRatioLtcToBtc": "0.379314348612",
-        "transactionDifferenceLtcMinusBtc": "-267284"
+        "transactionRatioLtcToBtc": "0.257016797335",
+        "transactionDifferenceLtcMinusBtc": "-435643"
       },
       "history": [
         {
           "window": {
-            "start": "2026-12-04T00:00:00.000Z",
-            "end": "2026-12-05T00:00:00.000Z",
+            "start": "2026-12-15T00:00:00.000Z",
+            "end": "2026-12-16T00:00:00.000Z",
             "timezone": "UTC",
             "frequency": "1d"
           },
           "assets": [
             {
               "asset": "BTC",
-              "transactions": "430627",
-              "blocks": "130",
+              "transactions": "586343",
+              "blocks": "137",
               "feesNative": null,
               "meanFeeNative": null,
               "activeAddresses": null,
               "verification": {
                 "method": "median-time-past",
-                "scannedBlocks": 170,
+                "scannedBlocks": 160,
                 "tip": {
-                  "height": 978842,
-                  "hash": "000000000000000000019d53079f47cc5b443b89281bafdaf071f45cfebb3793",
-                  "medianTime": "2026-12-05T05:23:12.000Z"
+                  "height": 980357,
+                  "hash": "00000000000000000000a629c3e58e3063ad48e7c4b5d25e7c01d45500397fae",
+                  "medianTime": "2026-12-16T02:02:32.000Z"
                 },
                 "lowerBoundary": {
-                  "height": 978673,
-                  "hash": "00000000000000000001c863b81a3b5f4298bfa79ee786a956344abff74aa61c",
-                  "medianTime": "2026-12-03T22:07:02.000Z"
+                  "height": 980198,
+                  "hash": "00000000000000000001fe79a732fa1b9f0a4ba75b7b8f7ffc33fc31b0f17fd6",
+                  "medianTime": "2026-12-14T22:09:35.000Z"
                 },
                 "firstBlock": {
-                  "height": 978682,
-                  "hash": "000000000000000000015d245e57a8eee2de25bec877074a4de45a8d7febbfdf",
-                  "medianTime": "2026-12-04T00:00:44.000Z"
+                  "height": 980207,
+                  "hash": "00000000000000000000e66d4ad9d082523110969977bfbc21e1e0f2181b90c4",
+                  "medianTime": "2026-12-15T00:01:10.000Z"
                 },
                 "lastBlock": {
-                  "height": 978811,
-                  "hash": "000000000000000000013336d9de7d1fbcf343597986fb25030bae199ef62565",
-                  "medianTime": "2026-12-04T23:53:41.000Z"
+                  "height": 980343,
+                  "hash": "000000000000000000006e6ae7f51295e40121e9c7cda08429680e39844534de",
+                  "medianTime": "2026-12-15T23:55:28.000Z"
                 }
               }
             },
             {
               "asset": "LTC",
-              "transactions": "163343",
-              "blocks": "539",
+              "transactions": "150700",
+              "blocks": "557",
               "feesNative": null,
               "meanFeeNative": null,
               "activeAddresses": null,
               "verification": {
                 "method": "median-time-past",
-                "scannedBlocks": 690,
+                "scannedBlocks": 620,
                 "tip": {
-                  "height": 3224626,
-                  "hash": "763658bf699d468ab7883b5ea5faebaad09a747a2742b8084abc5f36d123d168",
-                  "medianTime": "2026-12-05T06:20:49.000Z"
+                  "height": 3230728,
+                  "hash": "48c764cb408f621159e86ee4a0af795efba83a2c6160cb9780d6b9ad6e459dc3",
+                  "medianTime": "2026-12-16T02:24:51.000Z"
                 },
                 "lowerBoundary": {
-                  "height": 3223937,
-                  "hash": "833ec7ecfbffb876040afe8816bab9ba1ab623cb287f0596a9f33fbb07822c99",
-                  "medianTime": "2026-12-03T23:52:53.000Z"
+                  "height": 3230109,
+                  "hash": "a8e5eee85753cf91dc6d3bf11a402eb95bb1e23e0aa8ec4e31e5d77be59bafd5",
+                  "medianTime": "2026-12-14T23:42:14.000Z"
                 },
                 "firstBlock": {
-                  "height": 3223938,
-                  "hash": "201fbec055073c64405de4188d2b6e659e06b3d57db211a0636633bd15824458",
-                  "medianTime": "2026-12-04T00:02:11.000Z"
+                  "height": 3230117,
+                  "hash": "5783c17654bdafe3d2bd976f261b73b4ad0394ca25f77d5883f061e2900bd48e",
+                  "medianTime": "2026-12-15T00:00:14.000Z"
                 },
                 "lastBlock": {
-                  "height": 3224476,
-                  "hash": "08df04433607c8b3123452e2570a678a783e19369338c3151c06da111d8461cd",
-                  "medianTime": "2026-12-04T23:58:59.000Z"
+                  "height": 3230673,
+                  "hash": "387a722876026d5ec75e60ea4680fcaf2cf955f5f5b029aa32388530c733c069",
+                  "medianTime": "2026-12-15T23:58:37.000Z"
                 }
               }
             }
           ],
           "comparison": {
-            "transactionRatioLtcToBtc": "0.379314348612",
-            "transactionDifferenceLtcMinusBtc": "-267284"
+            "transactionRatioLtcToBtc": "0.257016797335",
+            "transactionDifferenceLtcMinusBtc": "-435643"
           }
         }
       ],
@@ -516,16 +516,16 @@
         "oracleAddress": "0x2AA87fF48933Ce6aBA240BEE916Fc2e6Ec1e51Ab",
         "irmAddress": "0xF02615d094Fc02fC031C35fe705e175aA4653f20",
         "sourceId": "morpho-verified-markets",
-        "status": "fresh",
+        "status": "stale",
         "state": {
-          "asOf": "2026-12-05T06:33:29.000Z",
-          "freshness": "fresh",
-          "borrowApy": "0.01903388278498506",
-          "supplyApy": "0.009272469838373983",
-          "utilization": "0.48951164696113153",
-          "liquidityUsdc": "81666320.368686",
-          "supplyUsdc": "159976853.306324",
-          "borrowUsdc": "78310532.937638"
+          "asOf": "2026-12-16T02:09:29.000Z",
+          "freshness": "stale",
+          "borrowApy": null,
+          "supplyApy": null,
+          "utilization": null,
+          "liquidityUsdc": null,
+          "supplyUsdc": null,
+          "borrowUsdc": null
         },
         "prices": {
           "collateralUsd": {
@@ -542,6 +542,7 @@
           }
         },
         "gaps": [
+          "State is older than 15 minutes; rates and liquidity are withheld.",
           "One or more token prices are unavailable or older than 15 minutes."
         ]
       },
@@ -566,7 +567,7 @@
         "sourceId": "morpho-verified-markets",
         "status": "stale",
         "state": {
-          "asOf": "2026-12-05T06:05:40.000Z",
+          "asOf": "2026-12-16T02:05:38.000Z",
           "freshness": "stale",
           "borrowApy": null,
           "supplyApy": null,
@@ -615,14 +616,14 @@
         "sourceId": "morpho-verified-markets",
         "status": "fresh",
         "state": {
-          "asOf": "2026-12-05T06:39:57.000Z",
+          "asOf": "2026-12-16T02:46:58.000Z",
           "freshness": "fresh",
-          "borrowApy": "0.0477698374486418",
-          "supplyApy": "0.039014670519397346",
-          "utilization": "0.8201800154189618",
-          "liquidityUsdc": "231582135.00479",
-          "supplyUsdc": "1287855382.394522",
-          "borrowUsdc": "1056273247.389732"
+          "borrowApy": "0.05582604233601366",
+          "supplyApy": "0.05033741304813691",
+          "utilization": "0.9040565020287589",
+          "liquidityUsdc": "103913177.86256",
+          "supplyUsdc": "1083066388.654161",
+          "borrowUsdc": "979153210.791601"
         },
         "prices": {
           "collateralUsd": {
@@ -663,14 +664,14 @@
         "sourceId": "morpho-verified-markets",
         "status": "fresh",
         "state": {
-          "asOf": "2026-12-05T06:33:46.000Z",
+          "asOf": "2026-12-16T02:45:39.000Z",
           "freshness": "fresh",
-          "borrowApy": "0.06027380574520453",
-          "supplyApy": "0.04861679793513672",
-          "utilization": "0.8111096206137303",
-          "liquidityUsdc": "111156.035098",
-          "supplyUsdc": "588468.483462",
-          "borrowUsdc": "477312.448364"
+          "borrowApy": "0.06936853942585286",
+          "supplyApy": "0.06244900504767186",
+          "utilization": "0.9032076788748689",
+          "liquidityUsdc": "50153.513795",
+          "supplyUsdc": "518155.9158",
+          "borrowUsdc": "468002.402005"
         },
         "prices": {
           "collateralUsd": {
@@ -697,128 +698,122 @@
         "url": "https://mempool.space/api/blocks",
         "method": "GET",
         "parserVersion": "ltc-intelligence-v1",
-        "retrievedAt": "2026-12-05T06:38:07.468Z",
-        "sha256": "66198e9198df3226b92a48af446f307cfcd89976114862efcea0ce95f867be79",
+        "retrievedAt": "2026-12-16T02:45:16.819Z",
+        "sha256": "f8815096267d2f96ce0a3364a67e60de284cd6899bbcc7f616cdcec55af54995",
         "requestSha256": null,
         "httpStatus": 200,
         "status": "retrieved",
         "requestedWindow": {
-          "start": "2026-12-04T00:00:00.000Z",
-          "end": "2026-12-05T00:00:00.000Z"
+          "start": "2026-12-15T00:00:00.000Z",
+          "end": "2026-12-16T00:00:00.000Z"
         },
         "pages": [
           {
             "url": "https://mempool.space/api/block-height/0",
-            "retrievedAt": "2026-12-05T06:37:35.277Z",
+            "retrievedAt": "2026-12-16T02:44:47.354Z",
             "sha256": "09f663de96be771f50cab5ded00256ffe63773e2eaa9a604092951cc3d7c6621",
             "httpStatus": 200
           },
           {
             "url": "https://mempool.space/api/blocks",
-            "retrievedAt": "2026-12-05T06:37:37.072Z",
-            "sha256": "a4fd0a668b7698b4712cab795e89944981be2bd1b54dae6a3269fb756e1af07b",
+            "retrievedAt": "2026-12-16T02:44:49.039Z",
+            "sha256": "2345bf1930d1864ffad5b2e1a8f1e223cf9d0721b952145e112eecc7fc3103c9",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978832",
-            "retrievedAt": "2026-12-05T06:37:38.912Z",
-            "sha256": "6f640219f018eb12701907f564a206ec8dc3fc5d06eb5934b340d2f29aa730c5",
+            "url": "https://mempool.space/api/blocks/980347",
+            "retrievedAt": "2026-12-16T02:44:50.744Z",
+            "sha256": "dac58e127a16304ca038fc0aed12a2a35b24bc1fc7185e6907735e3dfab711c0",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978822",
-            "retrievedAt": "2026-12-05T06:37:40.728Z",
-            "sha256": "b42bcff069453180b4d173b6eb60c45fc0c14b916b4182b3af5766d7bd12d414",
+            "url": "https://mempool.space/api/blocks/980337",
+            "retrievedAt": "2026-12-16T02:44:52.444Z",
+            "sha256": "704cc24e86e66a81bacaa7af5d5b7d96ee1b5a93f0c76f38920e945f522f4017",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978812",
-            "retrievedAt": "2026-12-05T06:37:42.482Z",
-            "sha256": "61d7106321491933f58f9de1a5ab1d7f8447c1e50ce27836c6114e7a78fe71f6",
+            "url": "https://mempool.space/api/blocks/980327",
+            "retrievedAt": "2026-12-16T02:44:54.175Z",
+            "sha256": "3ed35b91240dfdae15e6af4b310e07edf9809af9ed1b69221e71651607b9fda8",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978802",
-            "retrievedAt": "2026-12-05T06:37:44.240Z",
-            "sha256": "6fd492f01da663f98c857c24ba19a36a345ab9ea5566a0489670bb91a312f04f",
+            "url": "https://mempool.space/api/blocks/980317",
+            "retrievedAt": "2026-12-16T02:44:56.002Z",
+            "sha256": "e1415ea6ec128f7c1c9b95422193c16f32beced0b254fba0985701112848aca2",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978792",
-            "retrievedAt": "2026-12-05T06:37:45.996Z",
-            "sha256": "c20c91523a197b7870a8c3fb6e6b57cb7a4d130dafe01b30fad8f97d239b3271",
+            "url": "https://mempool.space/api/blocks/980307",
+            "retrievedAt": "2026-12-16T02:44:57.977Z",
+            "sha256": "180717c14f7d12b72198ea68e7f80eb5d8048ee292f056b29f58efdb6b658e9e",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978782",
-            "retrievedAt": "2026-12-05T06:37:47.826Z",
-            "sha256": "ac0715d4c4bdc05f4aa032145fadd8892e973397cea500fb98ade9a38c413d32",
+            "url": "https://mempool.space/api/blocks/980297",
+            "retrievedAt": "2026-12-16T02:44:59.653Z",
+            "sha256": "506c865ff4b0eb8f8e966f36c54baeb8483ff48d3036b333a8822e2001d351b9",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978772",
-            "retrievedAt": "2026-12-05T06:37:49.642Z",
-            "sha256": "06fa50281f9cb562fec115857552dbba8415d26deec273ade8240cceacad940a",
+            "url": "https://mempool.space/api/blocks/980287",
+            "retrievedAt": "2026-12-16T02:45:01.603Z",
+            "sha256": "463e4526be3e78f9f888963647e8909c92bb84607f37770cf68f41158710cca0",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978762",
-            "retrievedAt": "2026-12-05T06:37:51.400Z",
-            "sha256": "9608fe58deb6021992c0b58fcb44a331ea0050369ba2f777a4b85f754ee3d80f",
+            "url": "https://mempool.space/api/blocks/980277",
+            "retrievedAt": "2026-12-16T02:45:03.319Z",
+            "sha256": "871beb4cb25c91f9bb3588218776cb94c2c10b5f40fd082aa57a575b57384402",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978752",
-            "retrievedAt": "2026-12-05T06:37:53.153Z",
-            "sha256": "301b00ea610229b21d81913e220746b5225ba2a8061870589aec25804e68f322",
+            "url": "https://mempool.space/api/blocks/980267",
+            "retrievedAt": "2026-12-16T02:45:04.999Z",
+            "sha256": "13da36651ec2601193d5d1699f9054b183022a0450257f27dad4bfd168b35aaf",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978742",
-            "retrievedAt": "2026-12-05T06:37:54.907Z",
-            "sha256": "68eb8e53a36817810a2525309affaf84ba700b5439b1151aa7421dbce35b8624",
+            "url": "https://mempool.space/api/blocks/980257",
+            "retrievedAt": "2026-12-16T02:45:06.683Z",
+            "sha256": "e4ae8ad199ff65324d8a1020c787d1fad9ebdd2362a66cb93447f324ff257e57",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978732",
-            "retrievedAt": "2026-12-05T06:37:56.738Z",
-            "sha256": "6c20d17b9c7563774b57c329e8720b4e3e4e8c16944acb804fbf2bf9f118e536",
+            "url": "https://mempool.space/api/blocks/980247",
+            "retrievedAt": "2026-12-16T02:45:08.340Z",
+            "sha256": "24bbea094b55bb599df08f90a9410b9179fc540e8c0a28df38ad46adbf3f1719",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978722",
-            "retrievedAt": "2026-12-05T06:37:58.554Z",
-            "sha256": "e823703b0ccec6ee1acbe6499307c2f10d2b41c7dfcd62ab680762121f11a047",
+            "url": "https://mempool.space/api/blocks/980237",
+            "retrievedAt": "2026-12-16T02:45:10.005Z",
+            "sha256": "7ef64324ff50fc54d257b48c58f948b61eef286a3e85f118698620991dc8a39b",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978712",
-            "retrievedAt": "2026-12-05T06:38:00.307Z",
-            "sha256": "f0ca7e0748b6e0708f6138c07132b5f03190d350123f53d84bb3814818be3628",
+            "url": "https://mempool.space/api/blocks/980227",
+            "retrievedAt": "2026-12-16T02:45:11.748Z",
+            "sha256": "49e26d320c58bc9d808284a6514dc791947544e6ac2bd26822856536b88f0cab",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978702",
-            "retrievedAt": "2026-12-05T06:38:02.079Z",
-            "sha256": "283cb163f0004a7c48f7ab4eb495ff5cb0e2b1c41d44d763e1cfd4fe546f065c",
+            "url": "https://mempool.space/api/blocks/980217",
+            "retrievedAt": "2026-12-16T02:45:13.426Z",
+            "sha256": "ecb56dc7b2a89eb7dd329db90a2df70202a6187c6acb9f569ebfc54cf31e6fed",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978692",
-            "retrievedAt": "2026-12-05T06:38:03.836Z",
-            "sha256": "b5f9003e4323229aeec0c30fe788fca5e192441ccf98d99039cb47c2e83c2262",
+            "url": "https://mempool.space/api/blocks/980207",
+            "retrievedAt": "2026-12-16T02:45:15.141Z",
+            "sha256": "affb0fb5533f09f3fa696e7f68572b16303d8a96badc4ccc5f324f65b117ac3f",
             "httpStatus": 200
           },
           {
-            "url": "https://mempool.space/api/blocks/978682",
-            "retrievedAt": "2026-12-05T06:38:05.650Z",
-            "sha256": "148fff71d638d575c1f0f7aa3df006d21f133a953ab0e6ce5390c44d9bf6eb0c",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://mempool.space/api/block-height/978842",
-            "retrievedAt": "2026-12-05T06:38:07.468Z",
-            "sha256": "3acee726fa3f457f91dc0c963b51e82cc7166d438efdb6bd78fc55270c83adf8",
+            "url": "https://mempool.space/api/block-height/980357",
+            "retrievedAt": "2026-12-16T02:45:16.819Z",
+            "sha256": "bf5d285f6f16e7fff79a53004e004ecbc6784025de4573c3cee8706329a2a405",
             "httpStatus": 200
           }
         ]
@@ -828,440 +823,398 @@
         "url": "https://litecoinspace.org/api/blocks",
         "method": "GET",
         "parserVersion": "ltc-intelligence-v1",
-        "retrievedAt": "2026-12-05T06:40:02.861Z",
-        "sha256": "4a2c7c836875c0e0143ef0f5c55533a0a438967eaf5e410f10b1e1be0ebea8d9",
+        "retrievedAt": "2026-12-16T02:47:03.574Z",
+        "sha256": "9ed81400d440cb154b6f496f815850b700320b0e55f49c10a0777c7a1b367e81",
         "requestSha256": null,
         "httpStatus": 200,
         "status": "retrieved",
         "requestedWindow": {
-          "start": "2026-12-04T00:00:00.000Z",
-          "end": "2026-12-05T00:00:00.000Z"
+          "start": "2026-12-15T00:00:00.000Z",
+          "end": "2026-12-16T00:00:00.000Z"
         },
         "pages": [
           {
             "url": "https://litecoinspace.org/api/block-height/0",
-            "retrievedAt": "2026-12-05T06:38:07.753Z",
+            "retrievedAt": "2026-12-16T02:45:17.690Z",
             "sha256": "53abac3872cb6bc6e2de9967e98d5c446216f39bbe1499123fa7ea8495ae2d1e",
             "httpStatus": 200
           },
           {
             "url": "https://litecoinspace.org/api/blocks",
-            "retrievedAt": "2026-12-05T06:38:09.431Z",
-            "sha256": "44ae7f308ccde1c1c62eab6a86dc2e966b5b4e6507d8ba9972c709c44bd90eb2",
+            "retrievedAt": "2026-12-16T02:45:19.326Z",
+            "sha256": "a04b9c22af7606e6912b072dbea64298dc295ec4576837550b1bc59d28f2a28d",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224616",
-            "retrievedAt": "2026-12-05T06:38:11.061Z",
-            "sha256": "1cb68242a79d62e4ce2335e4e94b54c6d3ad73bc525a8e61114bc803da91e443",
+            "url": "https://litecoinspace.org/api/blocks/3230718",
+            "retrievedAt": "2026-12-16T02:45:21.010Z",
+            "sha256": "ecf413ba3de6c8e5ba21e34d700519b29a7df76c79203dd5e782f619244741d9",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224606",
-            "retrievedAt": "2026-12-05T06:38:12.696Z",
-            "sha256": "bba30924434cfde735552d9b5c82de3b7631475712fa9b1e933c89f881d5c801",
+            "url": "https://litecoinspace.org/api/blocks/3230708",
+            "retrievedAt": "2026-12-16T02:45:22.666Z",
+            "sha256": "591356a4f7752700e2d3c56fc87cfca75a1ca304e82c983a5c72deea8dbca524",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224596",
-            "retrievedAt": "2026-12-05T06:38:14.322Z",
-            "sha256": "7781adb8b2fc2fdb59616c3f32477168a767c1941024b927188c1a095cab238d",
+            "url": "https://litecoinspace.org/api/blocks/3230698",
+            "retrievedAt": "2026-12-16T02:45:24.578Z",
+            "sha256": "0434716a936ac61e7d65a61c689279ddb97418c7defe7186735be7e4626b0e92",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224586",
-            "retrievedAt": "2026-12-05T06:38:15.936Z",
-            "sha256": "681a8223534dfa430c6f246d089894271381727062d68777399d922e166ae5fa",
+            "url": "https://litecoinspace.org/api/blocks/3230688",
+            "retrievedAt": "2026-12-16T02:45:26.225Z",
+            "sha256": "922b5cd2197de838dceca897ec32ef73a05f144806f8af0238289c58fb6e9a0c",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224576",
-            "retrievedAt": "2026-12-05T06:38:17.552Z",
-            "sha256": "5c0e7df314aff8ff4ad43e1a8da3becd6b6864a3728e4b30f69b4d42f1afe7d9",
+            "url": "https://litecoinspace.org/api/blocks/3230678",
+            "retrievedAt": "2026-12-16T02:45:27.952Z",
+            "sha256": "9be370c080271b30c2737fb48b1a16e7e410eae0a17493821e73cb6eb629bf04",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224566",
-            "retrievedAt": "2026-12-05T06:38:19.167Z",
-            "sha256": "775b30ea3489bffd0185f77c79ed59951cb0ad0cac6baf33cc5a505dd79620ae",
+            "url": "https://litecoinspace.org/api/blocks/3230668",
+            "retrievedAt": "2026-12-16T02:45:29.675Z",
+            "sha256": "d99597e665d259d98338c779c88f140a79b896c2dcb042e065917a7843f0fce7",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224556",
-            "retrievedAt": "2026-12-05T06:38:20.856Z",
-            "sha256": "a5f98881847e55c5d188d0c5c6330baeaa9447edf28f203de8bc51f378180dcb",
+            "url": "https://litecoinspace.org/api/blocks/3230658",
+            "retrievedAt": "2026-12-16T02:45:31.739Z",
+            "sha256": "782d80ed606c7abffd44e673e2f3aa84a435b437caad01cde4630133bd623fd5",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224546",
-            "retrievedAt": "2026-12-05T06:38:22.534Z",
-            "sha256": "537bb6e44e6be3ebc6a47bcdcedf82d41b2ef5298ecd12c5c12b3a0f557609e4",
+            "url": "https://litecoinspace.org/api/blocks/3230648",
+            "retrievedAt": "2026-12-16T02:45:33.433Z",
+            "sha256": "94c4756440875414aca6228f020d0fc54ae7be5a370f0f3a10ca3586582080b1",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224536",
-            "retrievedAt": "2026-12-05T06:38:24.153Z",
-            "sha256": "ba6cfabb6442664d08222bf3c75500b003f2b62b992368706009d642a287fdeb",
+            "url": "https://litecoinspace.org/api/blocks/3230638",
+            "retrievedAt": "2026-12-16T02:45:35.624Z",
+            "sha256": "eec1573ae3d3fbfe18780c735ebbf5218fcd8846aeb18241c3ef5df33080d4b8",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224526",
-            "retrievedAt": "2026-12-05T06:38:25.770Z",
-            "sha256": "c5836d60a70efcbcbfed29bcb70922d608c3757fb1292c0e3b2f73124cf382e3",
+            "url": "https://litecoinspace.org/api/blocks/3230628",
+            "retrievedAt": "2026-12-16T02:45:37.284Z",
+            "sha256": "62fc4a69b2cc295ed8d8492c0e03963e84b25400e95e9656de35db93a54816fa",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224516",
-            "retrievedAt": "2026-12-05T06:38:27.399Z",
-            "sha256": "6b374658442b6750d52ded58acaeb8c270e0cb611ba68c2d5a4398ae812d27df",
+            "url": "https://litecoinspace.org/api/blocks/3230618",
+            "retrievedAt": "2026-12-16T02:45:39.076Z",
+            "sha256": "0e53405755c16cd20d2e194603acf710b5e8b7bb4f16d365cee395bc1ce24820",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224506",
-            "retrievedAt": "2026-12-05T06:38:29.020Z",
-            "sha256": "d724d47e6cbe1ee4ec57393592fda8d89726737b5ebb549662958bc68f72fdff",
+            "url": "https://litecoinspace.org/api/blocks/3230608",
+            "retrievedAt": "2026-12-16T02:45:40.703Z",
+            "sha256": "29d47b4f5d52611331c63b3d6f9156ecc1950db8cea24c6185ce0dd8cd3ab245",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224496",
-            "retrievedAt": "2026-12-05T06:38:30.633Z",
-            "sha256": "4af0e3974190f014ffbe8f4886f6ba46c57743e59b601cfeb1be50989814c351",
+            "url": "https://litecoinspace.org/api/blocks/3230598",
+            "retrievedAt": "2026-12-16T02:45:42.388Z",
+            "sha256": "6831c3b3b0db8c622399dac8ed396341f97b3ac6d52c31a6a362e83753fa61fa",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224486",
-            "retrievedAt": "2026-12-05T06:38:32.263Z",
-            "sha256": "7a1794b51ea44a86e37f2c8ffb3898ff785491664fe2b7e92c5ce0f81d3edd46",
+            "url": "https://litecoinspace.org/api/blocks/3230588",
+            "retrievedAt": "2026-12-16T02:45:44.081Z",
+            "sha256": "fb2e02fa636b0ea6c613f85020456439f51eeb1c61dcda4b0b1cb1c1adef4e83",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224476",
-            "retrievedAt": "2026-12-05T06:38:33.961Z",
-            "sha256": "303f22f14509f5224949f00cf7e36fb5ea45ed1e6b955d48e984e98e91b0a808",
+            "url": "https://litecoinspace.org/api/blocks/3230578",
+            "retrievedAt": "2026-12-16T02:45:45.721Z",
+            "sha256": "4dd7d786165533dd61cb9e45b60b001906421584c0d2274f1da7e768dc429718",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224466",
-            "retrievedAt": "2026-12-05T06:38:35.640Z",
-            "sha256": "2fca4b79e7bab486634d3b5555b272c0fa294aa3ff5c69175ab38098be72a07a",
+            "url": "https://litecoinspace.org/api/blocks/3230568",
+            "retrievedAt": "2026-12-16T02:45:47.354Z",
+            "sha256": "caeff2629b01f2c24f6f783c8bf669d6c73934e1ff8f0af167111173139cbefd",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224456",
-            "retrievedAt": "2026-12-05T06:38:37.281Z",
-            "sha256": "b7635da59880d0396a3533d3882aed1e8b901756d285afde8d8f4e93a6eb52cc",
+            "url": "https://litecoinspace.org/api/blocks/3230558",
+            "retrievedAt": "2026-12-16T02:45:49.093Z",
+            "sha256": "54f9437849ea4a1352d32be72d621cf1efb11b3484575b3359a35c31fde3f74a",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224446",
-            "retrievedAt": "2026-12-05T06:38:38.918Z",
-            "sha256": "e27b38a7a05f15ba484dbcb827855ba2c2125f56a0dd7f01c32b4519a7b62faa",
+            "url": "https://litecoinspace.org/api/blocks/3230548",
+            "retrievedAt": "2026-12-16T02:45:50.736Z",
+            "sha256": "e8adb70f3df47f9722a11ffba78cfb766d9effe1381e356d862234bdbc5d0e04",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224436",
-            "retrievedAt": "2026-12-05T06:38:40.542Z",
-            "sha256": "def64f57762682207efda262b86f971af654710f7ff2d2331c289e21436723cb",
+            "url": "https://litecoinspace.org/api/blocks/3230538",
+            "retrievedAt": "2026-12-16T02:45:52.375Z",
+            "sha256": "a515dd5050724ede14bd90f92953775032df14420903c0effdc8af9d3e86e2c6",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224426",
-            "retrievedAt": "2026-12-05T06:38:42.167Z",
-            "sha256": "ff684153d575d1c113afc026f4e5af6ec4aabf9c44b8a4f6391cdb002ce2ef73",
+            "url": "https://litecoinspace.org/api/blocks/3230528",
+            "retrievedAt": "2026-12-16T02:45:54.256Z",
+            "sha256": "ed037b431ed2871f7d30f34f25c338b98d6858226fcc4aa473101cec91e5628d",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224416",
-            "retrievedAt": "2026-12-05T06:38:43.786Z",
-            "sha256": "c398412b253b05f0dd34f45fdcbd6e958fbae3f8dbd88dac72a3ea4ac62117ea",
+            "url": "https://litecoinspace.org/api/blocks/3230518",
+            "retrievedAt": "2026-12-16T02:45:55.944Z",
+            "sha256": "de29b639fff867ec81006da6160a1514eed3563de278e0e2f5f1fdbd150899d3",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224406",
-            "retrievedAt": "2026-12-05T06:38:45.410Z",
-            "sha256": "b88fb993984d9259afe4cad77805e845052751f3f0a317e6f05e8cd596c505fe",
+            "url": "https://litecoinspace.org/api/blocks/3230508",
+            "retrievedAt": "2026-12-16T02:45:57.601Z",
+            "sha256": "0c0463299d33805de94e7a7f878b2a9b1283f28272f7fa8420a9ddce31027e6a",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224396",
-            "retrievedAt": "2026-12-05T06:38:47.069Z",
-            "sha256": "37d79361e090dea036cc96ff050e5170287718f9ce60e8a2484aab876803b768",
+            "url": "https://litecoinspace.org/api/blocks/3230498",
+            "retrievedAt": "2026-12-16T02:45:59.237Z",
+            "sha256": "f1217a4a92edbd2d916fab69476140e761b29d9a380d780688a887f4e8e68d36",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224386",
-            "retrievedAt": "2026-12-05T06:38:48.773Z",
-            "sha256": "95ed3bad184c51d68b9205bda904af2bdfda3d8057bc4c53bf08deae2d9c04dc",
+            "url": "https://litecoinspace.org/api/blocks/3230488",
+            "retrievedAt": "2026-12-16T02:46:00.913Z",
+            "sha256": "01c2872c0143ab7293c47dd98d20d8e1697db320fd512069fd2dc2939ab9fc2f",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224376",
-            "retrievedAt": "2026-12-05T06:38:50.388Z",
-            "sha256": "4d3c80ce7db5a2cde52cc5dae474da48126eddb2fbddc37dc9f91fa09a0f80c8",
+            "url": "https://litecoinspace.org/api/blocks/3230478",
+            "retrievedAt": "2026-12-16T02:46:02.554Z",
+            "sha256": "629030fc7a5d0b22e46a2f273a2acc32d8a7c9b656dbdc901bfc6f7ee3779e46",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224366",
-            "retrievedAt": "2026-12-05T06:38:52.004Z",
-            "sha256": "461f634fb29ed05707e1b6e2fc3731292c045d87f253eb90ff28d9469017bbc2",
+            "url": "https://litecoinspace.org/api/blocks/3230468",
+            "retrievedAt": "2026-12-16T02:46:04.208Z",
+            "sha256": "fb8a7e6b43af723a8e5ac5a5ef9ec14b34ae4c7bc10aaa7ed56b31ec29c64144",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224356",
-            "retrievedAt": "2026-12-05T06:38:53.646Z",
-            "sha256": "440b3cc13f71c86644d5e33f5f2fcfbad30ed81dddec1e4cfbdb3e8de7df75e8",
+            "url": "https://litecoinspace.org/api/blocks/3230458",
+            "retrievedAt": "2026-12-16T02:46:06.125Z",
+            "sha256": "7b924405857a8757fbf0b9cbbcec66578f7c9a3fe89d87477b3be16f9fb6179c",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224346",
-            "retrievedAt": "2026-12-05T06:38:55.266Z",
-            "sha256": "ece8bf736d7aa50ca9c8a3d2ade70401b2337a15266889f3bc480ab89c1dd7ef",
+            "url": "https://litecoinspace.org/api/blocks/3230448",
+            "retrievedAt": "2026-12-16T02:46:07.771Z",
+            "sha256": "091f80b82393f3c094e40d95bd307de4e1bc55153bce987fa737791e7a2f9780",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224336",
-            "retrievedAt": "2026-12-05T06:38:56.897Z",
-            "sha256": "4e6b26a2162fb1c272464d8fd6cde64b762f181332925374bcb37e9600f066af",
+            "url": "https://litecoinspace.org/api/blocks/3230438",
+            "retrievedAt": "2026-12-16T02:46:09.441Z",
+            "sha256": "8bd3599de8ef04bdc5ef013a48d187d61d2fc3e99d1c2d3b93deb632dc5407ab",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224326",
-            "retrievedAt": "2026-12-05T06:38:58.518Z",
-            "sha256": "8c7d8d0a9832c7c574a1a9845cb65176cc90c382d14ec264157af1ec81f0b59c",
+            "url": "https://litecoinspace.org/api/blocks/3230428",
+            "retrievedAt": "2026-12-16T02:46:11.094Z",
+            "sha256": "78cd70a1e37de33f0c1acb963da0d684130bb3e3b128a08879d9e4b5e201613d",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224316",
-            "retrievedAt": "2026-12-05T06:39:00.176Z",
-            "sha256": "fbbccbe23c608b7e330c32c5af78b5784c877ff46638dfb7c942cf3a0a9b60a2",
+            "url": "https://litecoinspace.org/api/blocks/3230418",
+            "retrievedAt": "2026-12-16T02:46:12.798Z",
+            "sha256": "e8614659d9c872a5bbf3b193b2c5640c25607fcc56021fd751fde83eaaea907e",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224306",
-            "retrievedAt": "2026-12-05T06:39:01.879Z",
-            "sha256": "0eb47dc548d2f67a6592c9faa64aba90ec7e2a94ba66b4186a74c8ac9f33391d",
+            "url": "https://litecoinspace.org/api/blocks/3230408",
+            "retrievedAt": "2026-12-16T02:46:14.479Z",
+            "sha256": "bc2c01bbba735acebb1acf700e1f02248ffc44fcf9f0c52550100daa5cae77f7",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224296",
-            "retrievedAt": "2026-12-05T06:39:03.498Z",
-            "sha256": "9e83a68cf28b6176b109b671a96d2bc7afb9ae57e5b0971bc836bc560d0c5f8f",
+            "url": "https://litecoinspace.org/api/blocks/3230398",
+            "retrievedAt": "2026-12-16T02:46:16.175Z",
+            "sha256": "b158ececf91c44b45cabd7a8049960e8b589008419be50369f25f087f02e22d1",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224286",
-            "retrievedAt": "2026-12-05T06:39:05.126Z",
-            "sha256": "6bb53d27768d8d25e473682d8e7104635353b8a9dd7ebea6eb5856678ed2fb62",
+            "url": "https://litecoinspace.org/api/blocks/3230388",
+            "retrievedAt": "2026-12-16T02:46:17.819Z",
+            "sha256": "8bfb45523223d8e1fab9b88dc1836460473aea0f89ddd2ca74a1cac68000173e",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224276",
-            "retrievedAt": "2026-12-05T06:39:06.859Z",
-            "sha256": "cd8dd348484681ed8e083d9a3e28dbb71fff27e3ad314da353727797a5e989aa",
+            "url": "https://litecoinspace.org/api/blocks/3230378",
+            "retrievedAt": "2026-12-16T02:46:19.497Z",
+            "sha256": "97f3d9b4ba24f7d2030f2520bb047e50d67cb4d9b6f1ddf12630304d6cb15432",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224266",
-            "retrievedAt": "2026-12-05T06:39:08.476Z",
-            "sha256": "aebc6aab346dea26c3538f3a9e4cedbfd547aac2f7d12e08692de9d0e98742a6",
+            "url": "https://litecoinspace.org/api/blocks/3230368",
+            "retrievedAt": "2026-12-16T02:46:21.154Z",
+            "sha256": "ffc823dcfad76160eb85ab5a710fdee5acd4ba2d1073dad8c0239540057012d3",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224256",
-            "retrievedAt": "2026-12-05T06:39:10.140Z",
-            "sha256": "9df2c98eaa4b66e16b048c41c7eb479007885e87d737fe3501d38276174e6773",
+            "url": "https://litecoinspace.org/api/blocks/3230358",
+            "retrievedAt": "2026-12-16T02:46:22.813Z",
+            "sha256": "bc2164b0a2e0b0b72f86d0a579e356c03c89bdf4c2c0fc629b0f2f5b0b6853ba",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224246",
-            "retrievedAt": "2026-12-05T06:39:11.820Z",
-            "sha256": "906fc7ee3aa97c5b2a1cb85f1f3208163ed2c7be2b1472eaef029738abc1e54e",
+            "url": "https://litecoinspace.org/api/blocks/3230348",
+            "retrievedAt": "2026-12-16T02:46:24.440Z",
+            "sha256": "d26e42c261a649af3cacbc507c3b6b717dad53821c945e6d4ff83e427bb627fa",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224236",
-            "retrievedAt": "2026-12-05T06:39:13.448Z",
-            "sha256": "ff5b4691bb0dee0a95282817233b8e0d9a747327a60a704f2fa5ab45b8cbd96c",
+            "url": "https://litecoinspace.org/api/blocks/3230338",
+            "retrievedAt": "2026-12-16T02:46:26.075Z",
+            "sha256": "260d8a8069cb14b9140a4dd9e0dacb5f3ccd4973933cf709c01ee048698eaffb",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224226",
-            "retrievedAt": "2026-12-05T06:39:15.090Z",
-            "sha256": "4af6f49fa281ac92e813693804583ee721f3500e7f9b8239e33d8eb6f564351a",
+            "url": "https://litecoinspace.org/api/blocks/3230328",
+            "retrievedAt": "2026-12-16T02:46:27.707Z",
+            "sha256": "5869ac2fab6b3f75fefb92c8123757508b85714d368f325d26cbee8be44ecd35",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224216",
-            "retrievedAt": "2026-12-05T06:39:16.710Z",
-            "sha256": "2d80bc9cd17d69c0363f70ef71f6c4ef8ea2b76deec0c57185a2378f22b65662",
+            "url": "https://litecoinspace.org/api/blocks/3230318",
+            "retrievedAt": "2026-12-16T02:46:29.337Z",
+            "sha256": "5cc9631340b886983ea89759469ff945bf677b9d1688b178a60ad4e1c07fa7bd",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224206",
-            "retrievedAt": "2026-12-05T06:39:18.351Z",
-            "sha256": "e419190f8084856940eee0efb56b8a8357d739dd0e006236e0de9ce4d031ff73",
+            "url": "https://litecoinspace.org/api/blocks/3230308",
+            "retrievedAt": "2026-12-16T02:46:30.964Z",
+            "sha256": "4e809f421b5c3e86237c31b8f657650d6ef0c4935d4a45e53ccce993aa95b056",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224196",
-            "retrievedAt": "2026-12-05T06:39:19.986Z",
-            "sha256": "7b765854b6155e3974f1572d248e620240cee8b1584e31b91f3945c505fcbb9c",
+            "url": "https://litecoinspace.org/api/blocks/3230298",
+            "retrievedAt": "2026-12-16T02:46:32.594Z",
+            "sha256": "3cc1182ff30e7539fa4f24ad25c1671a381b0dc2dd8ecdda7b4c4b2872477c15",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224186",
-            "retrievedAt": "2026-12-05T06:39:21.675Z",
-            "sha256": "9c2bf91a4173303461bca6e8a0823ca0eebde3215e84a07138dfde93a2ff9b9e",
+            "url": "https://litecoinspace.org/api/blocks/3230288",
+            "retrievedAt": "2026-12-16T02:46:34.223Z",
+            "sha256": "a82032a99bae843b1e56836b4dde24a618060d3ce079743f13f98b4860f85537",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224176",
-            "retrievedAt": "2026-12-05T06:39:23.364Z",
-            "sha256": "e86a1273d52c38cb2ee77346cc83bd16174e858c3ae9ee18c93f3f3371a49f78",
+            "url": "https://litecoinspace.org/api/blocks/3230278",
+            "retrievedAt": "2026-12-16T02:46:35.854Z",
+            "sha256": "b4a32e9487a62d41bcb3ebb5c5698b9b195eb8f1489eaa31ea5931c9f303c9aa",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224166",
-            "retrievedAt": "2026-12-05T06:39:25.002Z",
-            "sha256": "cceb726762995d9831974604318ef2ee48cde19d875ddb33afb172782b5522f0",
+            "url": "https://litecoinspace.org/api/blocks/3230268",
+            "retrievedAt": "2026-12-16T02:46:37.483Z",
+            "sha256": "19b23391cd64a7243cb35d484ad5af01f882f8ec186545782235b8e30aaeaf2f",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224156",
-            "retrievedAt": "2026-12-05T06:39:26.614Z",
-            "sha256": "60d8314b3630145cdc06b213a54aea1fb026ebbb978952bde508e46134c812ba",
+            "url": "https://litecoinspace.org/api/blocks/3230258",
+            "retrievedAt": "2026-12-16T02:46:39.112Z",
+            "sha256": "54959a9828fa2a3bdf2415aca05ab79775e38ba4e59db96c8ebddea737b6ea59",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224146",
-            "retrievedAt": "2026-12-05T06:39:28.232Z",
-            "sha256": "226b5b7a67b59e13aecbeeabaad6897a857d0bedb4dc154bb4e22943db7950c1",
+            "url": "https://litecoinspace.org/api/blocks/3230248",
+            "retrievedAt": "2026-12-16T02:46:40.743Z",
+            "sha256": "a1f7460a7e91b14e125dce75f9b244c8c28fe9f02a75e018d2ea735d1515a8e2",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224136",
-            "retrievedAt": "2026-12-05T06:39:29.885Z",
-            "sha256": "699bbeb83659559ad8e6cf3066d86f3a725555635e722bb60eb836c5f9c5ef51",
+            "url": "https://litecoinspace.org/api/blocks/3230238",
+            "retrievedAt": "2026-12-16T02:46:42.372Z",
+            "sha256": "788d9f8e8003db3f44823f0981f84fc6c1d7caadd2e51fbf016e10bdc4af7a77",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224126",
-            "retrievedAt": "2026-12-05T06:39:31.503Z",
-            "sha256": "9ea4f8d1a29aebe0592b5362565a2ecadc8f39aeec2a2e813b0a8ad1ca01db5c",
+            "url": "https://litecoinspace.org/api/blocks/3230228",
+            "retrievedAt": "2026-12-16T02:46:44.006Z",
+            "sha256": "01ebf9482cea3e182d26982983d5ca5944f38701264cb41f0ef2179864aabb11",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224116",
-            "retrievedAt": "2026-12-05T06:39:33.215Z",
-            "sha256": "4042bd8fc31d8e3ca60b3d5e2ece47407072435015418f6ba4b37c4f27c74fce",
+            "url": "https://litecoinspace.org/api/blocks/3230218",
+            "retrievedAt": "2026-12-16T02:46:45.637Z",
+            "sha256": "0b8316517cee99f2ba6db7700143c3865e1ecd06cbe0470afb219ae9074b570c",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224106",
-            "retrievedAt": "2026-12-05T06:39:34.917Z",
-            "sha256": "82cb000b402ff6595305f33bf4656f1b5522c177aa8f0068087872643dd17094",
+            "url": "https://litecoinspace.org/api/blocks/3230208",
+            "retrievedAt": "2026-12-16T02:46:47.270Z",
+            "sha256": "659160974c18f3d10e9114a9e16e3db36536cc4646f66b2e0d9abc74eaf9aca4",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224096",
-            "retrievedAt": "2026-12-05T06:39:36.556Z",
-            "sha256": "31f14c889f214e671856f5fd24a5efa86affb81fe8b0364cdb691efaefc66f77",
+            "url": "https://litecoinspace.org/api/blocks/3230198",
+            "retrievedAt": "2026-12-16T02:46:48.906Z",
+            "sha256": "640a77d78e43235a8b824c1ff2a35f4bd911d94339a477f95230c76b3d723231",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224086",
-            "retrievedAt": "2026-12-05T06:39:38.174Z",
-            "sha256": "b170b5172028604d500ab1ecd9bf4ce06a4a112ec7e86a448edef20c0210a135",
+            "url": "https://litecoinspace.org/api/blocks/3230188",
+            "retrievedAt": "2026-12-16T02:46:50.542Z",
+            "sha256": "f4b61be90f9412cd3b9020f5df7d66067017c2941f82347e59596c88989d4ff5",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224076",
-            "retrievedAt": "2026-12-05T06:39:39.814Z",
-            "sha256": "c73dbd1eb7d5116a73614b655a8256f9cb96290ad97afb050da7af0bef4a6249",
+            "url": "https://litecoinspace.org/api/blocks/3230178",
+            "retrievedAt": "2026-12-16T02:46:52.172Z",
+            "sha256": "5575436c2323b9e7e02f3a0d580262130cb6eacf3036c7d7ca70305e9f7a14ff",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224066",
-            "retrievedAt": "2026-12-05T06:39:41.429Z",
-            "sha256": "11f1ec5d737b1b36c572f57e78e6648259b71ec6b3abe5a315eb802a50b2efc7",
+            "url": "https://litecoinspace.org/api/blocks/3230168",
+            "retrievedAt": "2026-12-16T02:46:53.802Z",
+            "sha256": "24bb8a2cc21024a20063bb2889ba46ac703c636ca899814ebe40f3f03b12a51e",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224056",
-            "retrievedAt": "2026-12-05T06:39:43.171Z",
-            "sha256": "9824908157598308a2ad31c7e2505d4ce9cb965d42e2f3e5ee99a3fb0d810b94",
+            "url": "https://litecoinspace.org/api/blocks/3230158",
+            "retrievedAt": "2026-12-16T02:46:55.433Z",
+            "sha256": "ccb08edc5678cb4f23c21ff3f1a0a2b14045fa6e0a2e043e2fbba785a960b410",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224046",
-            "retrievedAt": "2026-12-05T06:39:44.855Z",
-            "sha256": "f1d4d3e8052019f38d92924fac08926952da5fa318a6c8a7e407189892c762a7",
+            "url": "https://litecoinspace.org/api/blocks/3230148",
+            "retrievedAt": "2026-12-16T02:46:57.062Z",
+            "sha256": "f4dc1ccea4fb24ab775178aadd34e1a2fa213f10d36301e37b0d321b0ba067bb",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224036",
-            "retrievedAt": "2026-12-05T06:39:46.482Z",
-            "sha256": "f9a7393aa875f9640a2e7ecb50e8d49b4b2bd3b2eb8e37ecb543cee1d5d4097e",
+            "url": "https://litecoinspace.org/api/blocks/3230138",
+            "retrievedAt": "2026-12-16T02:46:58.692Z",
+            "sha256": "94b16d449c79ce9d80197dc3dc0b1c7fea937d0bbc2d315ebe43e1a9e95505cc",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224026",
-            "retrievedAt": "2026-12-05T06:39:48.099Z",
-            "sha256": "1a22ea8a6b701d655bdf9229558d2b0c744db143247a8046bd99aaa5aac3fd94",
+            "url": "https://litecoinspace.org/api/blocks/3230128",
+            "retrievedAt": "2026-12-16T02:47:00.322Z",
+            "sha256": "c05ac23a5b0612d0de10eed0ecf0e1d53bec2bb0c97de8d420e4f58678525cc6",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224016",
-            "retrievedAt": "2026-12-05T06:39:49.722Z",
-            "sha256": "20ee1fdc578e6584b773b3f9790a816b521dab155489bc57ede37f0786ec1ccb",
+            "url": "https://litecoinspace.org/api/blocks/3230118",
+            "retrievedAt": "2026-12-16T02:47:01.949Z",
+            "sha256": "58da79e51317b64bf11481eecdd4b9ca5167e25c827811a35a16a7ea3a156507",
             "httpStatus": 200
           },
           {
-            "url": "https://litecoinspace.org/api/blocks/3224006",
-            "retrievedAt": "2026-12-05T06:39:51.337Z",
-            "sha256": "fc4924b9c411801af467d416d6ae2531066a2bfb150c1685e727949f1f5f7b17",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://litecoinspace.org/api/blocks/3223996",
-            "retrievedAt": "2026-12-05T06:39:52.974Z",
-            "sha256": "ee153142614a457d13a94ade14dd02dbca6c646bd35868907a79bad1eaad9dc0",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://litecoinspace.org/api/blocks/3223986",
-            "retrievedAt": "2026-12-05T06:39:54.615Z",
-            "sha256": "fa8a9325c66adeef7dae7db1ba300e114eabcac69034608890a0b4a302870bda",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://litecoinspace.org/api/blocks/3223976",
-            "retrievedAt": "2026-12-05T06:39:56.280Z",
-            "sha256": "104d61362e1d53ca43ead1cc490df0dbf644062b71922957ea82bdbdfa618cde",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://litecoinspace.org/api/blocks/3223966",
-            "retrievedAt": "2026-12-05T06:39:57.967Z",
-            "sha256": "b600d25cf2a357a299b9fc93e8f1bda2090840199c4489cc95e08affda4c2f6b",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://litecoinspace.org/api/blocks/3223956",
-            "retrievedAt": "2026-12-05T06:39:59.605Z",
-            "sha256": "f11bc35f21514ce5c15330cff00e8840a92ca2b4799010b5806c5a29f564cb69",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://litecoinspace.org/api/blocks/3223946",
-            "retrievedAt": "2026-12-05T06:40:01.243Z",
-            "sha256": "4ce36bbb570c69e1f2c1304fbd5e5670711e9171fea87a440b50a27235be0c85",
-            "httpStatus": 200
-          },
-          {
-            "url": "https://litecoinspace.org/api/block-height/3224626",
-            "retrievedAt": "2026-12-05T06:40:02.861Z",
-            "sha256": "fa4090883f6a707fa56c8a356b039bfbe707af157bb44760e48683a5d12d8d47",
+            "url": "https://litecoinspace.org/api/block-height/3230728",
+            "retrievedAt": "2026-12-16T02:47:03.574Z",
+            "sha256": "5a5e0e6c86ee7957e8f94e0cb0a1dd2b3c5b1e5ac6dbe595bcbb09b3f8e565e7",
             "httpStatus": 200
           }
         ]
@@ -1271,8 +1224,8 @@
         "url": "https://api.morpho.org/graphql",
         "method": "POST",
         "parserVersion": "ltc-intelligence-v1",
-        "retrievedAt": "2026-12-05T06:40:03.285Z",
-        "sha256": "ed64ea20f66962d010416e63c8cfcf38f4760429ca3fcf7f2684f25e765ba7df",
+        "retrievedAt": "2026-12-16T02:47:04.585Z",
+        "sha256": "f3ba7625c82ee563d0dc0be100c6273f29292e902a0d82798f7261ff48e55df8",
         "requestSha256": "e04fd47372aa2957f86eb39b8df09a14d9c0802606858896eada3e1e53989f7a",
         "httpStatus": 200,
         "status": "retrieved"
@@ -1292,29 +1245,29 @@
   },
   "policyRecords": {
     "schemaVersion": 1,
-    "collectedAt": "2026-12-05T06:32:36.203Z",
+    "collectedAt": "2026-12-16T02:47:04.981Z",
     "sources": [
       {
         "id": "sec-press-releases",
         "title": "SEC press releases",
         "url": "https://www.sec.gov/news/pressreleases.rss",
         "status": "collected",
-        "checkedAt": "2026-12-05T06:32:36.201Z",
-        "sha256": "95ecd5831bdf023d495745913c6917ca21f29e5605e7973c77493b9c11defdd1",
+        "checkedAt": "2026-12-16T02:47:04.975Z",
+        "sha256": "cfc8553a66bf0a7751a9ee16d091bef416830ceecaba0070e492614925dbc39e",
         "errorCode": null,
         "items": [
           {
-            "id": "sec-press-releases-529d164107af58d11275",
-            "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
-            "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-            "publishedAt": "2026-12-04T13:55:00.000Z",
+            "id": "sec-press-releases-d368948ef6de44ac49d8",
+            "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+            "publishedAt": "2026-12-15T18:00:14.000Z",
             "classification": "official-press-release"
           },
           {
-            "id": "sec-press-releases-293544703763239047a1",
-            "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
-            "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
-            "publishedAt": "2026-12-04T11:47:02.000Z",
+            "id": "sec-press-releases-750e6b29b0dc28912f52",
+            "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+            "publishedAt": "2026-12-14T16:45:00.000Z",
             "classification": "official-press-release"
           }
         ]
@@ -1324,22 +1277,22 @@
         "title": "CFTC general press releases",
         "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
         "status": "collected",
-        "checkedAt": "2026-12-05T06:32:36.151Z",
-        "sha256": "95ee9be47b9dc109edda3be75b5fc01ed36e924cf1303dbc9c0f00f0128e790d",
+        "checkedAt": "2026-12-16T02:47:04.746Z",
+        "sha256": "ae9e1d77d10fc4547e758c0bd2c184469c2c833835a57a95d8974088e5ee971b",
         "errorCode": null,
         "items": [
           {
-            "id": "cftc-press-releases-5c4b1f781e39af434274",
-            "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities",
-            "url": "https://www.cftc.gov/PressRoom/PressReleases/9334-26",
-            "publishedAt": "2026-12-04T15:07:03.000Z",
+            "id": "cftc-press-releases-6fc42cfc328e025f9315",
+            "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+            "url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+            "publishedAt": "2026-12-15T18:52:36.000Z",
             "classification": "official-press-release"
           },
           {
-            "id": "cftc-press-releases-d365c18645c58cf8d427",
-            "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
-            "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
-            "publishedAt": "2026-12-03T13:57:18.000Z",
+            "id": "cftc-press-releases-7e124a147478e4100a6e",
+            "title": "CFTC Announces December 16 Launch Date for Semiweekly Publication of the COT Report",
+            "url": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
+            "publishedAt": "2026-12-14T15:42:10.000Z",
             "classification": "official-press-release"
           }
         ]
@@ -1356,7 +1309,7 @@
   "baseSnapshot": {
     "schemaVersion": 1,
     "publication": "Lunch Time Conversations",
-    "generatedAt": "2026-12-05T06:35:25.435Z",
+    "generatedAt": "2026-12-16T02:44:44.815Z",
     "timezone": "America/New_York",
     "scheduleStatus": "collection-only; scheduler is separate",
     "editorialStatus": "automated-source-check",
@@ -1370,28 +1323,28 @@
         "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
         "kind": "primary",
         "parserVersion": "ibit-csv-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "collected",
         "httpStatus": 200,
-        "sourceAsOf": "2026-12-03",
-        "sourceSha256": "ecb75a0cf1874a322eeb2f0af1129e0f339e70886a7b463dd53c5fe2c19c03cf",
+        "sourceAsOf": "2026-12-14",
+        "sourceSha256": "0b3b384407310434830ffa3b781806757ec8dd0d59091a67597f017c46ac63fd",
         "freshness": "dated-observation",
         "observations": [
           {
             "metric": "fund_btc_quantity",
             "label": "IBIT reported BTC holdings",
-            "value": "720683.53120",
+            "value": "706991.98050",
             "unit": "BTC",
-            "effectiveAt": "2026-12-03",
+            "effectiveAt": "2026-12-14",
             "timePrecision": "date",
             "classification": "issuer-reported"
           },
           {
             "metric": "fund_shares_outstanding",
             "label": "IBIT shares outstanding",
-            "value": "1287600000.00",
+            "value": "1255400000.00",
             "unit": "shares",
-            "effectiveAt": "2026-12-03",
+            "effectiveAt": "2026-12-14",
             "timePrecision": "date",
             "classification": "issuer-reported"
           }
@@ -1404,11 +1357,11 @@
         "url": "https://api.github.com/repos/bitcoin/bitcoin/releases/latest",
         "kind": "primary",
         "parserVersion": "github-release-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "collected",
         "httpStatus": 200,
         "sourceAsOf": "2026-10-28T14:23:53Z",
-        "sourceSha256": "e315405bcf332689d6403f4fb2568644ac5cf249490e6def196bb2195d3ce3cb",
+        "sourceSha256": "ef2ceca463f87b56df7dfd5c69d4c0f2deecfa42db1920a7019a26150def1ba7",
         "freshness": "dated-event",
         "observations": [
           {
@@ -1429,11 +1382,11 @@
         "url": "https://api.github.com/repos/litecoin-project/litecoin/releases/latest",
         "kind": "primary",
         "parserVersion": "github-litecoin-release-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "collected",
         "httpStatus": 200,
         "sourceAsOf": "2026-09-12T12:06:49Z",
-        "sourceSha256": "aa52a3f4343765252b5ddd220c83b920466e1717e19ccc372bdf1c925d9f7823",
+        "sourceSha256": "2889a91ccd2fe0f60fb14ff6fc6a7408477c3fa74d2a5c2066c726811585464f",
         "freshness": "dated-event",
         "observations": [
           {
@@ -1454,11 +1407,11 @@
         "url": "https://api.github.com/repos/lightningnetwork/lnd/releases/latest",
         "kind": "primary",
         "parserVersion": "github-lnd-release-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "collected",
         "httpStatus": 200,
         "sourceAsOf": "2026-11-11T20:41:18Z",
-        "sourceSha256": "dca63cae917be642685b21e1c71cdc2559b317abb686c912168b400b98a4769e",
+        "sourceSha256": "bcc1203b7f6992f20db374a046d31b50940e09ff5c2b2e0b5ead88af62e685da",
         "freshness": "dated-event",
         "observations": [
           {
@@ -1479,7 +1432,7 @@
         "url": "https://www.strategy.com/notes",
         "kind": "primary",
         "parserVersion": "source-check-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "unavailable",
         "httpStatus": 403,
         "sourceAsOf": null,
@@ -1494,11 +1447,11 @@
         "url": "https://coinshares.com/etp/physical-bitcoin/",
         "kind": "primary",
         "parserVersion": "source-check-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "reference-retrieved",
         "httpStatus": 200,
         "sourceAsOf": null,
-        "sourceSha256": "b268e8ea7a2df1255350ebd92ffc0f0d895ff130001b9f5065ee7cd6149ef658",
+        "sourceSha256": "3d3ab8bf89ab689ffaad4af5b24e8cc62b546ff04c436590908e0be40a270f5a",
         "freshness": "unknown",
         "observations": null,
         "errorCode": null
@@ -1509,7 +1462,7 @@
         "url": "https://www.sec.gov/newsroom/press-releases",
         "kind": "primary",
         "parserVersion": "source-check-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "unavailable",
         "httpStatus": 403,
         "sourceAsOf": null,
@@ -1524,11 +1477,11 @@
         "url": "https://www.litecoinregister.com/",
         "kind": "secondary",
         "parserVersion": "source-check-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "reference-retrieved",
         "httpStatus": 200,
         "sourceAsOf": null,
-        "sourceSha256": "3bf4d60266d0d2c63015fdb2b07f49744aad8ccce1747865c68d782f1b507758",
+        "sourceSha256": "caa5ded9d65f476ac0fec078fd802c08ef2d871291f9905ad0b2ca84e55c2ee9",
         "freshness": "unknown",
         "observations": null,
         "errorCode": null
@@ -1539,19 +1492,19 @@
         "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
         "kind": "primary",
         "parserVersion": "coinbase-btc-ticker-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "collected",
         "httpStatus": 200,
-        "sourceAsOf": "2026-12-05T06:35:24.537Z",
-        "sourceSha256": "af79e4070418a29e5200b11100c6069f58550fab4172e130cc7e741fa98e30ce",
+        "sourceAsOf": "2026-12-16T02:44:41.684Z",
+        "sourceSha256": "f86053c4e8f4d61e0d7bb15d09792de01da97df5cb89d513a4d5b79188189a29",
         "freshness": "dated-observation",
         "observations": [
           {
             "metric": "btc_usd_last_trade",
             "label": "BTC/USD last trade · Coinbase Exchange",
-            "value": "44632.58",
+            "value": "44779.78",
             "unit": "USD",
-            "effectiveAt": "2026-12-05T06:35:24.537Z",
+            "effectiveAt": "2026-12-16T02:44:41.684Z",
             "timePrecision": "second",
             "classification": "venue-reported"
           }
@@ -1564,19 +1517,19 @@
         "url": "https://api.exchange.coinbase.com/products/LTC-USD/ticker",
         "kind": "primary",
         "parserVersion": "coinbase-ltc-ticker-v1",
-        "checkedAt": "2026-12-05T06:35:25.435Z",
+        "checkedAt": "2026-12-16T02:44:44.815Z",
         "status": "collected",
         "httpStatus": 200,
-        "sourceAsOf": "2026-12-05T06:35:24.209Z",
-        "sourceSha256": "c7767e90f06306cfabc7691851e6a10b57ade7bfde94bc894875f2f9941177da",
+        "sourceAsOf": "2026-12-16T02:44:41.528Z",
+        "sourceSha256": "797508011e5d49c1862441d0ffd9d52ddb7f95485baf794872f5e5471912ee2b",
         "freshness": "dated-observation",
         "observations": [
           {
             "metric": "ltc_usd_last_trade",
             "label": "LTC/USD last trade · Coinbase Exchange",
-            "value": "34.023",
+            "value": "42.432",
             "unit": "USD",
-            "effectiveAt": "2026-12-05T06:35:24.209Z",
+            "effectiveAt": "2026-12-16T02:44:41.528Z",
             "timePrecision": "second",
             "classification": "venue-reported"
           }
@@ -1585,5 +1538,5 @@
       }
     ]
   },
-  "sha256": "e81031669fce737777e382870602dfe2220d1b93b1e149cc5a9d11b41ff09c18"
+  "sha256": "931efe3ad6b1442bf628ef19fb57e6f3437974e1ffb59ef599a87cfd2c0d0b92"
 }
