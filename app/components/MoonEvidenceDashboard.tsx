@@ -8,14 +8,14 @@ const number = (value: number) => value.toLocaleString('en-US');
 const rails = [
   { asset: 'LTC', place: 'Native Litecoin', stage: 'Base-chain asset', note: 'Native LTC is not a claim on a separate issuer. Wallet and network checks still matter.', mark: 'native' },
   { asset: 'cbLTC', place: 'Base', stage: 'Issuer representation', note: 'Coinbase representation with its own custody, redemption and contract dependencies.', mark: 'base' },
-  { asset: 'cLTC', place: 'Canton', stage: 'In build', note: 'Greywick’s current label. Operational launch and independent reserve verification are not established here.', mark: 'canton' },
+  { asset: 'cLTC', place: 'Canton', stage: 'Live since December 15', note: 'Greywick cLTC is live on Canton mainnet. Minting and redemption require a bridge credential; independent reserve reconciliation and market depth remain unverified.', mark: 'canton' },
   { asset: 'zkLTC', place: 'LitVM / LiteForge', stage: 'Testnet', note: 'Test gas is not native LTC. Full V2 issuance and redemption availability requires release evidence.', mark: 'testOrbit' },
 ];
 
 export default function MoonEvidenceDashboard() {
   return <section className={s.dashboard} aria-labelledby="moon-evidence-title">
     <header className={s.header}>
-      <p className={s.eyebrow}>THE EVIDENCE PANEL / DECEMBER 5, 2026</p>
+      <p className={s.eyebrow}>THE EVIDENCE PANEL / SOURCE-DATED OBSERVATIONS</p>
       <h2 id="moon-evidence-title">Big numbers.<br/><em>Precise boundaries.</em></h2>
       <p className={s.dek}>An inventory is not a flow. An address is not a person. A roadmap is not a launch.</p>
       <span className={s.edition}>05 / RESEARCH REVISION</span>
@@ -55,8 +55,8 @@ export default function MoonEvidenceDashboard() {
         <div className={`${s.orbit} ${s[rail.mark]}`} aria-hidden="true"><span className={s.orbitRing}/><span className={s.orbitCore}>{String(index + 1).padStart(2, '0')}</span><i/></div>
         <p className={s.environment}>{rail.place}</p><h4>{rail.asset}</h4><p className={s.stage}>{rail.stage}</p><p className={s.railNote}>{rail.note}</p>
       </article>)}</div>
-      <nav className={s.sources} aria-label="Readiness primary sources"><a href="https://greywick.digital/">Greywick product status ↗</a><a href="https://docs.litvm.com/other-resources/network-status">LitVM network status ↗</a><a href="https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets">Coinbase wrapped-asset guidance ↗</a></nav>
+      <nav className={s.sources} aria-label="Readiness primary sources"><a href="https://greywick.digital/cltc">Greywick cLTC terms ↗</a><a href="https://docs.litvm.com/other-resources/network-status">LitVM network status ↗</a><a href="https://help.coinbase.com/en/exchange/crypto-transfers/wrapped-assets">Coinbase wrapped-asset guidance ↗</a></nav>
     </section>
-    <footer className={s.footer}><span>KEEP THE AMBITION.</span><strong>Keep the evidence closer.</strong><p>Source checks and observation dates are different clocks. This December 5 panel supplements the preserved, source-dated editorial record.</p></footer>
+    <footer className={s.footer}><span>KEEP THE AMBITION.</span><strong>Keep the evidence closer.</strong><p>Source checks and observation dates are different clocks. The December 15 cLTC launch updates the readiness card; other observations keep their source dates.</p></footer>
   </section>;
 }
