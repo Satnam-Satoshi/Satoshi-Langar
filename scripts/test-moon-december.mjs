@@ -18,3 +18,17 @@ test('current evidence panel consumes dated distribution instead of fixed histor
  const d=JSON.parse(read('content/research/litecoin-distribution-latest.json'));
  assert.ok(Math.abs(d.sectors.reduce((n,s)=>n+s.current,0)-d.total)<0.000001);
 });
+test('current Canton labels reflect the launch without rewriting dated evidence',()=>{
+ const dashboard=read('app/components/MoonEvidenceDashboard.tsx');
+ const map=read('app/components/MoonRouteMap.tsx');
+ const page=read('app/conversations/specials/[slug]/page.tsx');
+ for(const content of [dashboard,map]){
+  assert.match(content,/Live since December 15/);
+  assert.match(content,/bridge credential/);
+  assert.doesNotMatch(content,/In build/);
+ }
+ assert.match(page,/December 15 launch update/);
+ assert.match(page,/Pre-launch reporting \(through December 5\)/);
+ assert.match(page,/Historical note, superseded by the December 15 launch/);
+ assert.match(read('content/specials/litecoin-to-the-moon-r5.json'),/December 5 status check/);
+});
