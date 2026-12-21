@@ -29,6 +29,6 @@
 .paper[data-front=community] .lead h2{font-size:clamp(37px,5.2vw,80px)}
 .paper[data-front=community] i{color:var(--link)}
 .paper[data-front=community] .lead a{background:var(--link);border-radius:50px}
-.paper[data-front=community] .lead img{border-radius:52% 52% 3px 3px}
+.paper[data-front=community] .lead img{border-radius:3px}
 @media(min-width:761px){.paper[data-front=community] .lead img{grid-area:1/1}}
 @media(max-width:760px){.paper[data-front] .lead h2{font-size:11vw}.paper[data-front] h1{font-size:7vw}}

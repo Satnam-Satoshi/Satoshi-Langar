@@ -1,0 +1,5 @@
+.page{background:#faf6ec;color:#122340;max-width:980px;margin:auto;padding:clamp(20px,5vw,76px);font:clamp(19px,1.65vw,23px)/1.6 Georgia,serif}
+.page h1,.page h2,.page h3{letter-spacing:-.045em;line-height:1.04;text-wrap:balance;margin:.55em 0;font-weight:normal}
+.page h1{font-size:clamp(46px,7vw,94px)}.page h2{font-size:clamp(35px,5vw,60px)}.page h3{font-size:1.55em}
+.page p{max-width:61ch;margin:1em auto}.page nav,.page small{display:flex;gap:16px;flex-wrap:wrap;font:bold 15px/1.45 Arial,sans-serif;padding:18px 0;border-block:1px solid #a7a8a8}.page small{border:0;color:#98400c;text-transform:uppercase;letter-spacing:.08em}
+.page a{color:#1446aa;text-decoration:underline;text-underline-offset:4px}.page section{scroll-margin-top:120px;margin:50px 0}.page img{width:100%;height:auto}.page aside{background:#142541;color:white;border-left:6px solid #f99043;padding:1.2em;margin:1em 0}

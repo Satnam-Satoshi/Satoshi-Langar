@@ -22,12 +22,12 @@ export default function EditorialFront({community=false}:{community?:boolean}) {
     </nav>
     <section className={s.lead}>
       <div>
-        <small>Cover story &nbsp; / &nbsp; The bridge</small>
-        <h2>{community?<>Who can<br/><i>redeem cLTC?</i></>:<>Litecoin<br/><i>on Canton</i></>}</h2>
-        <p>You can receive cLTC on Canton without a bridge credential. So why do you need one to get native Litecoin back?</p>
-        <a href="/conversations/specials/litecoin-on-canton/">Read the cover story &nbsp; ↗</a>
+        <small>Field notes &nbsp; / &nbsp; December 21</small>
+        <h2>{community?<>Who holds<br/><i>the copper?</i></>:<>Copper<br/><i>and code</i></>}</h2>
+        <p>What would a pound of copper on Litecoin actually buy you? Follow Toto’s proposed pilot, Greywick’s live bridge and LitVM’s testnet.</p>
+        <a href="/conversations/fieldnotes/">Read the field notes ↗</a>
       </div>
-      <img src={community?'/magazine/community-orbit.svg':'/magazine/signal-orbit.svg'} width="640" height="490" alt="Silver Litecoin symbol in orbit against an orange sun"/>
+      <img src="/magazine/fieldnotes-1221/copper.jpg" width="1200" height="630" alt="A pound of copper. CuTT pilot proposal."/>
     </section>
     <div className={s.picks}>{picks.map(([label,title,href],i)=>
       <a key={label} href={href}><small>0{i+1} / {label}</small><h3>{title}</h3></a>)}</div>

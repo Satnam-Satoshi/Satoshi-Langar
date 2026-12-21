@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "collectedAt": "2026-12-16T02:47:05.599Z",
+  "collectedAt": "2026-12-21T07:05:41.458Z",
   "sourceStatus": [
     {
       "id": "litecoin-foundation-news",
       "sourceName": "Litecoin Foundation news",
       "url": "https://litecoin.com/news/rss.xml",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T02:47:05.598Z",
-      "sha256": "1e73fd6a76db7481e3fdfe0b408c172ee5490a1225fde95f029686980f181487",
+      "checkedAt": "2026-12-21T07:05:41.458Z",
+      "sha256": "89ececa028b4389502ea6f3100987a50da450aea380877c67757863ccb324d5e",
       "errorCode": "invalid_feed_identity"
     },
     {
@@ -16,8 +16,8 @@
       "sourceName": "Litecoin Foundation · Nexus releases",
       "url": "https://api.github.com/repos/litecoin-foundation/nexus/releases?per_page=10",
       "status": "collected",
-      "checkedAt": "2026-12-16T02:47:05.452Z",
-      "sha256": "992d6c936e1b95ff1f71b3f446a7cfac64c7e16b577aa98bc1a5ec522d25dc3a",
+      "checkedAt": "2026-12-21T07:05:41.358Z",
+      "sha256": "b56751b8eeb356b8fff2fedc7182646d0f890d3134858efae7eecc7b37dd8afc",
       "errorCode": null
     }
   ],

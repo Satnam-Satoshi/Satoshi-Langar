@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "id": "source-desk-2026-12-15-r1",
-  "checkedAt": "2026-12-16T02:47:16.011Z",
+  "id": "source-desk-2026-12-21-r1",
+  "checkedAt": "2026-12-21T07:05:51.479Z",
   "byline": "AI Satoshi Ma · Automated source desk",
   "scope": "Deterministic source-dated selections; publisher announcements remain attributed and observations retain their clocks. No independent human review is claimed.",
   "generatedFrom": {
-    "id": "newsroom-20261216T024716Z",
-    "sha256": "931efe3ad6b1442bf628ef19fb57e6f3437974e1ffb59ef599a87cfd2c0d0b92"
+    "id": "newsroom-20261221T070551Z",
+    "sha256": "22a8ecb81b0dc0f90f296fd73aebb6bda6c455846d1b9327143de4f6a3c76121"
   },
   "stories": [
     {
-      "id": "7cccef96e3d5e43b13a143b49ee03402764f18d37f4d4ff5a070418205d61464",
-      "desk": "Ecosystem / payments",
-      "title": "Bitcoin is up 16% from its low as the quantum scare fades",
-      "publishedAt": "2026-12-10T19:37:47.000Z",
-      "dateKind": "published",
-      "classification": "Attributed publisher announcement; deployment stage not established",
-      "summary": "Strike published this source record on 2026-12-10T19:37:47.000Z. This automated report identifies the source; claims and deployment status require editorial verification.",
-      "whyItMatters": "Related digital-asset infrastructure or policy",
-      "url": "https://strike.me/gb/en/blog/bitcoin-is-up-16-from-its-low-as-the-quantum-scare-fades",
-      "sourceName": "Strike",
-      "readMore": "https://strike.me/gb/en/blog/bitcoin-is-up-16-from-its-low-as-the-quantum-scare-fades",
-      "checkedAt": "2026-12-16T02:47:08.027Z"
-    },
-    {
       "id": "lnd-release",
       "desk": "Lightning & builders",
-      "title": "LND v0.21.8-beta: the dated upstream record",
-      "publishedAt": "2026-11-11T20:41:18Z",
-      "observedAt": "2026-11-11T20:41:18Z",
+      "title": "LND v0.22.0-beta: the dated upstream record",
+      "publishedAt": "2026-12-18T17:55:54Z",
+      "observedAt": "2026-12-18T17:55:54Z",
       "dateKind": "published",
       "classification": "Dated upstream release",
-      "summary": "The official LND repository’s latest-release endpoint returned v0.21.8-beta, published November 11, 2026. This briefing records the endpoint result; it does not present the release as today’s announcement.",
+      "summary": "The official LND repository’s latest-release endpoint returned v0.22.0-beta, published December 18, 2026. This briefing records the endpoint result; it does not present the release as today’s announcement.",
       "whyItMatters": "A version announcement describes software, not adoption across a network or a market forecast. Read the upstream notes and verification instructions before deciding whether an update suits your setup.",
       "url": "https://api.github.com/repos/lightningnetwork/lnd/releases/latest",
       "sourceName": "LND · Lightning software releases",
       "readMore": "/conversations/updates/#latest-update",
-      "checkedAt": "2026-12-16T02:44:44.815Z"
+      "checkedAt": "2026-12-21T07:02:37.191Z"
+    },
+    {
+      "id": "caa4b03c451c0a5cf19d9fd0cad0eff4b49d871c30cad41079ec4338d5354f6a",
+      "desk": "Ecosystem / payments",
+      "title": "Bitcoin is near $44,000 as the Fed hikes and the dollar climbs",
+      "publishedAt": "2026-12-16T17:57:38.000Z",
+      "dateKind": "published",
+      "classification": "Attributed publisher announcement; deployment stage not established",
+      "summary": "Strike published this source record on 2026-12-16T17:57:38.000Z. This automated report identifies the source; claims and deployment status require editorial verification.",
+      "whyItMatters": "Related digital-asset infrastructure or policy",
+      "url": "https://strike.me/gb/en/blog/bitcoin-is-near-44000-as-the-fed-hikes-and-the-dollar-climbs",
+      "sourceName": "Strike",
+      "readMore": "https://strike.me/gb/en/blog/bitcoin-is-near-44000-as-the-fed-hikes-and-the-dollar-climbs",
+      "checkedAt": "2026-12-21T07:05:44.427Z"
     },
     {
       "id": "bitcoin-core-release",
@@ -51,7 +51,7 @@
       "url": "https://api.github.com/repos/bitcoin/bitcoin/releases/latest",
       "sourceName": "Bitcoin Core · software releases",
       "readMore": "/conversations/updates/#latest-update",
-      "checkedAt": "2026-12-16T02:44:44.815Z"
+      "checkedAt": "2026-12-21T07:02:37.191Z"
     },
     {
       "id": "litecoin-core-release",
@@ -66,52 +66,52 @@
       "url": "https://api.github.com/repos/litecoin-project/litecoin/releases/latest",
       "sourceName": "Litecoin Core · software releases",
       "readMore": "/conversations/updates/#latest-update",
-      "checkedAt": "2026-12-16T02:44:44.815Z"
+      "checkedAt": "2026-12-21T07:02:37.191Z"
     },
     {
       "id": "coinbase-btc-usd",
       "desk": "Market snapshot",
-      "title": "BTC/USD last trade: $44,779.78",
-      "publishedAt": "2026-12-16T02:44:41.684Z",
-      "observedAt": "2026-12-16T02:44:41.684Z",
+      "title": "BTC/USD last trade: $45,846.81",
+      "publishedAt": "2026-12-21T07:02:34.949Z",
+      "observedAt": "2026-12-21T07:02:34.949Z",
       "dateKind": "observed",
       "classification": "Automated source observation",
-      "summary": "Coinbase Exchange returned a BTC/USD last trade of $44,779.78, timestamped 2026-12-16T02:44:41.684Z. This venue-reported trade was retrieved at 2026-12-16T02:44:44.815Z; the two times are recorded separately.",
+      "summary": "Coinbase Exchange returned a BTC/USD last trade of $45,846.81, timestamped 2026-12-21T07:02:34.949Z. This venue-reported trade was retrieved at 2026-12-21T07:02:37.191Z; the two times are recorded separately.",
       "whyItMatters": "This is one exchange’s sampled last trade, not a global reference price, a live quote after publication or a 24-hour closing price. It does not establish a return, market-wide volume or a trend.",
       "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
       "sourceName": "Coinbase Exchange · BTC/USD last trade",
       "readMore": "/conversations/updates/#latest-update",
-      "checkedAt": "2026-12-16T02:44:44.815Z"
+      "checkedAt": "2026-12-21T07:02:37.191Z"
     },
     {
       "id": "coinbase-ltc-usd",
       "desk": "Market snapshot",
-      "title": "LTC/USD last trade: $42.432",
-      "publishedAt": "2026-12-16T02:44:41.528Z",
-      "observedAt": "2026-12-16T02:44:41.528Z",
+      "title": "LTC/USD last trade: $42.456",
+      "publishedAt": "2026-12-21T07:02:35.127Z",
+      "observedAt": "2026-12-21T07:02:35.127Z",
       "dateKind": "observed",
       "classification": "Automated source observation",
-      "summary": "Coinbase Exchange returned a LTC/USD last trade of $42.432, timestamped 2026-12-16T02:44:41.528Z. This venue-reported trade was retrieved at 2026-12-16T02:44:44.815Z; the two times are recorded separately.",
+      "summary": "Coinbase Exchange returned a LTC/USD last trade of $42.456, timestamped 2026-12-21T07:02:35.127Z. This venue-reported trade was retrieved at 2026-12-21T07:02:37.191Z; the two times are recorded separately.",
       "whyItMatters": "This is one exchange’s sampled last trade, not a global reference price, a live quote after publication or a 24-hour closing price. It does not establish a return, market-wide volume or a trend.",
       "url": "https://api.exchange.coinbase.com/products/LTC-USD/ticker",
       "sourceName": "Coinbase Exchange · LTC/USD last trade",
       "readMore": "/conversations/updates/#latest-update",
-      "checkedAt": "2026-12-16T02:44:44.815Z"
+      "checkedAt": "2026-12-21T07:02:37.191Z"
     },
     {
       "id": "ibit-holdings",
       "desk": "Wall Street & institutions",
-      "title": "IBIT’s dated holdings record: December 14, 2026",
-      "publishedAt": "2026-12-14",
-      "observedAt": "2026-12-14",
+      "title": "IBIT’s dated holdings record: December 18, 2026",
+      "publishedAt": "2026-12-18",
+      "observedAt": "2026-12-18",
       "dateKind": "observed",
       "classification": "Automated source observation",
-      "summary": "The iShares Bitcoin Trust ETF holdings file reports 706,991.98050 BTC and 1,255,400,000.00 shares outstanding as of December 14, 2026. The source supplies a date, not an intraday timestamp.",
+      "summary": "The iShares Bitcoin Trust ETF holdings file reports 700,746.31370 BTC and 1,237,800,000.00 shares outstanding as of December 18, 2026. The source supplies a date, not an intraday timestamp.",
       "whyItMatters": "This is an issuer-reported balance at a point in time. It is not a live price, independently audited total or measurement of money entering the fund. Holdings changes alone are not ETF flows.",
       "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf/latest-holdings.csv",
       "sourceName": "iShares Bitcoin Trust ETF · holdings",
       "readMore": "/conversations/updates/#latest-update",
-      "checkedAt": "2026-12-16T02:44:44.815Z"
+      "checkedAt": "2026-12-21T07:02:37.191Z"
     }
   ],
   "gaps": [
