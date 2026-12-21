@@ -100,7 +100,7 @@ jobs:
         if: vars.LTC_FRESH_PUBLISH_ENABLED == 'true' && !(github.event_name == 'workflow_dispatch' && inputs.dry_run)
         env:
           LTC_FRESH_PUBLISH_ENABLED: ${{ vars.LTC_FRESH_PUBLISH_ENABLED }}
-          LTC_F33_FRESH_RUNTIME_JSON: ${{ secrets.LTC_F33_FRESH_RUNTIME_JSON }}
+          LTC_F33_FRESH_RUNTIME_JSON: ${{ format('{0}{1}', secrets.LTC_F33_FRESH_RUNTIME_JSON, secrets.LTC_F33_FRESH_RUNTIME_JSON_PART_2) }}
           LTC_F33_FRESH_RUNTIME_SHA256: ${{ vars.LTC_F33_FRESH_RUNTIME_SHA256 }}
           LTC_F33_FRESH_ADMISSION_SHA256: ${{ vars.LTC_F33_FRESH_ADMISSION_SHA256 }}
           LTC_MIGRATION_ACCEPTANCE_JSON: ${{ secrets.LTC_MIGRATION_ACCEPTANCE_JSON }}
