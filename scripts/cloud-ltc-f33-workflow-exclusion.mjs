@@ -23,13 +23,14 @@ export const READ_ONLY_WORKFLOWS=Object.freeze({
   296665138:'.github/workflows/ci.yml',402325333:'.github/workflows/ltc-cloud-review.yml',
   418872624:'.github/workflows/ltc-f33-readonly-smoke.yml',377055323:'.github/workflows/ltc-migration-validation.yml',
   415595285:'.github/workflows/site-visual-qa.yml',
+  441748505:'.github/workflows/ltc-publication-freshness.yml',
 });
 const freshPaths=['.github/workflows/ltc-f33-fresh-activation.yml','.github/workflows/ltc-fresh-daily-publication.yml'];
 const replacementPaths=[...freshPaths,'.github/workflows/ltc-social-maintenance-v2.yml'];
 export function validateWorkflowExclusion({config:c,workflows,inventory,main,source,now}){
   check(c && /^[1-9]\d*$/.test(c.runId) && Number.isSafeInteger(c.workflowId) && c.workflowId>0 &&
     freshPaths.includes(c.workflowPath) && /^[a-f0-9]{40}$/.test(c.workflowSha) && /^[a-f0-9]{40}$/.test(c.sourceSha) &&
-    c.sourceBranch==='agent/wall-street-20261011' && c.group==='ltc-production-publication' && c.cancelInProgress===false,'config');
+    /^agent\/[a-z0-9][a-z0-9/-]{0,150}$/.test(c.sourceBranch??'') && !c.sourceBranch.includes('..') && !c.sourceBranch.includes('//') && !c.sourceBranch.endsWith('/') && c.group==='ltc-production-publication' && c.cancelInProgress===false,'config');
   check(Array.isArray(c.newWorkflows) && c.newWorkflows.length===3 && new Set(c.newWorkflows.map(w=>w.id)).size===3 &&
     c.newWorkflows.every(w=>Number.isSafeInteger(w.id)&&w.id>0&&!Object.hasOwn(LEGACY_CREDENTIAL_WORKFLOWS,w.id)&&!Object.hasOwn(READ_ONLY_WORKFLOWS,w.id)&&!Object.hasOwn(EXCLUDED_RESEARCH_WORKFLOWS,w.id)) &&
     replacementPaths.every(p=>c.newWorkflows.filter(w=>w.path===p).length===1) &&
@@ -37,8 +38,8 @@ export function validateWorkflowExclusion({config:c,workflows,inventory,main,sou
   check(main?.object?.sha===c.workflowSha && (c.workflowPath===freshPaths[0] ? source?.object?.sha===c.sourceSha : /^[a-f0-9]{40}$/.test(source?.object?.sha??'')),'source_changed');
   // Daily writer source movement is checked by its existing controller before
   // Git/Vercel effects; its own accepted Git commit can advance the source branch.
-  check(workflows?.total_count===20 && Array.isArray(workflows.workflows) && workflows.workflows.length===20 &&
-    new Set(workflows.workflows.map(w=>w.id)).size===20,'complete_inventory');
+  check(workflows?.total_count===21 && Array.isArray(workflows.workflows) && workflows.workflows.length===21 &&
+    new Set(workflows.workflows.map(w=>w.id)).size===21,'complete_inventory');
   const allowed={...LEGACY_CREDENTIAL_WORKFLOWS,...EXCLUDED_RESEARCH_WORKFLOWS,...READ_ONLY_WORKFLOWS,...Object.fromEntries(c.newWorkflows.map(w=>[w.id,w.path]))};
   for(const w of workflows.workflows){
     check(allowed[w.id]===w.path,'unknown_workflow');

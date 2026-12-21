@@ -3,7 +3,7 @@ import {EXCLUDED_RESEARCH_WORKFLOWS,LEGACY_CREDENTIAL_WORKFLOWS,READ_ONLY_WORKFL
 import {f33Digest} from './cloud-ltc-f33-fresh-admission.mjs';
 function fixture(){
  const config={runId:'123',workflowId:9001,workflowPath:'.github/workflows/ltc-f33-fresh-activation.yml',workflowSha:'a'.repeat(40),sourceSha:'b'.repeat(40),sourceBranch:'agent/wall-street-20261011',group:'ltc-production-publication',cancelInProgress:false,newWorkflows:[{id:9001,path:'.github/workflows/ltc-f33-fresh-activation.yml'},{id:9002,path:'.github/workflows/ltc-fresh-daily-publication.yml'},{id:9003,path:'.github/workflows/ltc-social-maintenance-v2.yml'}]};
- const workflows={total_count:20,workflows:[...Object.entries({...LEGACY_CREDENTIAL_WORKFLOWS,...EXCLUDED_RESEARCH_WORKFLOWS}).map(([id,path])=>({id:Number(id),path,state:'disabled_manually'})),...Object.entries(READ_ONLY_WORKFLOWS).map(([id,path])=>({id:Number(id),path,state:'active'})),...config.newWorkflows.map(w=>({...w,state:'active'}))]};
+ const workflows={total_count:21,workflows:[...Object.entries({...LEGACY_CREDENTIAL_WORKFLOWS,...EXCLUDED_RESEARCH_WORKFLOWS}).map(([id,path])=>({id:Number(id),path,state:'disabled_manually'})),...Object.entries(READ_ONLY_WORKFLOWS).map(([id,path])=>({id:Number(id),path,state:'active'})),...config.newWorkflows.map(w=>({...w,state:'active'}))]};
  const inventory=['queued','in_progress','waiting','pending','requested'].map(status=>({status,total_count:status==='in_progress'?1:0,workflow_runs:status==='in_progress'?[{id:123,workflow_id:9001,run_attempt:1,head_branch:'main',head_sha:config.workflowSha,path:config.workflowPath,status,event:'workflow_dispatch'}]:[]}));
  return {config,workflows,inventory,main:{object:{sha:config.workflowSha}},source:{object:{sha:config.sourceSha}},now:1000};
 }
@@ -48,3 +48,11 @@ test('separate social maintenance preserves all finite modes and no publisher cr
 for(const id of [420517244,420870150])test('new research identity '+id+' remains excluded until separately reviewed',()=>{const f=fixture();f.workflows.workflows.find(w=>w.id===id).state='active';assert.throws(()=>validateWorkflowExclusion(f),/legacy_enabled/);});
 test('new research identity cannot impersonate replacement',()=>{const f=fixture();f.config.newWorkflows[0].id=420517244;assert.throws(()=>validateWorkflowExclusion(f),/new_identity/);});
 test('old 18 identity inventory is incomplete',()=>{const f=fixture();f.workflows.workflows=f.workflows.workflows.filter(w=>!Object.hasOwn(EXCLUDED_RESEARCH_WORKFLOWS,w.id));f.workflows.total_count=18;assert.throws(()=>validateWorkflowExclusion(f),/complete_inventory/);});
+
+test('reviewed new source branch is permitted; malformed branches are not',()=>{
+ const f=fixture();f.config.sourceBranch='agent/cloud-cutover-20261205';
+ assert.doesNotThrow(()=>validateWorkflowExclusion(f));
+ for(const branch of ['main','agent/../main','agent/a//b','agent/a/','agent/a?ref=main']){
+  f.config.sourceBranch=branch;assert.throws(()=>validateWorkflowExclusion(f),/config/);
+ }
+});

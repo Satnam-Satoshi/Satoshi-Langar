@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-05",
-  "baselineDate": "2026-11-05",
-  "collectedAt": "2026-12-05T06:32:41.081Z",
+  "asOf": "2026-12-21",
+  "baselineDate": "2026-11-21",
+  "collectedAt": "2026-12-21T07:05:51.229Z",
   "source": "https://litecoinregister.com/ltc_data.json",
-  "sourceSha256": "4ae5ef4a1b5de629888ca6af47b97a2d563ed001a22993da0f6b09fd16d6d3a3",
+  "sourceSha256": "2ef8160bf831675c17cb452588bed7006462f2ca16d74a7fcd4082e7737ec5ce",
   "license": "CC BY 4.0",
-  "total": 15826627.322551932,
+  "total": 15280565.25328559,
   "sectors": [
     {
       "name": "ecosystem",
-      "current": 1344103.73295751,
-      "change": -64768.02591076,
+      "current": 1302611.6636815302,
+      "change": -87768.04320884998,
       "missingBaseline": 0,
       "holders": 12
     },
     {
       "name": "exchange",
-      "current": 10900989.75732766,
-      "change": -302738.57557706983,
+      "current": 10366900.74476818,
+      "change": -501500.33845143014,
       "missingBaseline": 0,
       "holders": 15
     },
@@ -31,181 +31,181 @@
     },
     {
       "name": "investment",
-      "current": 2434081.55998405,
-      "change": -136658.84999896993,
+      "current": 2462300.19788786,
+      "change": -8719.525443440107,
       "missingBaseline": 1,
-      "holders": 23
+      "holders": 24
     },
     {
       "name": "miner",
-      "current": 335889.1393877398,
-      "change": -609.6669938899978,
+      "current": 337064.5705588199,
+      "change": -95.82657763000003,
       "missingBaseline": 0,
-      "holders": 25
+      "holders": 26
     },
     {
       "name": "treasury",
-      "current": 800796.89455061,
-      "change": 198.49419128000227,
+      "current": 800921.83804484,
+      "change": 188.6052076499982,
       "missingBaseline": 0,
       "holders": 12
     }
   ],
   "series": [
     {
-      "date": "2026-11-05",
-      "value": 16331203.946841342,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-06",
-      "value": 16322685.38609255,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-07",
-      "value": 16312333.305025263,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-08",
-      "value": 16301245.038207231,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-09",
-      "value": 16247660.910593009,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-10",
-      "value": 16257763.476103,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-11",
-      "value": 16196941.280316623,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-12",
-      "value": 16108787.383083131,
-      "holders": 88
-    },
-    {
-      "date": "2026-11-13",
-      "value": 16017522.855594411,
-      "holders": 89
-    },
-    {
-      "date": "2026-11-14",
-      "value": 15959694.901707673,
-      "holders": 89
-    },
-    {
-      "date": "2026-11-15",
-      "value": 15934564.81907149,
-      "holders": 89
-    },
-    {
-      "date": "2026-11-16",
-      "value": 15899349.84863052,
-      "holders": 89
-    },
-    {
-      "date": "2026-11-17",
-      "value": 15893180.947163653,
-      "holders": 89
-    },
-    {
-      "date": "2026-11-18",
-      "value": 15968841.117992703,
-      "holders": 89
-    },
-    {
-      "date": "2026-11-19",
-      "value": 15981837.304974595,
-      "holders": 89
-    },
-    {
-      "date": "2026-11-20",
-      "value": 15848518.724449456,
-      "holders": 89
-    },
-    {
       "date": "2026-11-21",
-      "value": 15797137.499653993,
-      "holders": 89
+      "value": 15858701.061759291,
+      "holders": 90
     },
     {
       "date": "2026-11-22",
-      "value": 15782340.498738807,
-      "holders": 89
+      "value": 15843864.928191323,
+      "holders": 90
     },
     {
       "date": "2026-11-23",
-      "value": 15794634.54219899,
-      "holders": 89
+      "value": 15856268.69593207,
+      "holders": 90
     },
     {
       "date": "2026-11-24",
-      "value": 15775406.457157992,
-      "holders": 89
+      "value": 15837139.4470936,
+      "holders": 90
     },
     {
       "date": "2026-11-25",
-      "value": 15701159.646994233,
-      "holders": 89
+      "value": 15762986.140148692,
+      "holders": 90
     },
     {
       "date": "2026-11-26",
-      "value": 15721256.067506846,
-      "holders": 89
+      "value": 15783160.641694386,
+      "holders": 90
     },
     {
       "date": "2026-11-27",
-      "value": 15708293.287244176,
-      "holders": 89
+      "value": 15770381.136777684,
+      "holders": 90
     },
     {
       "date": "2026-11-28",
-      "value": 15694128.92216841,
-      "holders": 89
+      "value": 15758753.729162319,
+      "holders": 90
     },
     {
       "date": "2026-11-29",
-      "value": 15690915.08825131,
-      "holders": 89
+      "value": 15752632.851289067,
+      "holders": 90
     },
     {
       "date": "2026-11-30",
-      "value": 15731235.535278162,
-      "holders": 89
+      "value": 15792629.815635953,
+      "holders": 90
     },
     {
       "date": "2026-12-01",
-      "value": 15746962.205702672,
-      "holders": 89
+      "value": 15829833.76592091,
+      "holders": 91
     },
     {
       "date": "2026-12-02",
-      "value": 15793824.796568844,
-      "holders": 89
+      "value": 15876815.214309303,
+      "holders": 91
     },
     {
       "date": "2026-12-03",
-      "value": 15788317.439607251,
-      "holders": 89
+      "value": 15871266.193048742,
+      "holders": 91
     },
     {
       "date": "2026-12-04",
-      "value": 15828970.98569168,
-      "holders": 89
+      "value": 15893328.436758619,
+      "holders": 91
     },
     {
       "date": "2026-12-05",
-      "value": 15826627.32255193,
-      "holders": 89
+      "value": 15792042.80303152,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-06",
+      "value": 15980975.396080004,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-07",
+      "value": 15864990.380234493,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-08",
+      "value": 15847555.502946083,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-09",
+      "value": 15811429.06502693,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-10",
+      "value": 15657526.34208731,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-11",
+      "value": 15531952.963094592,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-12",
+      "value": 15567836.844121652,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-13",
+      "value": 15573605.457476255,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-14",
+      "value": 15473615.342952905,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-15",
+      "value": 15392573.039894775,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-16",
+      "value": 15395705.154745156,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-17",
+      "value": 15385794.360659773,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-18",
+      "value": 15329196.420501208,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-19",
+      "value": 15294260.024759332,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-20",
+      "value": 15288631.906721508,
+      "holders": 91
+    },
+    {
+      "date": "2026-12-21",
+      "value": 15280565.253285592,
+      "holders": 91
     }
   ],
   "rows": [
@@ -215,11 +215,11 @@
       "sector": "exchange",
       "type": "proof-of-reserves",
       "region": "global",
-      "current": 5111870.24540624,
-      "observedAt": "2026-12-04",
-      "baseline": 5335139.1742864,
-      "baselineObservedAt": "2026-11-04",
-      "change": -223268.92888015974,
+      "current": 4932667.29963045,
+      "observedAt": "2026-12-21",
+      "baseline": 5003642.22621141,
+      "baselineObservedAt": "2026-11-21",
+      "change": -70974.92658095993,
       "profile": "https://litecoinregister.com/profile/binance_exchange/"
     },
     {
@@ -228,11 +228,11 @@
       "sector": "exchange",
       "type": "proof-of-reserves",
       "region": "north-america",
-      "current": 2896509.37612776,
-      "observedAt": "2026-12-04",
-      "baseline": 2988465.51834554,
-      "baselineObservedAt": "2026-11-05",
-      "change": -91956.14221778,
+      "current": 2778171.76424981,
+      "observedAt": "2026-12-21",
+      "baseline": 3016090.38759561,
+      "baselineObservedAt": "2026-11-21",
+      "change": -237918.6233458002,
       "profile": "https://litecoinregister.com/profile/okx/"
     },
     {
@@ -241,11 +241,11 @@
       "sector": "investment",
       "type": "single-asset",
       "region": "north-america",
-      "current": 1947995.850317,
-      "observedAt": "2026-12-05",
-      "baseline": 1952002.782279,
-      "baselineObservedAt": "2026-11-05",
-      "change": -4006.9319619999733,
+      "current": 1946128.681138,
+      "observedAt": "2026-12-21",
+      "baseline": 1949864.717143,
+      "baselineObservedAt": "2026-11-21",
+      "change": -3736.036005000118,
       "profile": "https://litecoinregister.com/profile/ltcn/"
     },
     {
@@ -254,11 +254,11 @@
       "sector": "exchange",
       "type": "proof-of-reserves",
       "region": "middle-east",
-      "current": 1220054.96874703,
-      "observedAt": "2026-12-04",
-      "baseline": 1209585.73516668,
-      "baselineObservedAt": "2026-11-05",
-      "change": 10469.233580349945,
+      "current": 1055596.11202471,
+      "observedAt": "2026-12-21",
+      "baseline": 1178408.33059308,
+      "baselineObservedAt": "2026-11-21",
+      "change": -122812.21856836998,
       "profile": "https://litecoinregister.com/profile/bybit/"
     },
     {
@@ -293,10 +293,10 @@
       "sector": "exchange",
       "type": "proof-of-reserves",
       "region": "eastern-asia",
-      "current": 652468,
-      "observedAt": "2026-09-01",
-      "baseline": 652468,
-      "baselineObservedAt": "2026-09-01",
+      "current": 655842,
+      "observedAt": "2026-10-01",
+      "baseline": 655842,
+      "baselineObservedAt": "2026-10-01",
       "change": 0,
       "profile": "https://litecoinregister.com/profile/jvcea/"
     },
@@ -319,11 +319,11 @@
       "sector": "ecosystem",
       "type": "sidechain",
       "region": "global",
-      "current": 473496.75193099,
-      "observedAt": "2026-12-05",
-      "baseline": 520695.75688807,
-      "baselineObservedAt": "2026-11-05",
-      "change": -47199.004957080004,
+      "current": 486147.62379117,
+      "observedAt": "2026-12-21",
+      "baseline": 518506.57056266,
+      "baselineObservedAt": "2026-11-21",
+      "change": -32358.94677148998,
       "profile": "https://litecoinregister.com/profile/mweb/"
     },
     {
@@ -334,23 +334,10 @@
       "region": "global",
       "current": 299876.20708373,
       "observedAt": "2026-11-11",
-      "baseline": 299945.09710721,
-      "baselineObservedAt": "2026-11-05",
-      "change": -68.89002347999485,
+      "baseline": 299876.20708373,
+      "baselineObservedAt": "2026-11-11",
+      "change": 0,
       "profile": "https://litecoinregister.com/profile/binance_miner/"
-    },
-    {
-      "id": "bitget",
-      "name": "Bitget",
-      "sector": "exchange",
-      "type": "proof-of-reserves",
-      "region": "global",
-      "current": 226627.27220054,
-      "observedAt": "2026-11-11",
-      "baseline": 227786.02238149,
-      "baselineObservedAt": "2026-10-20",
-      "change": -1158.75018095001,
-      "profile": "https://litecoinregister.com/profile/bitget/"
     },
     {
       "id": "ltcc",
@@ -358,12 +345,25 @@
       "sector": "investment",
       "type": "single-asset",
       "region": "north-america",
-      "current": 211327.04,
-      "observedAt": "2026-12-05",
-      "baseline": 221227.41,
-      "baselineObservedAt": "2026-11-05",
-      "change": -9900.369999999995,
+      "current": 220962.7,
+      "observedAt": "2026-12-21",
+      "baseline": 216263.92,
+      "baselineObservedAt": "2026-11-21",
+      "change": 4698.779999999999,
       "profile": "https://litecoinregister.com/profile/ltcc/"
+    },
+    {
+      "id": "bitget",
+      "name": "Bitget",
+      "sector": "exchange",
+      "type": "proof-of-reserves",
+      "region": "global",
+      "current": 159786.51,
+      "observedAt": "2026-12-14",
+      "baseline": 226627.27220054,
+      "baselineObservedAt": "2026-11-11",
+      "change": -66840.76220053999,
+      "profile": "https://litecoinregister.com/profile/bitget/"
     },
     {
       "id": "poloniex",
@@ -371,11 +371,11 @@
       "sector": "exchange",
       "type": "proof-of-reserves",
       "region": "global",
-      "current": 142090,
-      "observedAt": "2026-10-01",
-      "baseline": 142090,
-      "baselineObservedAt": "2026-10-01",
-      "change": 0,
+      "current": 145378.71,
+      "observedAt": "2026-12-01",
+      "baseline": 143676.27,
+      "baselineObservedAt": "2026-11-01",
+      "change": 1702.4400000000023,
       "profile": "https://litecoinregister.com/profile/poloniex/"
     },
     {
@@ -384,11 +384,11 @@
       "sector": "investment",
       "type": "single-asset",
       "region": "europe",
-      "current": 135298.29448203,
-      "observedAt": "2026-12-04",
-      "baseline": 251311.37801425,
-      "baselineObservedAt": "2026-11-05",
-      "change": -116013.08353221999,
+      "current": 135151.57730822,
+      "observedAt": "2026-12-18",
+      "baseline": 144775.50754212,
+      "baselineObservedAt": "2026-11-20",
+      "change": -9623.930233899999,
       "profile": "https://litecoinregister.com/profile/lite-de/"
     },
     {
@@ -397,11 +397,11 @@
       "sector": "investment",
       "type": "single-asset",
       "region": "europe",
-      "current": 87402.17,
-      "observedAt": "2026-12-05",
-      "baseline": 92900.86,
-      "baselineObservedAt": "2026-11-05",
-      "change": -5498.690000000002,
+      "current": 87334.47,
+      "observedAt": "2026-12-21",
+      "baseline": 87469.93,
+      "baselineObservedAt": "2026-11-21",
+      "change": -135.45999999999185,
       "profile": "https://litecoinregister.com/profile/eltc/"
     },
     {
@@ -410,25 +410,12 @@
       "sector": "exchange",
       "type": "hot-wallet",
       "region": "global",
-      "current": 79902.19314563,
-      "observedAt": "2026-12-04",
-      "baseline": 76726.18117241,
-      "baselineObservedAt": "2026-11-05",
-      "change": 3176.0119732199964,
+      "current": 67194.38204356,
+      "observedAt": "2026-12-21",
+      "baseline": 71735.42556581,
+      "baselineObservedAt": "2026-11-21",
+      "change": -4541.043522249995,
       "profile": "https://litecoinregister.com/profile/bitfinex/"
-    },
-    {
-      "id": "cbltc",
-      "name": "Coinbase Wrapped Litecoin",
-      "sector": "ecosystem",
-      "type": "defi",
-      "region": "global",
-      "current": 72141.01855101,
-      "observedAt": "2026-12-03",
-      "baseline": 81603.53900319,
-      "baselineObservedAt": "2026-11-05",
-      "change": -9462.520452180004,
-      "profile": "https://litecoinregister.com/profile/cbltc/"
     },
     {
       "id": "f2pool_miner",
@@ -436,11 +423,11 @@
       "sector": "miner",
       "type": "miner-reserve",
       "region": "global",
-      "current": 28737.97778318,
-      "observedAt": "2026-12-04",
-      "baseline": 28850.55007439,
-      "baselineObservedAt": "2026-11-05",
-      "change": -112.57229121000273,
+      "current": 29907.36260226,
+      "observedAt": "2026-12-21",
+      "baseline": 29135.81190126,
+      "baselineObservedAt": "2026-11-21",
+      "change": 771.5507010000001,
       "profile": "https://litecoinregister.com/profile/f2pool_miner/"
     },
     {
@@ -449,11 +436,11 @@
       "sector": "treasury",
       "type": "public-company",
       "region": "north-america",
-      "current": 27025.34066782,
-      "observedAt": "2026-12-05",
-      "baseline": 26826.84647654,
-      "baselineObservedAt": "2026-11-05",
-      "change": 198.49419128000227,
+      "current": 27128.90416205,
+      "observedAt": "2026-12-21",
+      "baseline": 26940.2989544,
+      "baselineObservedAt": "2026-11-21",
+      "change": 188.6052076499982,
       "profile": "https://litecoinregister.com/profile/luxx/"
     },
     {
@@ -462,11 +449,11 @@
       "sector": "ecosystem",
       "type": "defi",
       "region": "global",
-      "current": 24099.25840202,
-      "observedAt": "2026-12-05",
-      "baseline": 22980.90212781,
-      "baselineObservedAt": "2026-11-05",
-      "change": 1118.3562742100003,
+      "current": 23193.95409956,
+      "observedAt": "2026-12-21",
+      "baseline": 23751.54815808,
+      "baselineObservedAt": "2026-11-21",
+      "change": -557.5940585200005,
       "profile": "https://litecoinregister.com/profile/thorchain/"
     },
     {
@@ -475,12 +462,25 @@
       "sector": "investment",
       "type": "single-asset",
       "region": "europe",
-      "current": 20561.78575,
-      "observedAt": "2026-11-23",
-      "baseline": 20579.38542,
-      "baselineObservedAt": "2026-11-05",
-      "change": -17.599669999999605,
+      "current": 20531.06594,
+      "observedAt": "2026-12-21",
+      "baseline": 20561.78575,
+      "baselineObservedAt": "2026-11-21",
+      "change": -30.719809999998688,
       "profile": "https://litecoinregister.com/profile/virtune_ltc/"
+    },
+    {
+      "id": "nciq",
+      "name": "Hashdex Nasdaq CME Crypto Index ETF",
+      "sector": "investment",
+      "type": "index-fund",
+      "region": "north-america",
+      "current": 19759.32,
+      "observedAt": "2026-12-10",
+      "baseline": null,
+      "baselineObservedAt": null,
+      "change": null,
+      "profile": "https://litecoinregister.com/profile/nciq/"
     },
     {
       "id": "virtune_alt",
@@ -488,12 +488,25 @@
       "sector": "investment",
       "type": "index-fund",
       "region": "europe",
-      "current": 18558.8099,
-      "observedAt": "2026-11-23",
-      "baseline": 18579.1295,
-      "baselineObservedAt": "2026-11-05",
-      "change": -20.3195999999989,
+      "current": 19565.40721652,
+      "observedAt": "2026-12-21",
+      "baseline": 18558.8099,
+      "baselineObservedAt": "2026-11-21",
+      "change": 1006.5973165200012,
       "profile": "https://litecoinregister.com/profile/virtune_alt/"
+    },
+    {
+      "id": "near_intents",
+      "name": "NEAR Intents",
+      "sector": "ecosystem",
+      "type": "defi",
+      "region": "global",
+      "current": 19465.31171005,
+      "observedAt": "2026-12-21",
+      "baseline": 14303.02964159,
+      "baselineObservedAt": "2026-11-21",
+      "change": 5162.282068459999,
+      "profile": "https://litecoinregister.com/profile/near_intents/"
     },
     {
       "id": "cmsg",
@@ -514,11 +527,11 @@
       "sector": "ecosystem",
       "type": "collectible",
       "region": "global",
-      "current": 11944.62311181,
-      "observedAt": "2026-07-31",
+      "current": 11934.62311181,
+      "observedAt": "2026-12-12",
       "baseline": 11944.62311181,
       "baselineObservedAt": "2026-07-31",
-      "change": 0,
+      "change": -10,
       "profile": "https://litecoinregister.com/profile/lealana/"
     },
     {
@@ -535,17 +548,17 @@
       "profile": "https://litecoinregister.com/profile/rcmp/"
     },
     {
-      "id": "near_intents",
-      "name": "NEAR Intents",
+      "id": "cbltc",
+      "name": "Coinbase Wrapped Litecoin",
       "sector": "ecosystem",
       "type": "defi",
       "region": "global",
-      "current": 10763.41537786,
-      "observedAt": "2026-12-04",
-      "baseline": 20148.27214796,
-      "baselineObservedAt": "2026-11-05",
-      "change": -9384.856770100001,
-      "profile": "https://litecoinregister.com/profile/near_intents/"
+      "current": 10211.48538512,
+      "observedAt": "2026-12-18",
+      "baseline": 70375.26982681,
+      "baselineObservedAt": "2026-11-21",
+      "change": -60163.784441690004,
+      "profile": "https://litecoinregister.com/profile/cbltc/"
     },
     {
       "id": "gate-us",
@@ -592,11 +605,11 @@
       "sector": "investment",
       "type": "index-fund",
       "region": "europe",
-      "current": 4131.91517,
-      "observedAt": "2026-11-11",
-      "baseline": 4132.39233,
-      "baselineObservedAt": "2026-11-05",
-      "change": -0.4771599999994578,
+      "current": 4204.64342,
+      "observedAt": "2026-12-09",
+      "baseline": 4191.94014,
+      "baselineObservedAt": "2026-11-19",
+      "change": 12.703280000000632,
       "profile": "https://litecoinregister.com/profile/altc/"
     },
     {
@@ -605,11 +618,11 @@
       "sector": "investment",
       "type": "single-asset",
       "region": "europe",
-      "current": 3701.51615171,
-      "observedAt": "2026-12-05",
-      "baseline": 3649.20119878,
-      "baselineObservedAt": "2026-11-05",
-      "change": 52.31495292999989,
+      "current": 3394.03877375,
+      "observedAt": "2026-12-21",
+      "baseline": 3601.01051421,
+      "baselineObservedAt": "2026-11-21",
+      "change": -206.9717404600001,
       "profile": "https://litecoinregister.com/profile/valour_ltc/"
     },
     {
@@ -618,11 +631,11 @@
       "sector": "investment",
       "type": "index-fund",
       "region": "europe",
-      "current": 2996.66,
-      "observedAt": "2026-12-05",
-      "baseline": 2834.75,
-      "baselineObservedAt": "2026-11-05",
-      "change": 161.90999999999985,
+      "current": 3130.53,
+      "observedAt": "2026-12-21",
+      "baseline": 2888.16,
+      "baselineObservedAt": "2026-11-21",
+      "change": 242.37000000000035,
       "profile": "https://litecoinregister.com/profile/da20/"
     },
     {
@@ -644,10 +657,10 @@
       "sector": "treasury",
       "type": "public-company",
       "region": "north-america",
-      "current": 2115.62,
-      "observedAt": "2025-05-31",
-      "baseline": 2115.62,
-      "baselineObservedAt": "2025-05-31",
+      "current": 2131,
+      "observedAt": "2026-05-31",
+      "baseline": 2131,
+      "baselineObservedAt": "2026-05-31",
       "change": 0,
       "profile": "https://litecoinregister.com/profile/frmo/"
     },
@@ -704,6 +717,19 @@
       "profile": "https://litecoinregister.com/profile/hkhc/"
     },
     {
+      "id": "litecoinpool_miner",
+      "name": "LitecoinPool",
+      "sector": "miner",
+      "type": "miner-reserve",
+      "region": "global",
+      "current": 1207.93514654,
+      "observedAt": "2026-12-21",
+      "baseline": 869.68014206,
+      "baselineObservedAt": "2026-11-21",
+      "change": 338.25500448,
+      "profile": "https://litecoinregister.com/profile/litecoinpool_miner/"
+    },
+    {
       "id": "hash-okkong-com_miner",
       "name": "OKMINER",
       "sector": "miner",
@@ -717,43 +743,30 @@
       "profile": "https://litecoinregister.com/profile/hash-okkong-com_miner/"
     },
     {
-      "id": "litecoinpool_miner",
-      "name": "LitecoinPool",
-      "sector": "miner",
-      "type": "miner-reserve",
-      "region": "global",
-      "current": 1026.28761733,
-      "observedAt": "2026-12-04",
-      "baseline": 863.37865307,
-      "baselineObservedAt": "2026-11-05",
-      "change": 162.90896426000006,
-      "profile": "https://litecoinregister.com/profile/litecoinpool_miner/"
-    },
-    {
-      "id": "hash700-pool",
-      "name": "Hash700",
-      "sector": "miner",
-      "type": "miner-reserve",
-      "region": "global",
-      "current": 950.44411152,
-      "observedAt": "2026-12-04",
-      "baseline": 841.39355391,
-      "baselineObservedAt": "2026-11-05",
-      "change": 109.05055760999994,
-      "profile": "https://litecoinregister.com/profile/hash700-pool/"
-    },
-    {
       "id": "wcrp",
       "name": "WisdomTree Physical CoinDesk 20",
       "sector": "investment",
       "type": "index-fund",
       "region": "europe",
-      "current": 907.76944,
-      "observedAt": "2026-11-11",
-      "baseline": 921.13436,
-      "baselineObservedAt": "2026-11-05",
-      "change": -13.364919999999984,
+      "current": 951.45178,
+      "observedAt": "2026-12-09",
+      "baseline": 907.62968,
+      "baselineObservedAt": "2026-11-19",
+      "change": 43.82209999999998,
       "profile": "https://litecoinregister.com/profile/wcrp/"
+    },
+    {
+      "id": "woox",
+      "name": "WOO X Exchange",
+      "sector": "exchange",
+      "type": "proof-of-reserves",
+      "region": "eastern-asia",
+      "current": 796.31242604,
+      "observedAt": "2026-12-21",
+      "baseline": 911.51665955,
+      "baselineObservedAt": "2026-11-21",
+      "change": -115.20423351,
+      "profile": "https://litecoinregister.com/profile/woox/"
     },
     {
       "id": "keys",
@@ -761,25 +774,25 @@
       "sector": "investment",
       "type": "index-fund",
       "region": "europe",
-      "current": 670.40597331,
-      "observedAt": "2026-12-04",
-      "baseline": 680.72059948,
-      "baselineObservedAt": "2026-11-05",
-      "change": -10.314626169999997,
+      "current": 669.76340468,
+      "observedAt": "2026-12-18",
+      "baseline": 670.74019213,
+      "baselineObservedAt": "2026-11-20",
+      "change": -0.9767874499999607,
       "profile": "https://litecoinregister.com/profile/keys/"
     },
     {
-      "id": "kupool_miner",
-      "name": "KuPool",
+      "id": "hash700-pool",
+      "name": "Hash700",
       "sector": "miner",
       "type": "miner-reserve",
       "region": "global",
-      "current": 590.02033819,
-      "observedAt": "2026-12-04",
-      "baseline": 701.58338254,
-      "baselineObservedAt": "2026-11-05",
-      "change": -111.56304435000004,
-      "profile": "https://litecoinregister.com/profile/kupool_miner/"
+      "current": 646.3240036,
+      "observedAt": "2026-12-21",
+      "baseline": 1877.71196252,
+      "baselineObservedAt": "2026-11-21",
+      "change": -1231.38795892,
+      "profile": "https://litecoinregister.com/profile/hash700-pool/"
     },
     {
       "id": "dxpool_miner",
@@ -787,11 +800,11 @@
       "sector": "miner",
       "type": "miner-reserve",
       "region": "global",
-      "current": 589.00523166,
-      "observedAt": "2026-11-23",
-      "baseline": 563.96179128,
-      "baselineObservedAt": "2026-11-02",
-      "change": 25.043440379999993,
+      "current": 639.06103318,
+      "observedAt": "2026-12-19",
+      "baseline": 582.75455922,
+      "baselineObservedAt": "2026-11-21",
+      "change": 56.30647395999995,
       "profile": "https://litecoinregister.com/profile/dxpool_miner/"
     },
     {
@@ -800,25 +813,25 @@
       "sector": "investment",
       "type": "index-fund",
       "region": "europe",
-      "current": 529.3428,
-      "observedAt": "2026-11-23",
-      "baseline": 523.6179,
-      "baselineObservedAt": "2026-11-05",
-      "change": 5.724900000000048,
+      "current": 516.54890669,
+      "observedAt": "2026-12-21",
+      "baseline": 529.3428,
+      "baselineObservedAt": "2026-11-21",
+      "change": -12.793893310000044,
       "profile": "https://litecoinregister.com/profile/virtune_50/"
     },
     {
-      "id": "miningcore-pool",
-      "name": "MiningCore",
+      "id": "kupool_miner",
+      "name": "KuPool",
       "sector": "miner",
       "type": "miner-reserve",
       "region": "global",
-      "current": 451.11609687,
-      "observedAt": "2026-12-01",
-      "baseline": 463.66674271,
-      "baselineObservedAt": "2026-11-03",
-      "change": -12.550645840000016,
-      "profile": "https://litecoinregister.com/profile/miningcore-pool/"
+      "current": 500.41757261,
+      "observedAt": "2026-12-21",
+      "baseline": 653.5896835,
+      "baselineObservedAt": "2026-11-21",
+      "change": -153.17211089,
+      "profile": "https://litecoinregister.com/profile/kupool_miner/"
     },
     {
       "id": "defi-technologies",
@@ -832,6 +845,19 @@
       "baselineObservedAt": "2026-09-30",
       "change": 0,
       "profile": "https://litecoinregister.com/profile/defi-technologies/"
+    },
+    {
+      "id": "miningcore-pool",
+      "name": "MiningCore",
+      "sector": "miner",
+      "type": "miner-reserve",
+      "region": "global",
+      "current": 444.82495558,
+      "observedAt": "2026-12-20",
+      "baseline": 469.90466314,
+      "baselineObservedAt": "2026-11-20",
+      "change": -25.07970756000003,
+      "profile": "https://litecoinregister.com/profile/miningcore-pool/"
     },
     {
       "id": "btc-digital",
@@ -878,11 +904,11 @@
       "sector": "miner",
       "type": "miner-reserve",
       "region": "global",
-      "current": 237.90788687,
-      "observedAt": "2026-12-04",
-      "baseline": 720.19724037,
-      "baselineObservedAt": "2026-11-05",
-      "change": -482.28935350000006,
+      "current": 325.48818593,
+      "observedAt": "2026-12-21",
+      "baseline": 175.35710395,
+      "baselineObservedAt": "2026-11-21",
+      "change": 150.13108197999998,
       "profile": "https://litecoinregister.com/profile/antpool_miner/"
     },
     {
@@ -892,9 +918,9 @@
       "type": "defi",
       "region": "global",
       "current": 222.99204688,
-      "observedAt": "2026-12-05",
+      "observedAt": "2026-12-21",
       "baseline": 222.99204688,
-      "baselineObservedAt": "2026-11-05",
+      "baselineObservedAt": "2026-11-21",
       "change": 0,
       "profile": "https://litecoinregister.com/profile/wltc/"
     },
@@ -904,25 +930,25 @@
       "sector": "miner",
       "type": "miner-reserve",
       "region": "global",
-      "current": 216.66991168,
-      "observedAt": "2026-12-03",
-      "baseline": 259.34083299,
-      "baselineObservedAt": "2026-11-05",
-      "change": -42.67092131000001,
+      "current": 198.36658551,
+      "observedAt": "2026-12-21",
+      "baseline": 268.0201876,
+      "baselineObservedAt": "2026-11-21",
+      "change": -69.65360208999999,
       "profile": "https://litecoinregister.com/profile/nicehash_miner/"
     },
     {
-      "id": "viabtc_miner",
-      "name": "ViaBTC",
+      "id": "mining-dutch-pool",
+      "name": "Mining-Dutch",
       "sector": "miner",
       "type": "miner-reserve",
       "region": "global",
-      "current": 181.63481834,
-      "observedAt": "2026-12-04",
-      "baseline": 256.69920349,
-      "baselineObservedAt": "2026-11-05",
-      "change": -75.06438514999999,
-      "profile": "https://litecoinregister.com/profile/viabtc_miner/"
+      "current": 174.94228574,
+      "observedAt": "2026-12-21",
+      "baseline": 31.58623123,
+      "baselineObservedAt": "2026-11-21",
+      "change": 143.35605450999998,
+      "profile": "https://litecoinregister.com/profile/mining-dutch-pool/"
     },
     {
       "id": "fresh-ltc",
@@ -936,6 +962,19 @@
       "baselineObservedAt": "2026-01-19",
       "change": 0,
       "profile": "https://litecoinregister.com/profile/fresh-ltc/"
+    },
+    {
+      "id": "viabtc_miner",
+      "name": "ViaBTC",
+      "sector": "miner",
+      "type": "miner-reserve",
+      "region": "global",
+      "current": 131.34508742,
+      "observedAt": "2026-12-21",
+      "baseline": 187.90510987,
+      "baselineObservedAt": "2026-11-21",
+      "change": -56.56002244999999,
+      "profile": "https://litecoinregister.com/profile/viabtc_miner/"
     },
     {
       "id": "mpos-pool",
@@ -990,19 +1029,6 @@
       "profile": "https://litecoinregister.com/profile/1hodlclub-litecoin-casino/"
     },
     {
-      "id": "btc_com_miner",
-      "name": "CloverPool",
-      "sector": "miner",
-      "type": "miner-reserve",
-      "region": "global",
-      "current": 75.55761398,
-      "observedAt": "2026-11-09",
-      "baseline": 78.47690528,
-      "baselineObservedAt": "2026-10-19",
-      "change": -2.9192912999999976,
-      "profile": "https://litecoinregister.com/profile/btc_com_miner/"
-    },
-    {
       "id": "eb25-pool",
       "name": "EB25",
       "sector": "miner",
@@ -1010,10 +1036,23 @@
       "region": "global",
       "current": 71.59654718,
       "observedAt": "2026-11-17",
-      "baseline": 69.74654718,
-      "baselineObservedAt": "2026-10-28",
-      "change": 1.8500000000000085,
+      "baseline": 71.59654718,
+      "baselineObservedAt": "2026-11-17",
+      "change": 0,
       "profile": "https://litecoinregister.com/profile/eb25-pool/"
+    },
+    {
+      "id": "btc_com_miner",
+      "name": "CloverPool",
+      "sector": "miner",
+      "type": "miner-reserve",
+      "region": "global",
+      "current": 55.98512233,
+      "observedAt": "2026-12-21",
+      "baseline": 75.55761398,
+      "baselineObservedAt": "2026-11-09",
+      "change": -19.572491649999996,
+      "profile": "https://litecoinregister.com/profile/btc_com_miner/"
     },
     {
       "id": "lightning_network",
@@ -1042,6 +1081,19 @@
       "profile": "https://litecoinregister.com/profile/vialtc_miner/"
     },
     {
+      "id": "zsqr",
+      "name": "Z Squared Inc.",
+      "sector": "treasury",
+      "type": "public-company",
+      "region": "north-america",
+      "current": 7,
+      "observedAt": "2026-09-30",
+      "baseline": 7,
+      "baselineObservedAt": "2026-09-30",
+      "change": 0,
+      "profile": "https://litecoinregister.com/profile/zsqr/"
+    },
+    {
       "id": "ltc_top_miner",
       "name": "LTC.TOP Mining Pool",
       "sector": "miner",
@@ -1068,19 +1120,6 @@
       "profile": "https://litecoinregister.com/profile/plustoken-seized/"
     },
     {
-      "id": "zsqr",
-      "name": "Z Squared Inc.",
-      "sector": "treasury",
-      "type": "public-company",
-      "region": "north-america",
-      "current": 1,
-      "observedAt": "2026-06-30",
-      "baseline": 1,
-      "baselineObservedAt": "2026-06-30",
-      "change": 0,
-      "profile": "https://litecoinregister.com/profile/zsqr/"
-    },
-    {
       "id": "kanpool_miner",
       "name": "Kanpool",
       "sector": "miner",
@@ -1105,19 +1144,6 @@
       "baselineObservedAt": "2026-04-04",
       "change": 0,
       "profile": "https://litecoinregister.com/profile/noir/"
-    },
-    {
-      "id": "woox",
-      "name": "WOO X Exchange",
-      "sector": "exchange",
-      "type": "proof-of-reserves",
-      "region": "eastern-asia",
-      "current": 0.04730685,
-      "observedAt": "2026-12-05",
-      "baseline": 0.0471586,
-      "baselineObservedAt": "2026-11-05",
-      "change": 0.0001482499999999956,
-      "profile": "https://litecoinregister.com/profile/woox/"
     },
     {
       "id": "poolin_miner",
@@ -1335,9 +1361,9 @@
       "region": "europe",
       "current": 0,
       "observedAt": "2026-11-09",
-      "baseline": 1397.64838151,
-      "baselineObservedAt": "2026-08-31",
-      "change": -1397.64838151,
+      "baseline": 0,
+      "baselineObservedAt": "2026-11-09",
+      "change": 0,
       "profile": "https://litecoinregister.com/profile/xbt_physical/"
     },
     {
@@ -1347,10 +1373,10 @@
       "type": "index-fund",
       "region": "europe",
       "current": 0,
-      "observedAt": "2026-12-04",
-      "baseline": null,
-      "baselineObservedAt": null,
-      "change": null,
+      "observedAt": "2026-12-18",
+      "baseline": 976.90966984,
+      "baselineObservedAt": "2026-11-20",
+      "change": -976.90966984,
       "profile": "https://litecoinregister.com/profile/flex/"
     },
     {
@@ -1368,6 +1394,6 @@
     }
   ],
   "method": "Last observation on or before each cutoff; carry forward across missing days. Missing baseline is null, not zero. Secondary register classifications; no independent wallet, liability or issuer audit. Observed balance changes are not net inflows or purchases. Potential overlapping custody and protocol records prevent a unique-coin census.",
-  "sourceRecordCount": 91,
+  "sourceRecordCount": 93,
   "missingNumericalRecords": 2
 }

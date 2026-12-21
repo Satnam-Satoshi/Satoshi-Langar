@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "issueDate": "2026-12-21",
+  "timezone": "America/New_York",
+  "preparedAt": "2026-12-21T07:05:51.145Z",
+  "checkedAt": "2026-12-21",
+  "title": "Proof of Work: read the dates.",
+  "theme": "Proof of Work",
+  "dek": "A bounded watch across Litecoin ecosystem projects and official records, with original source dates and visible coverage limits.",
+  "editorialStatus": "AI-prepared and source-checked",
+  "authorship": "AI Satoshi Ma · Deterministic source watch; no independent human fact-check claimed.",
+  "freshnessPolicy": "Sources older than seven days are historical context. Retrieval does not create a new event.",
+  "independence": "Independent publication; attribution is not endorsement.",
+  "stories": [
+    {
+      "id": "watch-ccd550e9acd179d43568",
+      "title": "Strike: a dated publication to inspect",
+      "desk": "Ecosystem / payments",
+      "classification": "Attributed publisher announcement",
+      "dek": "The linked publisher record is dated 2026-12-16; the source was checked on 2026-12-21.",
+      "status": "Source 2026-12-16 · Checked 2026-12-21 · Within seven-day publication window",
+      "eventDates": [
+        {
+          "date": "2026-12-16",
+          "label": "Publication day in America/New_York; original timestamp retained"
+        }
+      ],
+      "paragraphs": [
+        "This source watch identifies a publication from Strike dated 2026-12-16. Follow its title in the sourcebook to inspect the original record and its stated scope. The check date records retrieval, not a new announcement.",
+        "A publisher statement does not independently establish that software is deployed, reserves are audited, a commercial arrangement is complete or a proposed rule is effective. Read the terms and stated stage before comparing this record with another project."
+      ],
+      "takeaway": "Keep the original publication date beside the claim and verify what has actually been delivered.",
+      "discussionPrompt": "Which additional primary evidence would establish the next milestone?",
+      "sourceIds": [
+        "source-ccd550e9acd179d43568"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-ccd550e9acd179d43568",
+      "url": "https://strike.me/gb/en/blog/bitcoin-is-near-44000-as-the-fed-hikes-and-the-dollar-climbs",
+      "title": "Bitcoin is near $44,000 as the Fed hikes and the dollar climbs",
+      "publisher": "Strike",
+      "publishedAt": "2026-12-16T17:57:38.000Z",
+      "checkedAt": "2026-12-21",
+      "note": "Publisher title excerpt; original source date retained. Claims are attributed, not independently verified.",
+      "sourceSha256": "deab083ad546718fc3f180bb56249b2f370d0fe92acd6e1d2ae980576abbe161"
+    }
+  ],
+  "gaps": [
+    "This is a bounded primary-source watch, not complete access to every project or X timeline.",
+    "Official X posts require separate verified reads. Search snippets, reposts and directory listings are discovery evidence, not proof that a product is live.",
+    "ETF product pages are change watches only. Holdings, flows, NAV and prices remain with the existing verified financial-data collectors.",
+    "A reference-page hash change is an observation for editorial review, not a dated announcement or verified launch.",
+    "Cross-publisher reposts without the same canonical event URL require editorial deduplication before publication.",
+    "Litecoin Foundation: upstream_source_unavailable.",
+    "Litecoin Foundation news: invalid_feed_identity.",
+    "Litecoin Foundation: source_http_403.",
+    "LuxxPool: source_transport_unavailable.",
+    "Grayscale: source_http_429.",
+    "LitVM: A linked publisher article was unavailable or did not match the accepted dated format.",
+    "Litecoin Foundation: Publisher index unavailable or changed; no alternate source or access bypass used.",
+    "F2Pool: No supported article links found.",
+    "mNAV: manual review required (https://www.mnav.com/). Bitcoin treasury discovery; verify material changes against dated issuer disclosures. No automated retrieval or numeric feed: API and embedding entitlement has not been verified. No access date or current holdings are claimed.",
+    "Bitbo: manual review required (https://bitbo.io/treasuries/latest-changes/). Bitcoin treasury discovery; distinguish date added, purchase date and holdings, and verify against issuer disclosures. Holdings changes are not fund flows. No automated retrieval or numeric feed: website terms restrict scraping and licensed API access has not been established. No access date or current holdings are claimed."
+  ]
+}

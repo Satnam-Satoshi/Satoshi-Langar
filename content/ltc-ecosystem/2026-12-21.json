@@ -1,0 +1,732 @@
+{
+  "schemaVersion": 1,
+  "agent": "LTC ecosystem news desk",
+  "date": "2026-12-21",
+  "timezone": "America/New_York",
+  "checkedAt": "2026-12-21T07:05:44.427Z",
+  "registrySha256": "c52e13ae6e2875e48e3f06021f69c66315285729bc24c63f1d48ea4cdcb6fcb0",
+  "mode": "read-only-editorial-research",
+  "publicationPerformed": false,
+  "sources": [
+    {
+      "id": "builder-litvm",
+      "publisher": "LitVM",
+      "url": "https://www.litvm.com/blog",
+      "category": "builders",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:41.498Z",
+      "sha256": "84fe62873f5d488445ec583f46164e90c1fde634fadf2b922a40177f22974c46",
+      "errorCode": null,
+      "reused": true,
+      "gaps": [
+        "A linked publisher article was unavailable or did not match the accepted dated format."
+      ]
+    },
+    {
+      "id": "builder-luxxfolio",
+      "publisher": "Luxxfolio",
+      "url": "https://luxxfolio.com/news/",
+      "category": "institutions",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:41.498Z",
+      "sha256": "bc7266f26faf0a1d6cc81ff73b9b2ffbbcded99be285004ad7009b0b432eb05d",
+      "errorCode": null,
+      "reused": true,
+      "gaps": []
+    },
+    {
+      "id": "builder-foundation",
+      "publisher": "Litecoin Foundation",
+      "url": "https://litecoin.com/news",
+      "category": "builders",
+      "relevance": "direct",
+      "status": "unavailable",
+      "checkedAt": "2026-12-21T07:05:41.498Z",
+      "sha256": null,
+      "errorCode": "upstream_source_unavailable",
+      "reused": true,
+      "gaps": [
+        "Publisher index unavailable or changed; no alternate source or access bypass used."
+      ]
+    },
+    {
+      "id": "community-litecoin-foundation-news",
+      "publisher": "Litecoin Foundation news",
+      "url": "https://litecoin.com/news/rss.xml",
+      "category": "community",
+      "relevance": "direct",
+      "status": "unavailable",
+      "checkedAt": "2026-12-21T07:05:41.458Z",
+      "sha256": "89ececa028b4389502ea6f3100987a50da450aea380877c67757863ccb324d5e",
+      "errorCode": "invalid_feed_identity",
+      "reused": true,
+      "gaps": []
+    },
+    {
+      "id": "community-litecoin-foundation-nexus",
+      "publisher": "Litecoin Foundation · Nexus releases",
+      "url": "https://api.github.com/repos/litecoin-foundation/nexus/releases?per_page=10",
+      "category": "wallets",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:41.358Z",
+      "sha256": "b56751b8eeb356b8fff2fedc7182646d0f890d3134858efae7eecc7b37dd8afc",
+      "errorCode": null,
+      "reused": true,
+      "gaps": []
+    },
+    {
+      "id": "policy-sec-press-releases",
+      "publisher": "SEC press releases",
+      "url": "https://www.sec.gov/news/pressreleases.rss",
+      "category": "policy",
+      "relevance": "keyword",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:40.839Z",
+      "sha256": "0b91b741e9ff0d59449b28acf5f87b7f65add6a7896b6734f5b71c65f67a2f67",
+      "errorCode": null,
+      "reused": true,
+      "gaps": []
+    },
+    {
+      "id": "policy-cftc-press-releases",
+      "publisher": "CFTC general press releases",
+      "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
+      "category": "policy",
+      "relevance": "keyword",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:40.834Z",
+      "sha256": "2835c1e6b5adf9108367f5b617a62fdaa36a10c13f3c328216a46a123a39b617",
+      "errorCode": null,
+      "reused": true,
+      "gaps": []
+    },
+    {
+      "id": "core",
+      "publisher": "Litecoin Core",
+      "category": "core",
+      "mode": "github-release",
+      "url": "https://api.github.com/repos/litecoin-project/litecoin/releases/latest",
+      "repository": "litecoin-project/litecoin",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "2f885176f41a6b1db89cec9ef9f60395d7650d778e8778c0318e0e3d131905a7",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "response-changed-review-required"
+    },
+    {
+      "id": "foundation-projects",
+      "publisher": "Litecoin Foundation",
+      "category": "community",
+      "mode": "reference",
+      "url": "https://litecoin.com/projects",
+      "relevance": "direct",
+      "status": "unavailable",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": null,
+      "errorCode": "source_http_403",
+      "reused": false,
+      "gaps": [],
+      "change": "unavailable"
+    },
+    {
+      "id": "litvm-status",
+      "publisher": "LitVM",
+      "category": "scaling",
+      "mode": "reference",
+      "url": "https://docs.litvm.com/other-resources/network-status",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "9bd83cac555cf1b67c7cc5bab5d20b1157d6b84e27da347938bd306462d4f55b",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "response-changed-review-required"
+    },
+    {
+      "id": "litvm-config",
+      "publisher": "LitVM",
+      "category": "scaling",
+      "mode": "reference",
+      "url": "https://docs.litvm.com/get-started-on-testnet/network-configuration",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "8c0551a0b90772c7b0317d07443b0905702df203d6a6f09ac74120046a7c4f25",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "response-changed-review-required"
+    },
+    {
+      "id": "litvm-directory",
+      "publisher": "LitVM",
+      "category": "builders",
+      "mode": "reference",
+      "url": "https://testnet.litvm.com/",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "003861a6e63afea093464f9c52123386175aa94abe5430d45bbf2accb7029ba6",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "response-changed-review-required"
+    },
+    {
+      "id": "greywick-cltc",
+      "publisher": "Greywick Digital",
+      "category": "institutions",
+      "mode": "reference",
+      "url": "https://greywick.digital/cltc",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "425fd296cc84ab7576223aed8ffa496eafa531d1e710de76dc4233c1c6fbba12",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "unchanged"
+    },
+    {
+      "id": "soqupool",
+      "publisher": "LuxxPool",
+      "category": "mining",
+      "mode": "reference",
+      "url": "https://luxxpool.luxxlabs.ca/soqupool.html",
+      "relevance": "direct",
+      "status": "unavailable",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": null,
+      "errorCode": "source_transport_unavailable",
+      "reused": false,
+      "gaps": [],
+      "change": "unavailable"
+    },
+    {
+      "id": "f2pool",
+      "publisher": "F2Pool",
+      "category": "mining",
+      "mode": "html-index",
+      "url": "https://f2pool.io/mining/updates/",
+      "articlePrefix": "/mining/updates/",
+      "relevance": "keyword",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "682cb882e0107ad1c4b934a5e953d9696fc19816dace92d77280e4630f4718ab",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [
+        "No supported article links found."
+      ],
+      "change": "response-changed-review-required"
+    },
+    {
+      "id": "litestrategy",
+      "publisher": "Lite Strategy",
+      "category": "institutions",
+      "mode": "html-index",
+      "url": "https://investor.litestrategy.com/press-releases",
+      "articlePrefix": "/news-releases/news-release-details/",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "44860552c84944f1d94cd10a7fda8d9053f70d3cb9a875390a60636599ee8cbb",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "response-changed-review-required"
+    },
+    {
+      "id": "canary-ltcc",
+      "publisher": "Canary Capital",
+      "category": "etfs",
+      "mode": "reference",
+      "url": "https://canaryetfs.com/ltcc/",
+      "relevance": "direct",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "906ac954bece80d49326921a33299a58079b305decd94a9ae86acf0e392c622a",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "response-changed-review-required"
+    },
+    {
+      "id": "grayscale-ltcn",
+      "publisher": "Grayscale",
+      "category": "etfs",
+      "mode": "reference",
+      "url": "https://www.grayscale.com/funds/grayscale-litecoin-trust",
+      "relevance": "direct",
+      "status": "unavailable",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": null,
+      "errorCode": "source_http_429",
+      "reused": false,
+      "gaps": [],
+      "change": "unavailable"
+    },
+    {
+      "id": "strike",
+      "publisher": "Strike",
+      "category": "payments",
+      "mode": "html-index",
+      "url": "https://strike.me/gb/en/blog/",
+      "articlePrefix": "/gb/en/blog/",
+      "relevance": "keyword",
+      "status": "retrieved",
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sha256": "ef1462b6a049d7795cd046dea736570f7d79969175cf9baa54969a49f1f0c22c",
+      "errorCode": null,
+      "reused": false,
+      "gaps": [],
+      "change": "response-changed-review-required"
+    }
+  ],
+  "events": [
+    {
+      "id": "ebab1ff5c7eabf232d091e64a6807f7085089eb94e23f0f229449bdd8fb96efa",
+      "sourceId": "builder-luxxfolio",
+      "publisher": "Luxxfolio",
+      "category": "institutions",
+      "title": "Luxxfolio Provides Corporate Update Highlighting LuxxPool Growth, Mining Expansion and Litecoin Ecosystem Development",
+      "url": "https://luxxfolio.com/news/luxxfolio-provides-corporate-update-highlighting-luxxpool-growth-mining-expansion-and-litecoin-ecosystem-development",
+      "publishedAt": "2026-11-12",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:41.498Z",
+      "sourceSha256": "06e1d1e321cef367d409334c978a2a3e0fac3fcd6899b3b3dd30c883bc77f4a9",
+      "evidenceKind": "attributed-source-record",
+      "relevance": {
+        "score": 100,
+        "reason": "Explicit Litecoin ecosystem subject"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": true,
+      "ageDays": 39
+    },
+    {
+      "id": "33fbbcb162f793dc0f096b00c32e3edea85613f73091c940ecd88f6c7990fd6e",
+      "sourceId": "builder-luxxfolio",
+      "publisher": "Luxxfolio",
+      "category": "institutions",
+      "title": "Luxxfolio Partners with Greywick Digital to Pioneer Institutional Liquidity for cLTC on the Canton Network",
+      "url": "https://luxxfolio.com/news/luxxfolio-partners-with-greywick-digital-to-pioneer-institutional-liquidity-for-cltc-on-the-canton-network",
+      "publishedAt": "2026-10-29",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:41.498Z",
+      "sourceSha256": "fb5cf1c535097d578750c0174a17a623f07b2101d587fa56a87c02c48e8b3fe2",
+      "evidenceKind": "attributed-source-record",
+      "relevance": {
+        "score": 100,
+        "reason": "Explicit Litecoin ecosystem subject"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": true,
+      "ageDays": 53
+    },
+    {
+      "id": "87b28af6a3474fdf7a0c5259a792281506433119d2ac15b7a40e1b59b7b33d08",
+      "sourceId": "builder-litvm",
+      "publisher": "LitVM",
+      "category": "builders",
+      "title": "Introducing LitVM V2: A Bigger Vision",
+      "url": "https://www.litvm.com/blog/introducing-litvm-v2",
+      "publishedAt": "2026-10-27",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:41.498Z",
+      "sourceSha256": "a038743a41dcafaa22b843b9a9bfeee603edf2a5bdc8899286b00a5f3bbc36dd",
+      "evidenceKind": "attributed-source-record",
+      "relevance": {
+        "score": 100,
+        "reason": "Explicit Litecoin ecosystem subject"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": true,
+      "ageDays": 55
+    },
+    {
+      "id": "48f4d4f670bbffe53e150ffe32e56efa54fa0ee21a196c1ef0bf67e87597bf42",
+      "sourceId": "litestrategy",
+      "publisher": "Lite Strategy",
+      "category": "institutions",
+      "title": "Lite Strategy Marks 15 Years of Litecoin with Launch of \"Proof of Time\" Public Industry Archive",
+      "url": "https://investor.litestrategy.com/news-releases/news-release-details/lite-strategy-marks-15-years-litecoin-launch-proof-time-public",
+      "publishedAt": "2026-10-13T17:41:47.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sourceSha256": "6c69b2f57e7bb9aa3c494ccffcb334e727de4e546b61c347781315ef95df1168",
+      "evidenceKind": "full-html-response-with-publisher-date",
+      "relevance": {
+        "score": 100,
+        "reason": "Explicit Litecoin ecosystem subject"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [
+        "testnet",
+        "mainnet",
+        "planned"
+      ],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": false,
+      "ageDays": 69
+    },
+    {
+      "id": "205f042fe0863d75802f83be0bac70145dcada3e8fa85c1a5e7101849636bea7",
+      "sourceId": "core",
+      "publisher": "Litecoin Core",
+      "category": "core",
+      "title": "Litecoin Core v0.21.5.8",
+      "url": "https://github.com/litecoin-project/litecoin/releases/tag/v0.21.5.8",
+      "publishedAt": "2026-09-12T12:06:49.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sourceSha256": "2f885176f41a6b1db89cec9ef9f60395d7650d778e8778c0318e0e3d131905a7",
+      "evidenceKind": "upstream-release-record",
+      "relevance": {
+        "score": 100,
+        "reason": "Explicit Litecoin ecosystem subject"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": true,
+      "ageDays": 100
+    },
+    {
+      "id": "06144dff2dd0b335d9bc9f0cf94a04d6deaccbea8196298733499417b647e3e0",
+      "sourceId": "litestrategy",
+      "publisher": "Lite Strategy",
+      "category": "institutions",
+      "title": "Lite Strategy Reports Fiscal 2027 First Quarter Financial Results",
+      "url": "https://investor.litestrategy.com/news-releases/news-release-details/lite-strategy-reports-fiscal-2027-first-quarter-financial",
+      "publishedAt": "2026-11-10T13:30:38.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sourceSha256": "d82e76af451fb7acbb1d7def11386705ef6dcd2aa651ee4bc9680fb3d3759116",
+      "evidenceKind": "full-html-response-with-publisher-date",
+      "relevance": {
+        "score": 85,
+        "reason": "Dedicated primary ecosystem source"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [
+        "mainnet"
+      ],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": false,
+      "ageDays": 41
+    },
+    {
+      "id": "8815ff87853ebdac6f7ceaaedb30e91a7566385ace39efca23740bece657277a",
+      "sourceId": "litestrategy",
+      "publisher": "Lite Strategy",
+      "category": "institutions",
+      "title": "Lite Strategy Reports Fiscal Year 2026 Financial Results",
+      "url": "https://investor.litestrategy.com/news-releases/news-release-details/lite-strategy-reports-fiscal-year-2026-financial-results",
+      "publishedAt": "2026-09-29T12:30:20.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sourceSha256": "3f8e3c7807b56606c65384a53f50513a66dd9ce5ebda0bd648bb631668798320",
+      "evidenceKind": "full-html-response-with-publisher-date",
+      "relevance": {
+        "score": 85,
+        "reason": "Dedicated primary ecosystem source"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": false,
+      "ageDays": 83
+    },
+    {
+      "id": "caa4b03c451c0a5cf19d9fd0cad0eff4b49d871c30cad41079ec4338d5354f6a",
+      "sourceId": "strike",
+      "publisher": "Strike",
+      "category": "payments",
+      "title": "Bitcoin is near $44,000 as the Fed hikes and the dollar climbs",
+      "url": "https://strike.me/gb/en/blog/bitcoin-is-near-44000-as-the-fed-hikes-and-the-dollar-climbs",
+      "publishedAt": "2026-12-16T17:57:38.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sourceSha256": "deab083ad546718fc3f180bb56249b2f370d0fe92acd6e1d2ae980576abbe161",
+      "evidenceKind": "full-html-response-with-publisher-date",
+      "relevance": {
+        "score": 45,
+        "reason": "Related digital-asset infrastructure or policy"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": false,
+      "coveredInPriorEdition": false,
+      "ageDays": 5
+    },
+    {
+      "id": "7cccef96e3d5e43b13a143b49ee03402764f18d37f4d4ff5a070418205d61464",
+      "sourceId": "strike",
+      "publisher": "Strike",
+      "category": "payments",
+      "title": "Bitcoin is up 16% from its low as the quantum scare fades",
+      "url": "https://strike.me/gb/en/blog/bitcoin-is-up-16-from-its-low-as-the-quantum-scare-fades",
+      "publishedAt": "2026-12-10T19:37:47.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sourceSha256": "149988d42795743653006f72573fb3fa3e54f7d83360280448dce886192cabd7",
+      "evidenceKind": "full-html-response-with-publisher-date",
+      "relevance": {
+        "score": 45,
+        "reason": "Related digital-asset infrastructure or policy"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": true,
+      "ageDays": 11
+    },
+    {
+      "id": "a62dbcfdd2775b11337ce5e903f78a7f7be49661cb877f5d23e7b6b96976a5d8",
+      "sourceId": "strike",
+      "publisher": "Strike",
+      "category": "payments",
+      "title": "Bitcoin fell more than 10% after an NSA warning on cryptography",
+      "url": "https://strike.me/gb/en/blog/bitcoin-fell-more-than-10-after-an-nsa-warning-on-cryptography",
+      "publishedAt": "2026-12-03T20:21:14.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:44.427Z",
+      "sourceSha256": "20cac6898280e9862282fd67c5133e16936ddfc50ea2cd7b893ebe1e2398ea74",
+      "evidenceKind": "full-html-response-with-publisher-date",
+      "relevance": {
+        "score": 45,
+        "reason": "Related digital-asset infrastructure or policy"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": false,
+      "ageDays": 18
+    },
+    {
+      "id": "c93a08cb6496d2a5a484e4006f30b8cf8c7db05b70803306812e298d6e4b5c3d",
+      "sourceId": "policy-sec-press-releases",
+      "publisher": "SEC press releases",
+      "category": "policy",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "publishedAt": "2026-12-18T21:12:39.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:40.839Z",
+      "sourceSha256": "0b91b741e9ff0d59449b28acf5f87b7f65add6a7896b6734f5b71c65f67a2f67",
+      "evidenceKind": "attributed-source-record",
+      "relevance": {
+        "score": 0,
+        "reason": "No documented ecosystem relevance in title"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": false,
+      "coveredInPriorEdition": false,
+      "ageDays": 3
+    },
+    {
+      "id": "04013c59e634b54daca47ad9bf333d88dc050d0030343e4b5129670a0d9a7db4",
+      "sourceId": "policy-sec-press-releases",
+      "publisher": "SEC press releases",
+      "category": "policy",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "publishedAt": "2026-12-18T13:50:00.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:40.839Z",
+      "sourceSha256": "0b91b741e9ff0d59449b28acf5f87b7f65add6a7896b6734f5b71c65f67a2f67",
+      "evidenceKind": "attributed-source-record",
+      "relevance": {
+        "score": 0,
+        "reason": "No documented ecosystem relevance in title"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": false,
+      "coveredInPriorEdition": false,
+      "ageDays": 3
+    },
+    {
+      "id": "3485a7b5dd03c2372bcba7991a9a01ee96e8453d88a32f63e59bfa27ee61a7a7",
+      "sourceId": "policy-cftc-press-releases",
+      "publisher": "CFTC general press releases",
+      "category": "policy",
+      "title": "CFTC Staff Removes Annual Affirmation Requirement from No-Action Position for Certain Commodity Pool Operators",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9338-26",
+      "publishedAt": "2026-12-17T17:50:35.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:40.834Z",
+      "sourceSha256": "2835c1e6b5adf9108367f5b617a62fdaa36a10c13f3c328216a46a123a39b617",
+      "evidenceKind": "attributed-source-record",
+      "relevance": {
+        "score": 0,
+        "reason": "No documented ecosystem relevance in title"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": false,
+      "coveredInPriorEdition": false,
+      "ageDays": 4
+    },
+    {
+      "id": "a510823589fbd0fb273c4904d4291fe901a9b31bafa89855626291dda7267346",
+      "sourceId": "policy-cftc-press-releases",
+      "publisher": "CFTC general press releases",
+      "category": "policy",
+      "title": "Joint Readout of CFTC-SEC Examinations Summit with FINRA and NFA",
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/9337-26",
+      "publishedAt": "2026-12-15T18:52:36.000Z",
+      "effectiveAt": null,
+      "checkedAt": "2026-12-21T07:05:40.834Z",
+      "sourceSha256": "2835c1e6b5adf9108367f5b617a62fdaa36a10c13f3c328216a46a123a39b617",
+      "evidenceKind": "attributed-source-record",
+      "relevance": {
+        "score": 0,
+        "reason": "No documented ecosystem relevance in title"
+      },
+      "productStage": "not-established-by-this-scan",
+      "stageSignals": [],
+      "editorialReviewRequired": true,
+      "previouslyObserved": true,
+      "coveredInPriorEdition": false,
+      "ageDays": 6
+    }
+  ],
+  "candidateEventIds": [
+    "caa4b03c451c0a5cf19d9fd0cad0eff4b49d871c30cad41079ec4338d5354f6a"
+  ],
+  "duplicates": [],
+  "coverage": [
+    {
+      "category": "core",
+      "sources": 1,
+      "retrieved": 1,
+      "datedEvents": 1
+    },
+    {
+      "category": "wallets",
+      "sources": 1,
+      "retrieved": 1,
+      "datedEvents": 0
+    },
+    {
+      "category": "privacy-security",
+      "sources": 0,
+      "retrieved": 0,
+      "datedEvents": 0
+    },
+    {
+      "category": "builders",
+      "sources": 3,
+      "retrieved": 2,
+      "datedEvents": 1
+    },
+    {
+      "category": "scaling",
+      "sources": 2,
+      "retrieved": 2,
+      "datedEvents": 0
+    },
+    {
+      "category": "payments",
+      "sources": 1,
+      "retrieved": 1,
+      "datedEvents": 3
+    },
+    {
+      "category": "mining",
+      "sources": 2,
+      "retrieved": 1,
+      "datedEvents": 0
+    },
+    {
+      "category": "institutions",
+      "sources": 3,
+      "retrieved": 3,
+      "datedEvents": 5
+    },
+    {
+      "category": "etfs",
+      "sources": 2,
+      "retrieved": 1,
+      "datedEvents": 0
+    },
+    {
+      "category": "policy",
+      "sources": 2,
+      "retrieved": 2,
+      "datedEvents": 4
+    },
+    {
+      "category": "community",
+      "sources": 2,
+      "retrieved": 0,
+      "datedEvents": 0
+    }
+  ],
+  "editorialReferences": [
+    {
+      "id": "mnav",
+      "publisher": "mNAV",
+      "url": "https://www.mnav.com/",
+      "status": "manual-review-required",
+      "automatedRetrieval": false,
+      "purpose": "Bitcoin treasury discovery; verify material changes against dated issuer disclosures.",
+      "accessLimit": "No automated retrieval or numeric feed: API and embedding entitlement has not been verified. No access date or current holdings are claimed."
+    },
+    {
+      "id": "bitbo-treasury-changes",
+      "publisher": "Bitbo",
+      "url": "https://bitbo.io/treasuries/latest-changes/",
+      "status": "manual-review-required",
+      "automatedRetrieval": false,
+      "purpose": "Bitcoin treasury discovery; distinguish date added, purchase date and holdings, and verify against issuer disclosures. Holdings changes are not fund flows.",
+      "accessLimit": "No automated retrieval or numeric feed: website terms restrict scraping and licensed API access has not been established. No access date or current holdings are claimed."
+    }
+  ],
+  "gaps": [
+    "This is a bounded primary-source watch, not complete access to every project or X timeline.",
+    "Official X posts require separate verified reads. Search snippets, reposts and directory listings are discovery evidence, not proof that a product is live.",
+    "ETF product pages are change watches only. Holdings, flows, NAV and prices remain with the existing verified financial-data collectors.",
+    "A reference-page hash change is an observation for editorial review, not a dated announcement or verified launch.",
+    "Cross-publisher reposts without the same canonical event URL require editorial deduplication before publication.",
+    "Litecoin Foundation: upstream_source_unavailable.",
+    "Litecoin Foundation news: invalid_feed_identity.",
+    "Litecoin Foundation: source_http_403.",
+    "LuxxPool: source_transport_unavailable.",
+    "Grayscale: source_http_429.",
+    "LitVM: A linked publisher article was unavailable or did not match the accepted dated format.",
+    "Litecoin Foundation: Publisher index unavailable or changed; no alternate source or access bypass used.",
+    "F2Pool: No supported article links found.",
+    "mNAV: manual review required (https://www.mnav.com/). Bitcoin treasury discovery; verify material changes against dated issuer disclosures. No automated retrieval or numeric feed: API and embedding entitlement has not been verified. No access date or current holdings are claimed.",
+    "Bitbo: manual review required (https://bitbo.io/treasuries/latest-changes/). Bitcoin treasury discovery; distinguish date added, purchase date and holdings, and verify against issuer disclosures. Holdings changes are not fund flows. No automated retrieval or numeric feed: website terms restrict scraping and licensed API access has not been established. No access date or current holdings are claimed."
+  ]
+}
