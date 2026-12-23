@@ -209,3 +209,6 @@ main :is(section,article)[id] { scroll-margin-top: 28px; }
   .live-page-intro,.publication-shell .live-page-intro { background: white; color: black; border: 0; }
   .live-page-intro p,.publication-shell .live-page-intro p { color: black; }
 }
+
+/* The first Bitcoin lesson is a quiet, education-first entry point. Keep the normal header navigation, but remove magazine promotions and market tickers from this route only. */
+body:has(main[data-bitcoin-beginner="true"]) :is(.edition-notice,.header-utility,[aria-label="Market observations with verified source times"]) {display:none}
